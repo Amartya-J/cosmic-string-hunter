@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store
+data/
+outputs/
+*.fits
+*.fits.gz
+*.parquet
