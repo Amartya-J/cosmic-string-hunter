@@ -1,0 +1,20 @@
+[
+  {
+    "name": "sep-1.4.1.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/a5/34/14537815638e3878209ad14aa51099a5ec73aca7ef517ad49b2b85072241/sep-1.4.1.tar.gz",
+    "sha256": "a0c8324ab66ee716080472cb212e4303e6c3e33b0d43763075b20d4cab793b25",
+    "bytes": 569714
+  },
+  {
+    "name": "photutils-3.0.0.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/2c/54/9eb5c73edb7fe3b911af0c64e8022f5b629444e34816a975bd0efa60b758/photutils-3.0.0.tar.gz",
+    "sha256": "5e1ca2be9433e1e1f9f6d477e1e6c8029755caceefb4e349048955e3cb825529",
+    "bytes": 969607
+  },
+  {
+    "name": "aastex702.zip",
+    "url": "https://journals.aas.org/wp-content/uploads/2026/06/aastex702.zip",
+    "sha256": "008ed27b62a3b1689a256a53893df05080cd01b754b206f4833f864cb16fc25f",
+    "bytes": 1393358
+  }
+]

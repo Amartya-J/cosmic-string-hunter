@@ -1,0 +1,145 @@
+\documentclass[linenumbers,amsmath]{aastex702}
+\shorttitle{Pair detection in COSMOS}
+\shortauthors{Cosmic String Hunter}
+\newcommand{\arc}{^{\prime\prime}}
+\newcommand{\doiurl}[1]{\href{https://doi.org/#1}{doi:\,#1}}
+\begin{document}
+\title{How Source Detection Limits a Search for Simulated Cosmic Strings in Hubble COSMOS Images}
+% Working label only. Replace with verified author names, affiliations and emails after review.
+\author{Cosmic String Hunter project}
+\affiliation{Research draft for review}
+\email{contact pending}
+\begin{abstract}
+Can image similarity improve a geometric search for cosmic string lensing at a fixed false-alarm rate?
+We tested two rankings on 750 simulated straight paths injected into 279 windows from one Hubble COSMOS tile.
+Geometry recovered 2 paths and the image-weighted search recovered 342. Both rankings targeted a 5\% field-level alarm rate, but they flagged 1 and 6 of 80 untouched windows, respectively.
+The geometric cutoff required 19 distinct pairs, whereas each injection supplied only six.
+A follow-up experiment examined whether splitting extended galaxies into multiple detections could distort the comparison.
+On 193 separate development windows, a filtered watershed detector matched both members of 76 of 114 close catalog pairs, compared with 51 for the original peak detector.
+On 200 windows from a disjoint tile, the counts were 60 and 55 of 89 pairs. The gain of 5.6 percentage points was uncertain (95\% interval $-4.4$ to $+15.8$).
+These results establish neither better path recovery at equal achieved alarm rates nor evidence for a cosmic string.
+\end{abstract}
+
+\section{Introduction}
+A straight cosmic string could produce two views of a background galaxy. For a small source fully inside the lensing strip, the images should have similar brightness distributions and orientations. Multiple doubles could straddle a common line. A single pair is weak evidence because physical neighbors, ordinary lenses and split sources can produce similar patterns.
+
+For an ideal static string, the approximate splitting in radians is
+\begin{equation}
+ \Delta\theta \simeq 8\pi (G\mu/c^2)(D_{ls}/D_s)\sin i ,
+\end{equation}
+where $G\mu/c^2$ is dimensionless tension, $D_{ls}/D_s$ is the angular-diameter distance ratio, and $i$ is the inclination to the line of sight. A perpendicular string with tension $10^{-7}$ and distance ratio 0.5 gives $0.2592\arc$, or 8.64 pixels here. Extended sources can blend at that separation.
+
+\citet{chris} used aligned image correlations and simulated signals in a search covering 1.64 square degrees of COSMOS and found no evidence for strings. We ask a narrower question. On identical sky windows, how does image weighting change a geometric ranking, and what prevents a fair comparison?
+
+\section{Data and registration}
+The observations come from the Cosmic Evolution Survey \citep{scoville,koekemoer,leauthaud}. We obtained the Advanced Camera for Surveys F814W mosaic tile 066, version 2.0, and the September 2007 photometry catalog through NASA/IPAC IRSA. A $441\arc$ cone returned 33,863 rows. Of 20,908 positions inside the buffered tile, 8,134 passed the mask, quality, class, magnitude, size and uncertainty cuts. The usable area was 99.86 arcmin$^2$.
+
+The median radial offset across 30 isolated sources was 0.099 pixel and the maximum was 0.727 pixel. The nominal scale was $0.03\arc$ per pixel. The scatter of 499 blank $7\times7$ aperture sums exceeded the independent-pixel prediction by a factor of 2.13. We used this measured scatter for the follow-up aperture cut.
+\clearpage
+
+\section{Paired path experiment}
+We assigned separate bands of the tile to development, calibration and testing, leaving gaps of at least 32 pixels between $512\times512$ windows. Each retained window had at least 98\% usable area. The 279 test windows covered 18.24 arcmin$^2$. We placed six elliptical Gaussian sources along each simulated line, including a grazing source. We mapped light to the two sides, convolved it with a local stellar point-spread function and drew independent source noise before adding the signal to the observed image.
+
+Each of five splittings and three flux levels received 50 trials. A fixed split within each trial simplifies the lensing geometry. Flux levels are integrated model flux in units of the local pixel scatter, without a magnitude calibration. Both rankings used the same detections from a smoothed local-maximum finder. The identical detection and search steps were applied to controls.
+
+Pairs separated by $0.2\arc$ to $5\arc$ voted for lines near their perpendicular bisectors. A counted disjoint supports. B weighted supports by translation-aligned pixel correlation, flux ratio, size, orientation and noise-normalized residuals. A used traversal order and B used weight order to resolve shared detections. This choice can affect the results independently of the weights.
+
+For a maximum score $s$ we used the empirical tail $(1+\#\{s_j\geq s\})/1000$ from 999 block resamples drawn from 205 distinct calibration windows. Each resample added independent noise at 5\% of the local pixel scatter. A recovery required a tail at most 0.05, an angle error at most $6^\circ$, an offset error at most $0.6\arc$ and at least two distinct matched injected pairs within three pixels per image.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.96\linewidth]{figures/recovery.pdf}
+\caption{Simulated path recovery across all 750 trials. Each point includes 50 injections. Bars show 95\% Wilson intervals within each cell. Horizontal offsets separate overlapping markers. Neither method recovered a faint trial.}
+\end{figure}
+
+\section{Calibration and results}
+A recovered 2/750 and B recovered 342/750 (Figure 1). Among the 567 trials with at least two resolved doubles, A recovered 2 and B recovered 342. Both A recoveries were also B recoveries. The conditional difference was 59.96 percentage points (95\% paired window bootstrap interval 56.18--63.54, 2,000 draws). This interval omits calibration uncertainty and variation between tiles.
+
+A required a score above 18, and B above 1.44386. Across 80 separate untouched windows, A flagged 1 (1.25\%) and B flagged 6 (7.50\%). The corresponding exact binomial 95\% intervals were 0.03--6.77\% and 2.80--15.61\%. Both include 5\%. Neither the shared target nor the overlapping intervals demonstrate equal achieved rates. A six-pair injection could clear A's threshold only with additional supports.
+\clearpage
+\section{Development experiment on source detection}
+The original detector sometimes split diffuse light into many peaks. We compared it with SEP \citep{sep} and Photutils \citep{phot} on 100 development windows. A minimum-distance assignment maximized the number of unique matches within three pixels. We matched independently against the full reference list and a smaller, quality-selected galaxy list. A close pair required two selected catalog positions $0.2\arc$--$1.6\arc$ apart in one window.
+
+Of 58 such pairs, the peak detector matched both members of 21, SEP matched 22 and Photutils matched 39. We chose Photutils for a follow-up because of that result. We measured each source's $7\times7$ aperture sum above a median sky level in an 8--11 pixel annulus. A cut at twice the blank-aperture scatter maximized full-catalog match $F_1$ among eligible cuts. Eligibility required at least 80\% selected-source recall and 90\% of the unfiltered Photutils double matches on the 100 windows.
+
+\begin{table}[ht]
+\centering
+\caption{Observed positions in 193 additional development windows}
+\begin{tabular}{lrrrrr}
+\hline\hline
+Detector & Detections & Selected matches & Both members & Unmatched & $F_1$\\
+\hline
+Local peaks & 5,289 & 764 & 51 & 3,691 & 0.420\\
+Photutils & 6,597 & 833 & 76 & 4,663 & 0.434\\
+Photutils with aperture cut & 5,671 & 829 & 76 & 3,743 & 0.482\\
+\hline
+\end{tabular}
+\tablecomments{Selected matches use 1,007 galaxies. Both members refers to 114 close catalog pairs. Unmatched counts use all 2,321 reference positions. $F_1$ is twice the number of full-list matches divided by detections plus reference positions.}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.97\linewidth]{figures/field.pdf}
+\caption{Observed ACS window with the largest number of original peaks in the development check. Rings show all archive positions within the detection border, local maxima and filtered watershed centroids. All panels use the same brightness stretch. The lower-left origin is tile pixel $(2784,4960)$, indexed from zero. This deliberately crowded example illustrates the failure mode.}
+\end{figure}
+
+After the cut was fixed, the remaining 193 development windows showed a gain of 21.9 percentage points in double matches relative to peaks (95\% paired window bootstrap 11.3--33.6, 4,000 draws). Filtering removed 920 unmatched detections relative to raw Photutils and retained the same 76 matched pairs. Compared with peaks, the filtered method returned 52 more unmatched detections. An unmatched detection could be a real source outside the catalog selection.
+\clearpage
+
+\section{Independent sky validation}
+We held the detector settings fixed and tested them on a separate patch of COSMOS. We used the first 8,192 rows of tile 069. The two catalog cones have a gap of $918\arc$. The median registration offset for 30 isolated sources was 0.137 pixel. Two exceeded one pixel (maximum 1.867). Neither was a member of a tested pair.
+
+The 200 separated windows covered 13.09 arcmin$^2$. We kept the aperture threshold at twice the tile 066 blank-aperture scatter. The measured scatter on 069 was 0.0337 in image units, compared with 0.0394 on 066. The same threshold was therefore more restrictive in local noise units. The mask used the science image and catalog without a separate weight map.
+
+\begin{table}[ht]
+\centering
+\caption{Detector agreement in 200 windows on tile 069}
+\begin{tabular}{lrrrrr}
+\hline\hline
+Detector & Detections & Selected matches & Both members & Unmatched & $F_1$\\
+\hline
+Local peaks & 4,766 & 707 & 55 & 2,990 & 0.481\\
+Photutils & 6,236 & 733 & 62 & 4,104 & 0.481\\
+Photutils with aperture cut & 5,491 & 726 & 60 & 3,376 & 0.522\\
+\hline
+\end{tabular}
+\tablecomments{The reference list contains 2,620 positions. The 911 selected galaxies form 89 close pairs. Columns follow Table 1.}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.96\linewidth]{figures/validation.pdf}
+\caption{Difference in the percentage of close pairs with both members matched. Bars show 95\% paired bootstrap intervals from 4,000 draws. The last two estimates use the same observations resampled by window or by groups of $4\times4$ grid cells. The dashed line marks equal recovery.}
+\end{figure}
+
+Both peaks and filtered Photutils identified 48 pairs. Filtered Photutils alone identified 12 more, peaks alone identified seven and both missed 22. The net gain was 5.6 percentage points (95\% window interval $-4.4$ to $+15.8$). Resampling 21 spatial blocks gave $-3.3$ to $+16.9$ points (Figure 3). Neither interval resolves the direction of the difference. They measure within-tile variation only.
+
+The aperture cut removed 728 unmatched detections relative to unfiltered Photutils but lost two double matches on balance. The filtered detector matched 79.7\% of selected galaxies, and 13.2\% of its detections matched that selection. No method reached 80\% in both directions. We stopped before a new path experiment.
+\clearpage
+\section{Discussion and conclusion}
+The geometry baseline depends on the number of candidate sources in a window. A dense group of peaks around one extended object creates many candidate pairs. Enforcing distinct detection IDs cannot guarantee independent galaxies. In the most crowded check window, the peak detector returned 146 positions, the filtered detector returned 26 and the archive listed nine (Figure 2). This discrepancy makes source detection a plausible contributor to the high geometric cutoff. The follow-up did not isolate its causal effect on the cutoff.
+
+The original path results remain frozen. The development experiment changed the source list only. The filtered list matched 82.3\% of the selected galaxies, but just 14.6\% of its own detections matched that selection. This falls short of the pilot's 80\% two-way agreement goal. The simplified galaxies and repeated windows from one tile further limit inference. Neither missed-population sensitivity nor a bound on string tension follows from these counts.
+
+A confirmatory test needs comparable flux and morphology selections, independent sky, new controls and a prespecified equivalence margin for alarm rates. It should use the same disjoint matching algorithm for both rankings. Check the calibration uncertainty before examining new injected paths. Review extended halos, physical pairs, ordinary lenses, diffraction spikes and repeated artifacts in independent exposures. This pilot supports further detector testing. It does not establish a cosmic string detection or an equal-rate advantage.
+
+\section{Reproducibility}
+The companion package contains the source, figures, field assignments, trial records and checksums for run \texttt{b939bfd127ee}. The full tile is available from IRSA \citep{irsa}. The follow-up uses seed stream 720 with root seed 212066. SEP used 64-pixel background meshes, threshold 1.6, 12 connected pixels and deblending contrast 0.005. Photutils used Gaussian smoothing of width 1.3 pixels, a threshold of three robust standard deviations, ten connected pixels and watershed deblending with 32 levels and contrast 0.005. The software and raw data have different provenance. No public release DOI has been assigned to the pilot.
+
+\begin{acknowledgments}
+The analysis uses NASA/ESA Hubble Space Telescope observations from COSMOS obtained through the NASA/IPAC Infrared Science Archive, operated by Caltech with NASA funding. OpenAI ChatGPT and Codex assisted with code, analysis, literature searches, plots and manuscript drafting \citep{ai}. The draft awaits independent scientific and authorship review.
+\end{acknowledgments}
+\facilities{HST(ACS), IRSA}
+\software{Astropy, NumPy, SciPy, pandas, SEP 1.4.1, Photutils 3.0.0, Matplotlib, AASTeX 7.0.2}
+
+\begin{thebibliography}{9}
+\bibitem[Barbary(2016)]{sep} Barbary, K. 2016, JOSS, 1, 58, \doiurl{10.21105/joss.00058}
+\bibitem[Bradley et al.(2026)]{phot} Bradley, L., et al. 2026, Photutils, v3.0.0, Zenodo, \doiurl{10.5281/zenodo.19636730}
+\bibitem[Christiansen et al.(2011)]{chris} Christiansen, J. L., et al. 2011, Phys. Rev. D, 83, 122004, \doiurl{10.1103/PhysRevD.83.122004}
+\bibitem[IRSA(2026)]{irsa} NASA/IPAC IRSA, COSMOS Archive, accessed 2026 Dec 21, \doiurl{10.26131/IRSA178}
+\bibitem[Koekemoer et al.(2007)]{koekemoer} Koekemoer, A. M., et al. 2007, ApJS, 172, 196, \doiurl{10.1086/520086}
+\bibitem[Leauthaud et al.(2007)]{leauthaud} Leauthaud, A., et al. 2007, ApJS, 172, 219, \doiurl{10.1086/516598}
+\bibitem[OpenAI(2026)]{ai} OpenAI. 2026, \href{https://chatgpt.com/}{ChatGPT and Codex}, accessed 2026 Dec 21
+\bibitem[Scoville et al.(2007)]{scoville} Scoville, N., et al. 2007, ApJS, 172, 38, \doiurl{10.1086/516580}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,37 @@
+{
+  "dev_fields": 100,
+  "reference": 544,
+  "detected": 2769,
+  "matched": 406,
+  "unique_matches": 406,
+  "completeness": 0.7463235294117647,
+  "purity_vs_clean": 0.14662332972192127,
+  "resolved_archive_pairs_by_0_1_2_matches": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      2
+    ],
+    [
+      3,
+      26,
+      19
+    ],
+    [
+      10,
+      47,
+      107
+    ],
+    [
+      8,
+      89,
+      149
+    ]
+  ],
+  "reproducible": false
+}

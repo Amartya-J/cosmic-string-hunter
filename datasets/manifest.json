@@ -1,0 +1,272 @@
+{
+  "tiles.html": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/",
+    "bytes": 17133,
+    "sha256": "f7c66dd16f398ed678c99c367f757370e6a5865bc426cf5d984dcd3b2dc1033d",
+    "retrieved_utc": "2026-12-21T21:49:25.048990+00:00"
+  },
+  "pointings.html": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_2.0/I/",
+    "bytes": 135450,
+    "sha256": "a41c5cce188b2e7e8ae2baa4338dcef20278742e3fdc693cbc24a5c94b42cba5",
+    "retrieved_utc": "2026-12-21T21:49:16.794084+00:00"
+  },
+  "acs_v2.txt": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_2.0/ACS_INFO_2.0.txt",
+    "bytes": 3904,
+    "sha256": "1240fb0e09274b475e94256fe48874209603adcc7a21bac36f7e0681e4268987",
+    "retrieved_utc": "2026-12-21T21:49:31.794921+00:00"
+  },
+  "zcosmosdr3.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/tables/spectra/zcosmosdr3.tbl",
+    "bytes": 10511022,
+    "sha256": "2bcc852bbf39861a50a34af568074336a24e2e03df41f2c5f0ffe6ffa7102f20",
+    "rows": 20689,
+    "columns": [
+      "target",
+      "ra",
+      "dec",
+      "spectrum_fits_u",
+      "spectrum_tbl_u",
+      "spectrum_preview_u",
+      "hst_stamp_jpg_u",
+      "hst_stamp_fits_u"
+    ],
+    "retrieved_utc": "2026-12-21T21:52:30.630861+00:00"
+  },
+  "groups_2019.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/tables/groups/cosmos_galaxy_groups_catalog_Gozaliasl_etal_2019.tbl",
+    "bytes": 45435,
+    "sha256": "ef56b257825612e67dfbf753399386e3ae436ee437300c142750519d38aa8f81",
+    "rows": 247,
+    "columns": [
+      "id_cosmos",
+      "ra",
+      "dec",
+      "redshift",
+      "flag",
+      "m200c",
+      "m200c_er",
+      "lx",
+      "lx_er",
+      "r200_deg",
+      "kt",
+      "kt_er",
+      "flux",
+      "flux_er",
+      "signif_flux"
+    ],
+    "retrieved_utc": "2026-12-21T21:52:06.060983+00:00"
+  },
+  "groups.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/tables/groups/xgroups.tbl",
+    "bytes": 113534,
+    "sha256": "d94d595cf144d50b87fe7a2ea0f8bc5e654c5ede59d1d09296b3439cc8a2db75",
+    "rows": 183,
+    "columns": [
+      "group_id",
+      "ra",
+      "dec",
+      "xray_pos_err",
+      "redshift",
+      "redshift_err",
+      "lx",
+      "lx_err",
+      "lx_scale",
+      "xray_flux",
+      "xray_flux_err",
+      "flag_mask",
+      "flag_poor",
+      "flag_merger",
+      "flag_include",
+      "m200c",
+      "r200c_mpc",
+      "r200c_as",
+      "conc200c",
+      "nmem",
+      "nmem_w",
+      "ra_mmggs",
+      "dec_mmggs",
+      "id_mmggs",
+      "sm_mmggs",
+      "ra_mmggs_zbest",
+      "dec_mmggs_zbest",
+      "id_mmggs_zbest",
+      "name",
+      "xflag"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:31.674356+00:00"
+  },
+  "deimos_masks.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/tables/deimos/deimos_masks.tbl",
+    "bytes": 15379,
+    "sha256": "de921bbda4e1ffd6d8e0e1ab863088f7252cae9da758d282c582ce521e3de44d",
+    "rows": 102,
+    "columns": [
+      "mask",
+      "ra",
+      "dec",
+      "pa",
+      "date",
+      "utc",
+      "exposure",
+      "air_mass",
+      "grating",
+      "filter",
+      "nobj"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:31.655592+00:00"
+  },
+  "deimos_redshifts.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/data/COSMOS/tables/deimos/deimos_redshifts.tbl",
+    "bytes": 1922527,
+    "sha256": "679e72b7a34fa2ea23d294fc2497a4ac83af59d728170e50c1ba692bee2b3b25",
+    "rows": 10770,
+    "columns": [
+      "id",
+      "ra",
+      "dec",
+      "sel",
+      "imag",
+      "kmag",
+      "zspec",
+      "qf",
+      "q",
+      "remarks"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:31.946357+00:00"
+  },
+  "acs_iphot_sep07.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=acs_iphot_sep07&spatial=Cone&objstr=150.03481492+%2B2.20960420&radius=90&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Cmag_auto%2Cmagerr_auto%2Cflux_radius%2Cflags%2Cmu_class",
+    "bytes": 284732,
+    "sha256": "f0235aeeb8ea6b86f622e10453e9062d3394dbbd58f2280959c767a18c5139b1",
+    "body_sha256": "579d102537d2cb2d782ee46abdb04400bd28fcdc087d42337d9cdcd9b38237ee",
+    "rows": 1488,
+    "columns": [
+      "ra",
+      "dec",
+      "clon",
+      "clat",
+      "mag_auto",
+      "magerr_auto",
+      "flux_radius",
+      "flags",
+      "mu_class",
+      "dist",
+      "angle"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:35.086368+00:00"
+  },
+  "cosmos_morph_zurich_1.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=cosmos_morph_zurich_1&spatial=Cone&objstr=150.03481492+%2B2.20960420&radius=90&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Cacs_mag_auto%2Cacs_a_image%2Cacs_b_image%2Cacs_theta_image%2Cacs_clean%2Cacs_unique%2Cacs_overlap%2Cgg%2Cm20%2Cr50",
+    "bytes": 75171,
+    "sha256": "7fcdce6aed18d7b86b345cbd07468868f2d1d8a847de3948495958c2e6106cc1",
+    "body_sha256": "cdfd1f3b07717233f3a5395034cbfad6825aa4f2defda721ecba786aa4fe86b4",
+    "rows": 231,
+    "columns": [
+      "ra",
+      "dec",
+      "clon",
+      "clat",
+      "acs_mag_auto",
+      "acs_a_image",
+      "acs_b_image",
+      "acs_theta_image",
+      "acs_clean",
+      "acs_unique",
+      "acs_overlap",
+      "gg",
+      "m20",
+      "r50",
+      "dist",
+      "angle"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:34.770367+00:00"
+  },
+  "cosmos2020c.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=cosmos2020c&spatial=Cone&objstr=150.03481492+%2B2.20960420&radius=90&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Cflag_combined%2Chsc_g_mag_auto%2Chsc_i_mag_auto%2Clp_zbest%2Clp_zpdf_l68%2Clp_zpdf_u68%2Clp_type%2Cez_z_phot",
+    "bytes": 228787,
+    "sha256": "0f6a695c7031b550917cece6e56f2b65836e12d823904ca352c3f72a82703d08",
+    "body_sha256": "93afb1f5cb2d64ad82db8131572a229b4682ffbbe9ccadaf6d65506e263b44a8",
+    "rows": 1205,
+    "columns": [
+      "ra",
+      "dec",
+      "clon",
+      "clat",
+      "flag_combined",
+      "hsc_g_mag_auto",
+      "hsc_i_mag_auto",
+      "lp_zbest",
+      "lp_zpdf_l68",
+      "lp_zpdf_u68",
+      "lp_type",
+      "ez_z_phot",
+      "dist",
+      "angle"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:41.754391+00:00"
+  },
+  "cosmos_deimos.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=cosmos_deimos&spatial=Cone&objstr=150.03481492+%2B2.20960420&radius=90&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Cimag%2Czspec%2Cqf%2Cq",
+    "bytes": 4565,
+    "sha256": "9f04e5694756c006b491748d62e3a726479ce9925112ce3deef5f1a670df435a",
+    "body_sha256": "8f8c0fa5ef44c19aaa7f7a902d5ae341899aa1f50e9bec6f87a1a9b50e98da59",
+    "rows": 26,
+    "columns": [
+      "ra",
+      "dec",
+      "clon",
+      "clat",
+      "imag",
+      "zspec",
+      "qf",
+      "q",
+      "dist",
+      "angle"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:37.862447+00:00"
+  },
+  "cosmoswlsc.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=cosmoswlsc&spatial=Cone&objstr=150.03481492+%2B2.20960420&radius=90&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Czphot%2Cgamma1%2Cgamma2%2Cweight",
+    "bytes": 59021,
+    "sha256": "6cf65e17d05043d7fef2507239655b8741725ad40f76bfafb5211edfb1c047f6",
+    "body_sha256": "33a374c3f4cb7b7c8f7fbbc7bc2bac5fcf9a4780be08224608d4856bb87f0841",
+    "rows": 432,
+    "columns": [
+      "ra",
+      "dec",
+      "clon",
+      "clat",
+      "zphot",
+      "gamma1",
+      "gamma2",
+      "weight",
+      "dist",
+      "angle"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:38.050378+00:00"
+  },
+  "gaia_dr3_source.tbl": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=gaia_dr3_source&spatial=Cone&objstr=150.03481492+%2B2.20960420&radius=90&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Csource_id%2Cref_epoch%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cruwe",
+    "bytes": 4232,
+    "sha256": "c1a5c580d9955e57458d2735b3e9d6744d0f9edece53447f36f94304a3da6a77",
+    "body_sha256": "9244f7069346d1183c92ee0515529247f4ed1321061e058a96d72eab5d20fca1",
+    "rows": 8,
+    "columns": [
+      "ra",
+      "dec",
+      "clon",
+      "clat",
+      "source_id",
+      "ref_epoch",
+      "pmra",
+      "pmdec",
+      "phot_g_mean_mag",
+      "ruwe",
+      "dist",
+      "angle"
+    ],
+    "retrieved_utc": "2026-12-21T21:50:41.256469+00:00"
+  }
+}

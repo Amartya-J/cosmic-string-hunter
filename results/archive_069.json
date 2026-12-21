@@ -1,0 +1,32 @@
+{
+  "tile": "069",
+  "url": "https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/acs_I_030mas_069_sci.fits.gz",
+  "catalog_url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=acs_iphot_sep07&spatial=Cone&objstr=149.477014168+%2B2.209464852&radius=441&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Cmag_auto%2Cmagerr_auto%2Cflux_radius%2Cflags%2Cmu_class",
+  "download_checked_utc": "2026-12-21T21:50:30.267882+00:00",
+  "part_size": 16777216,
+  "consumed_prefix_bytes": 335544320,
+  "sha256": {
+    "part-000.bin": "54707cf1a28a273e1d6bd4ffadbcf5e5fb0c7af1dc82c83efd67281f851c184c",
+    "part-001.bin": "ef9b7a3505fcde6efcdbaf52b26702f60ddcbf6e611831bd8e7e08fcf69f2acf",
+    "part-002.bin": "a0e507b6e515077abce2f1ed0c6d97cdd2762e731008d2c9797a840dd7718365",
+    "part-003.bin": "78886747e596566874ca6ad1930b51b24d8d6f354a2375dc5f794cff83bd1a96",
+    "part-004.bin": "052fd3aa138e3fc5667abdfa4d8322d6ca57a5cb36fcc1839cdaea4120fab725",
+    "part-005.bin": "1117946a2fc852616962279240ec81b8141937de712149bdaa6e11b142273a3a",
+    "part-006.bin": "d78d7f33385bec671eb6f0910c20f2b73c78fcac79d42a98644d91ffb203d726",
+    "part-007.bin": "142c2817734593933fa9b4fff9f376a4dc9ff6baf1e9f49c82695bc5c10a61a8",
+    "part-008.bin": "94b02d9a3e191b94f342413cf72c7fb11da87c72991db65149fea0450e3c34ea",
+    "part-009.bin": "41f6ef8c1a28f8763966d8048dbc5a2fda14e38f2103ca5f2e77a30972a030b6",
+    "part-010.bin": "559d8013a0df110203281ea66125e5b988f7e502e64682a55d248d3b8c78457c",
+    "part-011.bin": "ee69572c2ae714afbe0c5c0804bc466ca59bf26a9fb6cd0c21a7dadb08f53740",
+    "part-012.bin": "84c0b7430809e67bb72e599c491c466e9e0810052f7770d08b1e7fa3221ae04c",
+    "part-013.bin": "474240bad9c868d94e1d1de1f2ef4d02df3513be91e30f27be7dc1a0a7eb7e56",
+    "part-014.bin": "0f35d9f329fe5de2aaccf95ce7ce9f8a3fa34e50c5cf05ea815ffadfb10c4b7d",
+    "part-015.bin": "018e6682986a1839159c3b058190fe542991fc14a4eb038de8a1d3a59219c64c",
+    "part-016.bin": "2ae89795db24a56d3a4dc44e77922854a24e6711eb9adc3ff20f5754452e53a7",
+    "part-017.bin": "1c094d0bc16a81368bf5d438cebe54e9587501b35bac52cbddf6893fe84fb6c2",
+    "part-018.bin": "0e87962c7f20c39786cb5d4fb22be7596c577e6f1c5322fa2243e54d335651cf",
+    "part-019.bin": "bf665a993107fbd4d226fa04713cae4022de8f87aa42932b80424f1cec309697",
+    "catalog.tbl": "fabfc786eaefcf691bc5ed61f57703f5144b9f5e4896d7fd94af57a7d4c0bf84",
+    "strip.fits": "0929e6e851a6f2e1ec15db935869d82ba45967851247340652820c005acecbfb"
+  }
+}

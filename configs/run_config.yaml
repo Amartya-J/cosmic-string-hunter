@@ -1,0 +1,39 @@
+version: 1
+seed: 212066
+tile: '066'
+scale: 0.03
+url: https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/acs_I_030mas_066_sci.fits.gz
+bytes: 1557066255
+gator: https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query
+catalog: acs_iphot_sep07
+margin_arcsec: 6
+range_arcsec:
+- 0.2
+- 5.0
+splittings:
+- 0.2
+- 0.4
+- 0.8
+- 1.6
+- 3.2
+levels:
+- 100
+- 300
+- 900
+controls: 999
+trials: 50
+far: 0.05
+inputs:
+  066.tbl:
+    url: https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=acs_iphot_sep07&spatial=Cone&objstr=149.977359924+%2B2.209595771&radius=441&radunits=arcsec&outfmt=1&selcols=ra%2Cdec%2Cmag_auto%2Cmagerr_auto%2Cflux_radius%2Cflags%2Cmu_class
+    sha256: a56d9034537081f3f52ffeae2634b7cf9b0847a0b72b805eb54759a8e88dd0c0
+    download_utc: '2026-12-21T06:43:15.382038+00:00'
+    body_sha256: 8c7adde72e301daccb4768458762a63b9126c9c6dadc0e28dd40b8d5d7a64668
+  066.fits.gz:
+    url: https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/acs_I_030mas_066_sci.fits.gz
+    sha256: 210ed6a0b5ebb6866d71e4a2947bcd625a8f1f9da13b74f581f3cc11297a0d8f
+    download_utc: '2026-12-21T06:44:59.845111+00:00'
+  066.fits:
+    url: https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/acs_I_030mas_066_sci.fits.gz
+    sha256: 633b21e6fe0964f0b15ef54e72fe6484f0061a640b9e596ec90457198ff57860
+    download_utc: '2026-12-21T06:45:16.508725+00:00'

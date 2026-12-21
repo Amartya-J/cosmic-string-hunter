@@ -1,0 +1,12 @@
+{
+  "src/validation_archive.py": "23f1b9259e61e7591f077ffbfdc4a6841d2ac88cac61b05467ea36744535199e",
+  "src/validate_field.py": "13efbb129de40aca14da6b5a0a8a6ca85b49fbe5d721b4415832cfaa4d76f08e",
+  "src/development.py": "173b0afbc081ca2e7c65fb24d558f437a3671df55e39f50df1130808243deee6",
+  "src/ingest.py": "5f45b08b0e9038dea5e890ed6a99119eb2b79c40e4b7f9dfe2128d8ea87033b5",
+  "src/filter_study.py": "e2212d99f77172b834ea37815e509268deb065ac6ed4d41b47aa7a92a5557276",
+  "src/fields.py": "068f95e898fd97fcf33bbd64f91368d89ae2bfb71f37e7d9a632c7bf41d5fea4",
+  "src/base.py": "f7b92819c65a593ab1c978b15198b59ea501285c916cb1fd512e0c046ae6fd63",
+  "configs/validation_069.json": "18d78e6ea10407d9221be0dee110baba2d061f463433d9c47d4130a1c11da37d",
+  "results/ingest.json": "4ac763e39496810b7a858d0049ec8218347d56852fd06774aba22c02a4320404",
+  "results/filter_lock.json": "77540192b8ec95501ccd213cb58ebd163bbe01f2dd959cee3fb518d70a175656"
+}

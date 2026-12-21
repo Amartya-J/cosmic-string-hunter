@@ -1,0 +1,16 @@
+{
+  "id": "b939bfd127ee",
+  "seed": 212066,
+  "splits": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+  "files": {
+    "grid.py": "d0ebde8d01cae87ec3dacfd1647455114a2ed375be3b948fdea24783d68cdd42",
+    "fields.py": "068f95e898fd97fcf33bbd64f91368d89ae2bfb71f37e7d9a632c7bf41d5fea4",
+    "search.py": "19b62baf46864914a295dfe6f413ca9f45a76fca20199e31dbeb1694d830942b",
+    "inject.py": "a6a310c0c17499e38af08a339cf233a552b8194c91611790cdce96dea9c5ac51",
+    "base.py": "f7b92819c65a593ab1c978b15198b59ea501285c916cb1fd512e0c046ae6fd63",
+    "ingest.py": "5f45b08b0e9038dea5e890ed6a99119eb2b79c40e4b7f9dfe2128d8ea87033b5"
+  },
+  "config": "0eaadb827dff6dca0bcaadea06dc2ab87d78158a98515ad3c8afd20925e26fbe",
+  "recovery": "6 deg, 0.6 arcsec, 2 distinct matches within 3 px per image",
+  "target": 0.05
+}

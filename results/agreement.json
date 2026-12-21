@@ -1,0 +1,67 @@
+{
+  "checks": {
+    "sources": {
+      "observed": 24.0375,
+      "simulated": 25.54954954954955,
+      "limit": 4.953746416201564,
+      "passed": true
+    },
+    "npairs": {
+      "observed": 167.8375,
+      "simulated": 242.4834834834835,
+      "limit": 245.53122680364694,
+      "passed": true
+    },
+    "bin0": {
+      "observed": 26.0375,
+      "simulated": 33.650650650650654,
+      "limit": 24.645393291093402,
+      "passed": true
+    },
+    "bin1": {
+      "observed": 35.3375,
+      "simulated": 47.851851851851855,
+      "limit": 50.10746821958577,
+      "passed": true
+    },
+    "bin2": {
+      "observed": 53.0375,
+      "simulated": 83.66966966966967,
+      "limit": 94.7225721919118,
+      "passed": true
+    },
+    "bin3": {
+      "observed": 53.425,
+      "simulated": 77.31131131131131,
+      "limit": 78.60515376874712,
+      "passed": true
+    },
+    "A": {
+      "observed": 5.5625,
+      "simulated": 6.348348348348348,
+      "limit": 2.0981112741874024,
+      "passed": true
+    },
+    "B": {
+      "observed": 0.6834221661092946,
+      "simulated": 0.7188732633914415,
+      "limit": 0.15005500319820372,
+      "passed": true
+    }
+  },
+  "passed": true,
+  "A": {
+    "alarms": 1,
+    "rate": 0.0125,
+    "per_arcmin2": 0.1913687159417508
+  },
+  "B": {
+    "alarms": 6,
+    "rate": 0.075,
+    "per_arcmin2": 1.1482122956505048
+  },
+  "mock": 999,
+  "unique_blocks": 205,
+  "real": 80,
+  "area": 5.2255145
+}

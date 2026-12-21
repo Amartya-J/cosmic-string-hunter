@@ -1,4 +1,16 @@
 __pycache__/
+.pytest_cache/
+.venv/
+data/*/*
+!data/*/.gitkeep
+results/*
+!results/*.md
+!results/*.json
+!results/*.csv
+!results/*.svg
+!results/*.html
+reviews/
+__pycache__/
 .venv/
 .env
 .env.*
@@ -8,3 +20,10 @@ outputs/
 *.fits
 *.fits.gz
 *.parquet
+results/Cosmic_String_Review.html
+tools/upstream/
+paper/build/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.pdf

@@ -1,0 +1,39 @@
+{
+  "kind": "Simulated block controls vs untouched ACS",
+  "n_mock": 999,
+  "n_real": 80,
+  "distinct": 205,
+  "area_arcmin2": 5.2255145,
+  "A": {
+    "require_strictly_above": 18.0,
+    "at_boundary": 7,
+    "mock_exceed": 45,
+    "alarms": 1,
+    "validation_fraction": 0.0125,
+    "validation_ci": [
+      0.00031642252742346223,
+      0.06768778446392222
+    ],
+    "alarms_per_arcmin2": 0.1913687159417508,
+    "per_arcmin2_ci": [
+      0.004844269821445712,
+      1.0362659518242228
+    ]
+  },
+  "B": {
+    "require_strictly_above": 1.4438603429336883,
+    "at_boundary": 1,
+    "mock_exceed": 49,
+    "alarms": 6,
+    "validation_fraction": 0.075,
+    "validation_ci": [
+      0.028020546176747884,
+      0.15612793173607215
+    ],
+    "alarms_per_arcmin2": 1.1482122956505048,
+    "per_arcmin2_ci": [
+      0.4289804753464622,
+      2.3902401455178763
+    ]
+  }
+}

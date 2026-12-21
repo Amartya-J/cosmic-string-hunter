@@ -1,0 +1,132 @@
+{
+  "tile": "069",
+  "kind": "OBSERVED",
+  "role": "external detector validation",
+  "rows": 8192,
+  "center_distance_arcsec": 1799.9055810947832,
+  "cone_gap_arcsec": 917.9055810947832,
+  "registration": {
+    "n": 30,
+    "cells": 15,
+    "median_px": 0.13689476863722017,
+    "max_px": 1.8673375526111429,
+    "systematic_xy": [
+      0.04384336009374529,
+      0.015284815162529476
+    ],
+    "pass": true
+  },
+  "reference_in_strip": 4212,
+  "selected_in_strip": 1478,
+  "noise": {
+    "n": 499,
+    "pixel_sigma": 0.0025293206201749854,
+    "sum_sigma": 0.03368075427993845,
+    "correlation_factor": 1.902303838954437
+  },
+  "fields": 200,
+  "area_arcmin2": 13.085017750000002,
+  "counts": {
+    "Filtered": {
+      "detections": 5491,
+      "reference": 2620,
+      "selected": 911,
+      "archive_matches": 2115,
+      "matched": 726,
+      "close": 89,
+      "both": 60,
+      "one": 21,
+      "missing": 8,
+      "unmatched": 3376,
+      "recall": 0.7969264544456641,
+      "fraction": 0.1322163540338736,
+      "paired": 0.6741573033707865,
+      "f1": 0.5215139933423746,
+      "gate_pass": false
+    },
+    "Peaks": {
+      "detections": 4766,
+      "reference": 2620,
+      "selected": 911,
+      "archive_matches": 1776,
+      "matched": 707,
+      "close": 89,
+      "both": 55,
+      "one": 24,
+      "missing": 10,
+      "unmatched": 2990,
+      "recall": 0.7760702524698134,
+      "fraction": 0.1483424255140579,
+      "paired": 0.6179775280898876,
+      "f1": 0.4809098294069862,
+      "gate_pass": false
+    },
+    "Photutils": {
+      "detections": 6236,
+      "reference": 2620,
+      "selected": 911,
+      "archive_matches": 2132,
+      "matched": 733,
+      "close": 89,
+      "both": 62,
+      "one": 20,
+      "missing": 7,
+      "unmatched": 4104,
+      "recall": 0.8046103183315039,
+      "fraction": 0.11754329698524696,
+      "paired": 0.6966292134831461,
+      "f1": 0.48148148148148145,
+      "gate_pass": false
+    }
+  },
+  "paired": {
+    "windows": {
+      "groups": 200,
+      "both_fraction": {
+        "delta": 0.056179775280898875,
+        "ci95": [
+          -0.04395604395604396,
+          0.1584188601787008
+        ]
+      },
+      "selected_recall": {
+        "delta": 0.020856201975850714,
+        "ci95": [
+          -0.00448971698971699,
+          0.04691209852660937
+        ]
+      },
+      "unmatched_per_window": {
+        "delta": 1.93,
+        "ci95": [
+          0.715,
+          3.04
+        ]
+      }
+    },
+    "spatial_blocks": {
+      "groups": 21,
+      "both_fraction": {
+        "delta": 0.056179775280898875,
+        "ci95": [
+          -0.03334269662921348,
+          0.16883116883116883
+        ]
+      },
+      "selected_recall": {
+        "delta": 0.020856201975850714,
+        "ci95": [
+          0.002032314604522564,
+          0.0419977866061294
+        ]
+      },
+      "unmatched_per_window": {
+        "delta": 1.93,
+        "ci95": [
+          0.6608019077196096,
+          3.23233198319832
+        ]
+      }
+    }
+  }
+}

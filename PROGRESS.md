@@ -1,0 +1,45 @@
+# Progress
+- DONE 0 (3 passed).  environment, config and reproducibility. 1 CPU, 9.7 GiB RAM, 19 GiB free, Python 3.12.16. See requirements.txt.
+- DONE 1 Ingest tile 066, verify 30 positions, export 8134 galaxies, mask, noise and inspection sets. See verification below.
+- DONE 2 Verify perpendicular voting, weighted evidence and pixel provenance. See verification below.
+- DONE 3 injections, timing, calibration, split lock, metrics.
+- DONE 4 explorer, gallery.
+- DONE 5 clean demo, methods and release.
+- DONE 6 hardening and audit.
+- 2026-12-21T06:45:48+00:00 Phase 1 verification, 11 passed in 3.44s. Ingest tile 066, verify 30 positions, export 8134 galaxies, mask, noise and inspection sets.
+- Phase 2 troubleshooting. Initial ideal-line test 1 failed, 15 passed. Equal-support plateau chose 176 degrees instead of exact 0. Center-first vote order now resolves ties. 16 passed on repeat.
+- Phase 2 development diagnostics. 100 fields, 406 of 544 clean catalog entries matched, 2 of 10 archive pairs at 0.4–0.8 arcsec had two matches. Eight had a single match, an ambiguous merge or missed detection. No archive pairs below 0.4 in this subset. BLOCKED general sensitivity claims. Keep provisional range and report resolved support only.
+- 2026-12-21T06:47:59+00:00 Phase 2 verification, 18 passed in 3.25s. Verify perpendicular voting, weighted evidence and pixel provenance.
+- Phase 3 catalog injection and removal passed. Image benchmark 10 of 10 complete. 0.201511 s/trial, estimated 151.13 s grid and 201.31 s controls, 16.15 GB free. Full run authorized by local budget. Resume with python -m src grid.
+- 2026-12-21T06:52:15+00:00 Frozen split b939bfd127ee verified on mixed seed 9 replay. Five injection checks passed. Trial rows track coordinates, seed and provenance command. Calibration still running.
+- Calibration complete. 999 simulations of 205 distinct windows. Eight loose agreement tests passed, three calibration verification tests passed. Validation 1/80 A vs 6/80 B. BLOCKED equal-achieved-rate conclusion. See results/diagnostic.md. Original windows show excessive peaks in extended light. No retuning. Held-out injections running.
+- 2026-12-21T06:55:50+00:00 Additional development catalog test recovered six of seven injected pairs. Original path score 2, restored score 2. Six injection tests passed. Grid continues.
+- 2026-12-21T06:57:26+00:00 Phase 3 verification, 34 passed in 6.12 s. 750 trials in 219.32 s, 1079 controls in 216.18 s. Conditional on ≥2 resolved pairs, A 2/567 vs B 342/567. Run b939bfd127ee. Next test local explorer.
+- 2026-12-21T07:01:07+00:00 Phase 4, four viewer tests passed in 8.27 s. Streamlit AppTest ran simulated and observed fields with both rankings and zoom. Verified coordinate transforms at edges and 31 embedded PNGs. Browser screenshot check blocked by missing Chromium binary and CDN 403. Next run the portable demo in isolation.
+- 2026-12-21T07:03:51+00:00 Phase 5 verification, 39 passed in 14.71 s. Clean src and configs only demo matched field.json byte-for-byte. Phase 6 applies to verified pilot software. The scientific conclusion remains blocked.
+- 2026-12-21T07:03:57+00:00 DONE 6.1. Eight new property cases passed. Asymmetric PSF and nonfinite pixels also covered in previous tests.
+- 2026-12-21T07:04:50+00:00 DONE 6.2. Median of five dev microbenchmarks. Tree 2.88× vs brute force, cached stamps 5.22× vs uncached, vectorized voting 2.38× vs frozen search. One equivalence test over 12 random cases passed. Keep frozen implementation.
+- 2026-12-21T07:05:35+00:00 DONE 6.3. Development ablation guard passed. Baseline 19/30 localized, half width 18, removing faint penalty 16, excluding partial flags 19. No changes applied.
+- 2026-12-21T07:06:13+00:00 DONE 6.4. Two triage tests passed. Wider windows and checklists for all validation flags. No independent exposures provided.
+- 2026-12-21T07:07:19+00:00 DONE 6.5. Audit verified 1829 CSV rows against Parquet, recomputed both figures and metrics, checked 46 report values, seed and frozen code, and validated all three raw SHA-256 hashes. Prior work and provenance references checked separately.
+
+## Final handoff · b939bfd127ee
+
+- DONE 6.6. All 52 tests passed in 14.92 seconds with full data. The extracted portable layout passed 49 tests in 8.79 seconds and skipped three full-tile checks. Demo reproduced exactly in a fresh directory. See results/metrics.json, results/calibration.json and results/diagnostic.md.
+- Result limited to a single-tile injection stress test. Recovery among 567 resolved cases was 2 for A and 342 for B. Distinct validation alarm rates and oversegmentation preclude claiming improvement at equal false-alarm rates. No discovery claim.
+- BLOCKED public main update. Automatic approval review rejected the remote branch change. The supplied local Git history and source files include the work. Browser screenshot verification was unavailable. App logic and image integrity were tested.
+- Next mentor review. Open results/Cosmic_String_Review.html, then compare calibration halos in results/triage.md with independent reductions. Establish a deblending benchmark including extended objects in new development windows. Require fresh calibration and independent held-out sky before comparing revised algorithms. Verify archive acknowledgment text before publication.
+
+## Development follow-up
+- DONE compare source segmentation on the original development windows. Keep the locked survey files intact.
+- DONE compile paper source, verify figures and claims, distribute tool archives with checksums.
+- 2026-12-21T21:36:46+00:00 DONE three-detector comparison and tool verification. Three tests passed. Downloaded verified source releases for SEP and Photutils and AASTeX 7.0.2. Sample class compiled after adding ulem and building local pdflatex format. Initial archive check expected old class name. Corrected validation to aastex702.cls. Next test a Photutils aperture filter.
+- 2026-12-21T21:38:29+00:00 DONE filter check. Five development tests passed. Cut 2 frozen before checking 193 disjoint dev windows. Photutils after filtering matched 829/1007 selected objects and both members for 76/114 pairs. Peaks matched 764 and 51. The two lists still have different selections. No changes to the main survey.
+- 2026-12-21T21:41:51+00:00 DONE working paper and guide. AASTeX 7.0.2 compiled to four pages, two scientific figures and one table. All 61 tests passed in 28.78 seconds. Header uses a project label pending human authorship review. No submission or remote push.
+- 2026-12-21T21:42:31+00:00 Portable verification passed. Both figures regenerated from packaged data. 58 tests passed and three checks requiring the original archive skipped in 13.84 seconds. Mentor handoff starts in PAPER_GUIDE.md. Next scientific step is a new matched-selection calibration using independent sky. The main equal-rate claim remains blocked.
+
+## Independent field validation
+- DONE on ACS 069. The median offset was 0.137 pixel. The frozen filter matched 60/89 close pairs and peaks matched 55/89 across 200 windows. The window and block intervals both include zero. See [the comparison](results/validation_069.md) and page 4 of the paper.
+- DONE verify 14 small IRSA downloads and index 81 tiles and 577 pointings. The manifest, fetcher and indexes are in datasets/. Large raw images and caches remain external.
+- DONE 65 tests passed in the archive workspace. A clean checkout passed 56 with nine skips for optional upstream archives, raw data or review frames. Its pair table reproduced byte for byte. The offline pilot audit covered 1,829 rows and 46 reported values.
+- NEXT compare image coverage against ACS weight maps and align photometric selection using development sky. Preserve 069 as a completed check. Do not recalibrate path rankings until the selection and alarm-rate requirements are addressed.

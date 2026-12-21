@@ -1,0 +1,26 @@
+[
+  {
+    "group": "mock",
+    "x": 11872,
+    "y": 9856,
+    "local_peaks_on_original": 184,
+    "archive_objects": 15,
+    "clean_objects": 5,
+    "repeat_count": 4,
+    "median_pairs": 72.0,
+    "mean_pairs": 242.4834834834835,
+    "maximum_pairs": 16166
+  },
+  {
+    "group": "untouched",
+    "x": 6976,
+    "y": 7136,
+    "local_peaks_on_original": 98,
+    "archive_objects": 7,
+    "clean_objects": 2,
+    "repeat_count": 1,
+    "median_pairs": 65.0,
+    "mean_pairs": 167.8375,
+    "maximum_pairs": 4154
+  }
+]

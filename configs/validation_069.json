@@ -1,0 +1,11 @@
+{
+ "tile": "069", "first_rows": 8192, "archive_bytes": 938072565,
+ "url": "https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/acs_I_030mas_069_sci.fits.gz",
+ "max_windows": 200, "minimum_usable": 0.98, "seed_stream": 8069,
+ "match_radius_pixels": 3, "min_gap_pixels": 32, "pair_arcsec": [0.2,1.6],
+ "selection_cut": 2.0, "noise_unit_from_066": 0.0394026460868226,
+ "primary": "Difference in fraction of selected pairs with both members matched, filtered Photutils minus Peaks",
+ "interval": "95% paired percentile, 4000 draws resampling windows and separately 4x4 spatial blocks",
+ "detector_gate": "80% selected recall AND 80% selected match fraction. Stop path claims if unmet.",
+ "original_center": [149.977359924,2.209595771], "original_catalog_radius_arcsec": 441
+}
