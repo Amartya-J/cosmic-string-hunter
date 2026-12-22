@@ -1,0 +1,17 @@
+{
+  "field": 168,
+  "post_hoc": true,
+  "slope": 0.17644681554223127,
+  "intercept": -5.094726405740995,
+  "columns": 45,
+  "inliers": 44,
+  "pairs": 10,
+  "max_distance_px": 1.0135505717142934,
+  "median_distance_px": 0.27414009459804234,
+  "fraction_score_within": {
+    "1": 0.8623652580452218,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0
+  }
+}

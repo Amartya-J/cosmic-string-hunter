@@ -5,6 +5,12 @@ Can image similarity improve recovery of simulated straight strings at the same 
 
 The pilot cannot establish an equal-rate win. Of 567 simulated paths with at least two resolved pairs, geometry recovered 2 and similarity recovered 342. On untouched fields the alarm counts were 1/80 and 6/80. The geometry threshold required 19 supports for a six-pair injection. Extended light produced many extra peaks. These are measurements of a detector under stress. There is no discovery claim.
 
+## New Hubble field · 22 December 2026
+
+[Read the component study and independent review](docs/transfer089.md) · [Protocol](docs/transfer_protocol.md) · [All simulated paths](results/injections089.csv) · [All controls](results/control089.csv)
+
+On tile 089, similarity localized 79 of 150 simulated paths and geometry localized 57. The alarm-rate equivalence test failed. Geometry needed more detections than 126 images contained. All 20 detections in the strongest similarity alarm fell along one narrow streak. The comparison remains exploratory.
+
 ## Research audit · 22 December 2026
 
 [Read the audit, corrections and replay steps](docs/council_review.md) · [Scoring equations](docs/scoring.md) · [Empirical curves](results/review_curves.csv)

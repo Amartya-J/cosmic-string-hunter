@@ -1,0 +1,29 @@
+{
+  "code": {
+    "configs/components.json": "905e89742ee7de0240bc0e5c45e3b1d556fc92f95fa29e39fe35e6db5cd328d8",
+    "configs/run_config.yaml": "0eaadb827dff6dca0bcaadea06dc2ab87d78158a98515ad3c8afd20925e26fbe",
+    "results/splits.json": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+    "src/base.py": "f7b92819c65a593ab1c978b15198b59ea501285c916cb1fd512e0c046ae6fd63",
+    "src/fields.py": "068f95e898fd97fcf33bbd64f91368d89ae2bfb71f37e7d9a632c7bf41d5fea4",
+    "src/ingest.py": "5f45b08b0e9038dea5e890ed6a99119eb2b79c40e4b7f9dfe2128d8ea87033b5",
+    "src/search.py": "19b62baf46864914a295dfe6f413ca9f45a76fca20199e31dbeb1694d830942b",
+    "src/search_candidate.py": "74ee2c94ad38bc1cbab0b02b1ad4e9aed0d5d05b4b478f88f5ba810d8032242b",
+    "src/inject.py": "a6a310c0c17499e38af08a339cf233a552b8194c91611790cdce96dea9c5ac51",
+    "src/components.py": "d57b22f6697b55146135db48a0e2e923891c7faeea2d194cfded39ef1a898a8e",
+    "src/review_wide.py": "3b3b9dd942dbb9724fcb231d71e459114317950e491f7c2e8f5fd631a99fab8b"
+  },
+  "seconds": [
+    0.24908233199994356,
+    0.22235512999998264,
+    0.34748859799992715,
+    3.679656616999978,
+    0.6175236569999925,
+    0.40232172900005025,
+    0.9481488149999677,
+    10.663963851000062,
+    0.10092618200008019,
+    6.510326737000014
+  ],
+  "projected_s": 213.676142832,
+  "free_bytes": 10095054848
+}

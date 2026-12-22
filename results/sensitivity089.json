@@ -1,0 +1,52 @@
+{
+  "geometry": {
+    "cutoffs": [
+      14.0,
+      27.0
+    ],
+    "alarms": [
+      3.0,
+      11.0
+    ],
+    "ranks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "full": {
+    "cutoffs": [
+      1.3354448543404607,
+      2.1203801753426603
+    ],
+    "alarms": [
+      2.0,
+      12.0
+    ],
+    "ranks": [
+      1,
+      12,
+      28
+    ]
+  },
+  "seed": 890225,
+  "draws": 10000,
+  "alarm_difference": [
+    -4.0,
+    6.0
+  ],
+  "scope": "Resample calibration windows jointly with replacement, hold observed sky fixed. Percentile ranges omit spatial dependence and new-sky uncertainty. Column and rank diagnostics selected after observing alarms. No exclusion.",
+  "p95pairs": {
+    "audit": 560.799999999999,
+    "calibration": 928.75
+  },
+  "high_x": {
+    "minimum_x": 10464,
+    "eligible": 84,
+    "alarms": 8,
+    "all_windows": 180
+  }
+}

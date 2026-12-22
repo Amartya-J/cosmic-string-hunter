@@ -1,0 +1,93 @@
+{
+  "agreement": {
+    "checks": {
+      "sources": {
+        "observed": 25.216666666666665,
+        "simulated": 27.4025974025974,
+        "limit": 5.043333333333333,
+        "passed": true
+      },
+      "npairs": {
+        "observed": 178.34444444444443,
+        "simulated": 189.03896103896105,
+        "limit": 118.57883291802159,
+        "passed": true
+      },
+      "bin0": {
+        "observed": 22.094444444444445,
+        "simulated": 23.506493506493506,
+        "limit": 9.977674003264953,
+        "passed": true
+      },
+      "bin1": {
+        "observed": 33.21666666666667,
+        "simulated": 36.46103896103896,
+        "limit": 20.951065667698654,
+        "passed": true
+      },
+      "bin2": {
+        "observed": 62.21666666666667,
+        "simulated": 65.49350649350649,
+        "limit": 45.17424890850618,
+        "passed": true
+      },
+      "bin3": {
+        "observed": 60.81666666666667,
+        "simulated": 63.577922077922075,
+        "limit": 46.27006639710368,
+        "passed": true
+      },
+      "A": {
+        "observed": 5.972222222222222,
+        "simulated": 6.292207792207792,
+        "limit": 1.6817760371476578,
+        "passed": true
+      },
+      "B": {
+        "observed": 0.7057553527029524,
+        "simulated": 0.7468174067472658,
+        "limit": 0.15257503668272682,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  "calibration": 154,
+  "observed": 180,
+  "geometry": {
+    "strict_cutoff": 20.0,
+    "ties": 1,
+    "calibration_above": 6,
+    "alarms": 6,
+    "ci95": [
+      0.012329158330055828,
+      0.07113766889368814
+    ],
+    "rate": 0.03333333333333333
+  },
+  "full": {
+    "strict_cutoff": 1.7868043302683987,
+    "ties": 1,
+    "calibration_above": 6,
+    "alarms": 3,
+    "ci95": [
+      0.003450344196954466,
+      0.04793220049639057
+    ],
+    "rate": 0.016666666666666666
+  },
+  "difference": {
+    "n": 180,
+    "A_only": 5,
+    "B_only": 2,
+    "both": 1,
+    "neither": 172,
+    "B_minus_A": -0.016666666666666666,
+    "ci95": [
+      -0.0684697873509956,
+      0.03678705656414992
+    ]
+  },
+  "both_cover_target": false,
+  "equivalent": false
+}

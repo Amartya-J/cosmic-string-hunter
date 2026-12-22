@@ -1,0 +1,38 @@
+{
+  "files": {
+    "configs/components.json": "905e89742ee7de0240bc0e5c45e3b1d556fc92f95fa29e39fe35e6db5cd328d8",
+    "configs/run_config.yaml": "0eaadb827dff6dca0bcaadea06dc2ab87d78158a98515ad3c8afd20925e26fbe",
+    "results/splits.json": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+    "src/base.py": "f7b92819c65a593ab1c978b15198b59ea501285c916cb1fd512e0c046ae6fd63",
+    "src/fields.py": "068f95e898fd97fcf33bbd64f91368d89ae2bfb71f37e7d9a632c7bf41d5fea4",
+    "src/ingest.py": "5f45b08b0e9038dea5e890ed6a99119eb2b79c40e4b7f9dfe2128d8ea87033b5",
+    "src/search.py": "19b62baf46864914a295dfe6f413ca9f45a76fca20199e31dbeb1694d830942b",
+    "src/search_candidate.py": "74ee2c94ad38bc1cbab0b02b1ad4e9aed0d5d05b4b478f88f5ba810d8032242b",
+    "src/inject.py": "a6a310c0c17499e38af08a339cf233a552b8194c91611790cdce96dea9c5ac51",
+    "src/components.py": "d57b22f6697b55146135db48a0e2e923891c7faeea2d194cfded39ef1a898a8e",
+    "src/review_wide.py": "3b3b9dd942dbb9724fcb231d71e459114317950e491f7c2e8f5fd631a99fab8b",
+    "results/fields089.json": "ac5e8bdba213949d981481dae686c90c27d048a7380b2d1141638d40b0e7ab6b",
+    "results/component_benchmark.json": "f1a4e3cf154c6c631df4829dcf88a925f56d988fdd286ea05e7a0e6771b36235",
+    "results/strip089.json": "8676e159949d61c4f723774abad7e70a51ad9125f81d8c634087b509a5485d58",
+    "results/wide_benchmark.json": "ed7ba5373fc9f97c86bcee84e0fec9bedc9acece62d2cad847b24275f6e9dadf",
+    "src/strip089.py": "1c4ec9836927a1791cf689cf2cce4166c67e3e431fbca51fbc1215c90f1d3491",
+    "src/prepare089.py": "10ced8db99a2135e48b23739c6ef1ca2eb4f36ef6ccd85808b5320134c4805f4",
+    "src/transfer089.py": "fdbfe82def1c6c07272e2cc14f33407c85cdb04df5d6bc17231f8ee65a8717c1",
+    "src/grid.py": "d0ebde8d01cae87ec3dacfd1647455114a2ed375be3b948fdea24783d68cdd42",
+    "src/review_statistics.py": "798186aaf80f4d70d76a9287992d3d858a35460ef74a9d4280eb9992cc0a07ab"
+  },
+  "seconds": [
+    0.08990301400012868,
+    0.3244105179999224,
+    0.1974961319999693,
+    0.11921934499991949,
+    0.11728085700019619,
+    7.2525155099999665,
+    0.14890294799988624,
+    0.1832669220000298,
+    0.08157369200011999,
+    1.9631313140000657
+  ],
+  "projected_s": 507.1206921968099,
+  "free_gb": 8.731275264
+}

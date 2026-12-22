@@ -1,0 +1,14 @@
+{
+ "version": 1, "seed": 22892026, "development_tile": "066", "fit_windows": 90,
+ "grid": "All 15 pilot cells, shuffled in blocks. Six repeats per cell in fit. One trial per window.",
+ "weights": ["geometry","full","no_corr","no_flux","no_size","no_angle","no_residual","no_faint","corr_only"],
+ "development_endpoint": "Paired change in correct localization before threshold, full minus each ablation, and null scores on the same windows. No model selection.",
+ "fresh": {"tile":"089","rows":12288,"bytes":{"sci":1556889466,"wht":1461080564},
+           "step":576,"start":96,"min_usable":0.98,"max_per_role":180,
+           "x_bands":[[0,11],[12,23],[24,35]],"roles":["calibration","audit","injection"],
+           "objectives":["geometry","full"],"target":0.05,"margin":0.02,
+           "primary":"Two-sided conservative paired 95% interval for full minus geometry must fit strictly inside +/-2 percentage points and both marginal exact intervals must cover 5%.",
+           "secondary":"If mean agreement passes, run a balanced grid on the separate injection band. If equivalence fails label results exploratory only. Use strict empirical tails without randomization. No retuning.",
+           "psf":"Fixed 066 development stellar kernels, nearest five at the same detector coordinates modulo the width of the development band. Surrogate only.",
+           "mask":"Finite science and positive finite weight intersected with the catalog mask. Frozen local robust noise estimates in detection and stamps. No additional aperture filter."}
+}

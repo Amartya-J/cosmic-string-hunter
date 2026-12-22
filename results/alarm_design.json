@@ -1,0 +1,248 @@
+{
+  "seed": 890223,
+  "draws_per_case": 50000,
+  "kind": "SIMULATED iid pairs, fixed 5% rates, no sky or calibration uncertainty",
+  "zero_discordance_bound_at_180": 0.024050652935059702,
+  "grid": [
+    {
+      "n": 180,
+      "discordance": 0.02,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 180,
+      "discordance": 0.05,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 180,
+      "discordance": 0.08,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 180,
+      "discordance": 0.1,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 500,
+      "discordance": 0.02,
+      "interval_pass": 0.06928,
+      "both_conditions": 0.06482
+    },
+    {
+      "n": 500,
+      "discordance": 0.05,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 500,
+      "discordance": 0.08,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 500,
+      "discordance": 0.1,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 1000,
+      "discordance": 0.02,
+      "interval_pass": 0.70898,
+      "both_conditions": 0.67254
+    },
+    {
+      "n": 1000,
+      "discordance": 0.05,
+      "interval_pass": 0.00142,
+      "both_conditions": 0.00114
+    },
+    {
+      "n": 1000,
+      "discordance": 0.08,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 1000,
+      "discordance": 0.1,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 1500,
+      "discordance": 0.02,
+      "interval_pass": 0.95672,
+      "both_conditions": 0.89668
+    },
+    {
+      "n": 1500,
+      "discordance": 0.05,
+      "interval_pass": 0.17728,
+      "both_conditions": 0.17122
+    },
+    {
+      "n": 1500,
+      "discordance": 0.08,
+      "interval_pass": 6e-05,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 1500,
+      "discordance": 0.1,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 2000,
+      "discordance": 0.02,
+      "interval_pass": 0.9958,
+      "both_conditions": 0.93298
+    },
+    {
+      "n": 2000,
+      "discordance": 0.05,
+      "interval_pass": 0.55204,
+      "both_conditions": 0.53308
+    },
+    {
+      "n": 2000,
+      "discordance": 0.08,
+      "interval_pass": 0.02966,
+      "both_conditions": 0.02868
+    },
+    {
+      "n": 2000,
+      "discordance": 0.1,
+      "interval_pass": 0.0,
+      "both_conditions": 0.0
+    },
+    {
+      "n": 3000,
+      "discordance": 0.02,
+      "interval_pass": 0.99998,
+      "both_conditions": 0.93028
+    },
+    {
+      "n": 3000,
+      "discordance": 0.05,
+      "interval_pass": 0.9053,
+      "both_conditions": 0.84962
+    },
+    {
+      "n": 3000,
+      "discordance": 0.08,
+      "interval_pass": 0.518,
+      "both_conditions": 0.5064
+    },
+    {
+      "n": 3000,
+      "discordance": 0.1,
+      "interval_pass": 0.24914,
+      "both_conditions": 0.2469
+    },
+    {
+      "n": 4000,
+      "discordance": 0.02,
+      "interval_pass": 1.0,
+      "both_conditions": 0.929
+    },
+    {
+      "n": 4000,
+      "discordance": 0.05,
+      "interval_pass": 0.98516,
+      "both_conditions": 0.90902
+    },
+    {
+      "n": 4000,
+      "discordance": 0.08,
+      "interval_pass": 0.80738,
+      "both_conditions": 0.77468
+    },
+    {
+      "n": 4000,
+      "discordance": 0.1,
+      "interval_pass": 0.61082,
+      "both_conditions": 0.59988
+    },
+    {
+      "n": 6000,
+      "discordance": 0.02,
+      "interval_pass": 1.0,
+      "both_conditions": 0.93216
+    },
+    {
+      "n": 6000,
+      "discordance": 0.05,
+      "interval_pass": 0.99982,
+      "both_conditions": 0.91978
+    },
+    {
+      "n": 6000,
+      "discordance": 0.08,
+      "interval_pass": 0.9791,
+      "both_conditions": 0.90888
+    },
+    {
+      "n": 6000,
+      "discordance": 0.1,
+      "interval_pass": 0.92058,
+      "both_conditions": 0.87382
+    },
+    {
+      "n": 8000,
+      "discordance": 0.02,
+      "interval_pass": 1.0,
+      "both_conditions": 0.92586
+    },
+    {
+      "n": 8000,
+      "discordance": 0.05,
+      "interval_pass": 1.0,
+      "both_conditions": 0.91448
+    },
+    {
+      "n": 8000,
+      "discordance": 0.08,
+      "interval_pass": 0.99848,
+      "both_conditions": 0.91236
+    },
+    {
+      "n": 8000,
+      "discordance": 0.1,
+      "interval_pass": 0.98858,
+      "both_conditions": 0.91134
+    },
+    {
+      "n": 10000,
+      "discordance": 0.02,
+      "interval_pass": 1.0,
+      "both_conditions": 0.9244
+    },
+    {
+      "n": 10000,
+      "discordance": 0.05,
+      "interval_pass": 1.0,
+      "both_conditions": 0.91332
+    },
+    {
+      "n": 10000,
+      "discordance": 0.08,
+      "interval_pass": 0.99992,
+      "both_conditions": 0.9058
+    },
+    {
+      "n": 10000,
+      "discordance": 0.1,
+      "interval_pass": 0.99854,
+      "both_conditions": 0.90656
+    }
+  ]
+}
