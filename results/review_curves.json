@@ -1,0 +1,98 @@
+{
+  "run": "b939bfd127ee",
+  "inputs": {
+    "trials.csv": "6092b22cdebcbd3523f3aa3caf0affb8069de5ba1c55b12bb4ca7e675aaf5f3b",
+    "controls.csv": "81a0c3c1f2affea5a9556c2a8f4e01a438a2f3594ef196a69d8b6eba49203d26",
+    "metrics.json": "261eff48f8718c7d5d90f4e4e3dd9dea176c76cbca9a1c4614d455ee7a759d6f"
+  },
+  "draws": 10000,
+  "seed": 661222,
+  "limit": 0.05,
+  "note": "Exploratory only. Jointly resample A/B on 279 test windows and independently on 80 observed controls. Rates include all 750 trials. Score counts any alert, path also requires frozen localization. Mean is raw partial area divided by 0.05. Delta is B minus A. Marginal percentile ranges omit cross-window dependence, pipeline selection and new-field variation. No settings chosen for future use.",
+  "metrics": {
+    "score_at5_A": {
+      "estimate": 0.15066666666666667,
+      "percentile95": [
+        0.057270350941474,
+        0.2690288713910761
+      ]
+    },
+    "score_mean0to5_A": {
+      "estimate": 0.068,
+      "percentile95": [
+        0.0177859320857485,
+        0.18074416249197747
+      ]
+    },
+    "path_at5_A": {
+      "estimate": 0.009333333333333334,
+      "percentile95": [
+        0.0,
+        0.038310381763155855
+      ]
+    },
+    "path_mean0to5_A": {
+      "estimate": 0.0025,
+      "percentile95": [
+        0.0,
+        0.017929038014608226
+      ]
+    },
+    "score_at5_B": {
+      "estimate": 0.6786666666666666,
+      "percentile95": [
+        0.5991902834008097,
+        0.7210542042356888
+      ]
+    },
+    "score_mean0to5_B": {
+      "estimate": 0.6323333333333333,
+      "percentile95": [
+        0.5840026104417672,
+        0.6907558436027927
+      ]
+    },
+    "path_at5_B": {
+      "estimate": 0.456,
+      "percentile95": [
+        0.42338586575918064,
+        0.48620484042265943
+      ]
+    },
+    "path_mean0to5_B": {
+      "estimate": 0.448,
+      "percentile95": [
+        0.4155715079450383,
+        0.4802285437550021
+      ]
+    },
+    "score_at5_delta": {
+      "estimate": 0.528,
+      "percentile95": [
+        0.4131875670248523,
+        0.6238383621477394
+      ]
+    },
+    "score_mean0to5_delta": {
+      "estimate": 0.5643333333333334,
+      "percentile95": [
+        0.4594495759539785,
+        0.6396971580443483
+      ]
+    },
+    "path_at5_delta": {
+      "estimate": 0.44666666666666666,
+      "percentile95": [
+        0.4062491554054054,
+        0.4782622978917899
+      ]
+    },
+    "path_mean0to5_delta": {
+      "estimate": 0.4455,
+      "percentile95": [
+        0.4108084335828091,
+        0.47610473006316617
+      ]
+    }
+  }
+}

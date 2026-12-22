@@ -1,0 +1,31 @@
+{
+  "kind": "SIMULATED",
+  "times": [
+    0.30281549600005064,
+    0.29450226399995927,
+    1.0082348409999895,
+    0.6627308430000198,
+    0.36750071199998047,
+    1.5741494819999957,
+    0.31805886699999064,
+    1.026332865000029,
+    0.29602045399997223,
+    0.7647871990000112
+  ],
+  "estimated_seconds": 66.15133022999999,
+  "stars": 50,
+  "hashes": {
+    "src/review_wide.py": "3b3b9dd942dbb9724fcb231d71e459114317950e491f7c2e8f5fd631a99fab8b",
+    "src/inject.py": "a6a310c0c17499e38af08a339cf233a552b8194c91611790cdce96dea9c5ac51",
+    "src/search.py": "19b62baf46864914a295dfe6f413ca9f45a76fca20199e31dbeb1694d830942b",
+    "src/search_candidate.py": "74ee2c94ad38bc1cbab0b02b1ad4e9aed0d5d05b4b478f88f5ba810d8032242b",
+    "src/fields.py": "068f95e898fd97fcf33bbd64f91368d89ae2bfb71f37e7d9a632c7bf41d5fea4",
+    "src/base.py": "f7b92819c65a593ab1c978b15198b59ea501285c916cb1fd512e0c046ae6fd63",
+    "src/ingest.py": "5f45b08b0e9038dea5e890ed6a99119eb2b79c40e4b7f9dfe2128d8ea87033b5",
+    "results/splits.json": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+    "data/processed/reference.parquet": "23ec321000a8fef6429220bd452e9fa4f8e7f866426ffaa10d0c0e9d5100ab23",
+    "data/processed/mask.fits": "c81558d7368ae899615f5434c1c3390277fdae0a121bb975fe11d03506582116",
+    "data/raw/066.fits": "633b21e6fe0964f0b15ef54e72fe6484f0061a640b9e596ec90457198ff57860",
+    "configs/run_config.yaml": "0eaadb827dff6dca0bcaadea06dc2ab87d78158a98515ad3c8afd20925e26fbe"
+  }
+}

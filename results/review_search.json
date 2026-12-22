@@ -1,0 +1,93 @@
+{
+  "kind": "SIMULATED",
+  "purpose": "Frozen implementation counterexamples only",
+  "sha256": {
+    "search.py": "19b62baf46864914a295dfe6f413ca9f45a76fca20199e31dbeb1694d830942b",
+    "inject.py": "a6a310c0c17499e38af08a339cf233a552b8194c91611790cdce96dea9c5ac51"
+  },
+  "order": [
+    {
+      "x_arcsec": [
+        -3,
+        -1,
+        1,
+        3
+      ],
+      "edges": 5,
+      "geometry_score": 2
+    },
+    {
+      "x_arcsec": [
+        -1,
+        -3,
+        1,
+        3
+      ],
+      "edges": 5,
+      "geometry_score": 1
+    }
+  ],
+  "greedy": {
+    "similarity_score": 1.0,
+    "reported_drop": -0.5,
+    "exact_at_zero": 1.5,
+    "disjoint_edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ]
+  },
+  "mask": [
+    {
+      "masked_pixel": 0.0,
+      "accepted": true,
+      "stamp_sample": 0.04259874,
+      "correlation": 0.99999608
+    },
+    {
+      "masked_pixel": 100.0,
+      "accepted": true,
+      "stamp_sample": 40.04259874,
+      "correlation": 0.02863351
+    }
+  ],
+  "tie": {
+    "grazing_first": {
+      "A": {
+        "score": 6,
+        "theta_deg": 90,
+        "rho_arcsec": 1.56,
+        "supports": 6,
+        "localized": false
+      },
+      "B": {
+        "score": 6.0,
+        "theta_deg": 90,
+        "rho_arcsec": 1.56,
+        "supports": 6,
+        "localized": false
+      }
+    },
+    "grazing_last": {
+      "A": {
+        "score": 6,
+        "theta_deg": 90,
+        "rho_arcsec": 0.0,
+        "supports": 6,
+        "localized": true
+      },
+      "B": {
+        "score": 6.0,
+        "theta_deg": 90,
+        "rho_arcsec": 0.0,
+        "supports": 6,
+        "localized": true
+      }
+    }
+  }
+}

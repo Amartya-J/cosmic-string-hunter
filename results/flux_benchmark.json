@@ -1,0 +1,30 @@
+{
+  "kind": "SIMULATED",
+  "utc": "2026-12-22T03:20:22.789847+00:00",
+  "hashes": {
+    "configs/flux_probe.json": "6502f42fa71c6b827d8eec15933112726b9d1e18695fd7b0abf51abc461a192b",
+    "src/flux_probe.py": "b2ef0f01a148352d5ec1acd7622f7af24b3cd193094277b201b578bd454504c1",
+    "src/neighbor_sky.py": "1d2f5fa21e694ec8a0f9566ab617beb6ed97816c548b7fb6ca6515799326c2b5",
+    "src/selection.py": "3e4fe5843976aff60c2903996d0392cca09c9bce5f24e96e46e3d5b9cdd33f2a",
+    "src/development.py": "173b0afbc081ca2e7c65fb24d558f437a3671df55e39f50df1130808243deee6",
+    "src/filter_study.py": "e2212d99f77172b834ea37815e509268deb065ac6ed4d41b47aa7a92a5557276",
+    "results/selection_lock.json": "c07ded663594757451ece4dedc2e158699386f4ba4e7c89dbfe069ebe3fe563a",
+    "results/splits.json": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+    "data/processed/mask.fits": "c81558d7368ae899615f5434c1c3390277fdae0a121bb975fe11d03506582116",
+    "data/processed/reference.parquet": "23ec321000a8fef6429220bd452e9fa4f8e7f866426ffaa10d0c0e9d5100ab23"
+  },
+  "seconds": [
+    0.10472972799999525,
+    0.08107796100000542,
+    0.0880618339999728,
+    0.061667742999986785,
+    0.06929274600003055,
+    0.0740091840000332,
+    0.0493946949999895,
+    0.05584931499998902,
+    0.04726735799999915,
+    0.05204998499999647
+  ],
+  "estimated_seconds": 34.1700274499999,
+  "free_gb": 12.945420288
+}

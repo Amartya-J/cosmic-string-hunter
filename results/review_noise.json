@@ -1,0 +1,11 @@
+{
+  "total": 499,
+  "centers": {
+    "fit": 41,
+    "check": 66,
+    "calibration": 73,
+    "untouched": 24,
+    "test": 82
+  },
+  "outside": 213
+}

@@ -1,0 +1,189 @@
+{
+  "shift_arcsec": 10,
+  "angle_deg": [
+    0,
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240,
+    270,
+    300,
+    330
+  ],
+  "footprint_arcsec": 79,
+  "note": "Counts and shifts use the inner 79 arcsec. Median COSMOS2020 minus ACS offsets and quadrant [unique,total] use the original 89 arcsec sample. flag1_total counts flag_combined=1 and total rows across each 90 arcsec cone quadrant. The 12 rotations reuse sky. Do not treat them as independent trials or use them to correct the catalog.",
+  "cones": {
+    "center": {
+      "n": 160,
+      "original_unique": 132,
+      "east_mas": -98.92629525030225,
+      "north_mas": 18.000000775346884,
+      "quadrants": {
+        "NE": [
+          25,
+          32
+        ],
+        "SE": [
+          21,
+          29
+        ],
+        "NW": [
+          52,
+          61
+        ],
+        "SW": [
+          52,
+          62
+        ]
+      },
+      "flag1_total": {
+        "NE": [
+          4,
+          318
+        ],
+        "SE": [
+          64,
+          274
+        ],
+        "NW": [
+          15,
+          304
+        ],
+        "SW": [
+          23,
+          309
+        ]
+      },
+      "shifted_unique": [
+        8,
+        5,
+        7,
+        3,
+        4,
+        9,
+        10,
+        5,
+        5,
+        8,
+        6,
+        4
+      ]
+    },
+    "north": {
+      "n": 80,
+      "original_unique": 65,
+      "east_mas": -104.31718881435654,
+      "north_mas": 7.200002175343234,
+      "quadrants": {
+        "NE": [
+          29,
+          36
+        ],
+        "SE": [
+          28,
+          37
+        ],
+        "NW": [
+          12,
+          15
+        ],
+        "SW": [
+          20,
+          23
+        ]
+      },
+      "flag1_total": {
+        "NE": [
+          96,
+          288
+        ],
+        "SE": [
+          3,
+          308
+        ],
+        "NW": [
+          12,
+          312
+        ],
+        "SW": [
+          12,
+          283
+        ]
+      },
+      "shifted_unique": [
+        2,
+        4,
+        3,
+        0,
+        2,
+        5,
+        2,
+        3,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    "south": {
+      "n": 79,
+      "original_unique": 48,
+      "east_mas": -122.31320355382385,
+      "north_mas": -5.399997955342812,
+      "quadrants": {
+        "NE": [
+          10,
+          36
+        ],
+        "SE": [
+          12,
+          14
+        ],
+        "NW": [
+          30,
+          36
+        ],
+        "SW": [
+          12,
+          14
+        ]
+      },
+      "flag1_total": {
+        "NE": [
+          95,
+          136
+        ],
+        "SE": [
+          74,
+          209
+        ],
+        "NW": [
+          22,
+          324
+        ],
+        "SW": [
+          53,
+          299
+        ]
+      },
+      "shifted_unique": [
+        1,
+        4,
+        1,
+        8,
+        1,
+        2,
+        0,
+        1,
+        4,
+        2,
+        1,
+        6
+      ]
+    }
+  }
+}

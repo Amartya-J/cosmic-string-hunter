@@ -5,7 +5,15 @@ Can image similarity improve recovery of simulated straight strings at the same 
 
 The pilot cannot establish an equal-rate win. Of 567 simulated paths with at least two resolved pairs, geometry recovered 2 and similarity recovered 342. On untouched fields the alarm counts were 1/80 and 6/80. The geometry threshold required 19 supports for a six-pair injection. Extended light produced many extra peaks. These are measurements of a detector under stress. There is no discovery claim.
 
-## Latest results
+## Research audit · 22 December 2026
+
+[Read the audit, corrections and replay steps](docs/council_review.md) · [Scoring equations](docs/scoring.md) · [Empirical curves](results/review_curves.csv)
+
+At four alarms per 80 observed windows, the saved rankings localized 4–7 of 750 simulated paths for geometry and 342 for similarity. This retrospective comparison cannot isolate the effect of weighting. Reversing the pair list changed 30 of 100 localization decisions in a new wide-separation simulation. A separate prototype uses general-graph matching and explicit ties. It has no calibrated alarm threshold.
+
+The expanded COSMOS2020 screen covers 544 fitting galaxies. Only 11/58 close pairs have two unique positions. The audit includes 500 controlled flux measurements, shifted-position controls and all 100 new simulated paths.
+
+## Earlier results
 
 [Masking neighboring sources](results/neighbor_sky.md) recovered two more close pairs in the original 100 fitting windows. It also added 86 detections without a catalog counterpart. The detector is unchanged. The [expanded data collection](datasets/README.md) includes three disjoint cones and a counterpart screen for all 544 selected galaxies on those windows.
 

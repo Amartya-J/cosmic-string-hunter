@@ -1,0 +1,65 @@
+{
+  "tile": "066",
+  "role": "post hoc audit of first 100 fitting windows only",
+  "scope": "Same galaxy cuts and original usable mask. Flagged rows are not ground truth.",
+  "bins": "[0.2,0.5], (0.5,0.6], (0.6,1.0], (1.0,1.6] arcsec. Pairs can share galaxies.",
+  "screen": "Original three cones with a 1 arcsec margin and reciprocal 0.5 arcsec uniqueness.",
+  "inputs": {
+    "fit_counterparts.csv": "47f09e1d3b3593137cf2c9b688dd471d0f4f7d9c9d1c8642847640940c98c23c",
+    "fit_pair_coverage.csv": "aec51cf137a527473a0fb552df1a27b591f088f9e098e1f0102d86e16385d810"
+  },
+  "rows_before_flags": 586,
+  "rows_after_flags": 544,
+  "all_pairs": {
+    "before_flags": 104,
+    "after_flags": 58,
+    "both_in_footprint": 45,
+    "both_unique_cosmos2020": 11
+  },
+  "by_separation": [
+    {
+      "upper_arcsec": 0.5,
+      "before_flags": 11,
+      "after_flags": 3,
+      "both_in_footprint": 2,
+      "both_unique_cosmos2020": 0
+    },
+    {
+      "upper_arcsec": 0.6,
+      "before_flags": 12,
+      "after_flags": 3,
+      "both_in_footprint": 2,
+      "both_unique_cosmos2020": 0
+    },
+    {
+      "upper_arcsec": 1.0,
+      "before_flags": 31,
+      "after_flags": 17,
+      "both_in_footprint": 14,
+      "both_unique_cosmos2020": 0
+    },
+    {
+      "upper_arcsec": 1.6,
+      "before_flags": 50,
+      "after_flags": 35,
+      "both_in_footprint": 27,
+      "both_unique_cosmos2020": 11
+    }
+  ],
+  "selected_pair_members": {
+    "total": 106,
+    "covered": 84,
+    "unique_cosmos2020": 40
+  },
+  "other_selected": {
+    "total": 438,
+    "covered": 311,
+    "unique_cosmos2020": 263
+  },
+  "min_two_unique_arcsec": 1.1741256630289667,
+  "mask": {
+    "sha256": "c81558d7368ae899615f5434c1c3390277fdae0a121bb975fe11d03506582116",
+    "checked": 586,
+    "masked": 0
+  }
+}

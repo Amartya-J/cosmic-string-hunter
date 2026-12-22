@@ -56,3 +56,13 @@
 - DONE cross-match 544 fitting galaxies. 395 fall inside the search footprint. Of 45 covered pairs, 11 have unique COSMOS2020 positions on both sides.
 - DONE replay 100 fitting windows. Neighbor masking recovered 37/58 pairs versus 35/58 with the simple ring, adding 86 unmatched detections. See results/neighbor_sky.md. The suite passed 75 tests in 15.55 seconds, with two external-input skips.
 - NEXT test background bias against known injected fluxes on development sky. Time ten injections before expanding. Keep the 193-window check and tile 069 frozen.
+
+## Internal research council
+- DONE Four independent AI reviews of c192106. Added reproducible selection, search, statistics and noise provenance audits. These are internal checks, not external peer review.
+- DONE 14 new COSMOS2020 queries cover 149 previously unscreened positions. An offline refetch check confirmed every table checksum and schema. There are 426 unique positional associations among 544 galaxies, yet only 11/58 fully matched pairs.
+- DONE 10 simulated timing injections averaged 0.0683 s, estimating 34.17 s for 500 trials. With 12.95 GB free the 500 controlled images then took 35.15 s. Neighbor masking helped at eleven pixels and hurt at eight. The original detector remains unchanged. See results/flux_summary.json.
+- DONE 19 targeted checks passed before the additional live row reversal audit.
+- DONE Reversal on 100 development windows, full empirical curves with 10,000 paired window draws, and 12 catalog-offset controls. Added the Method B equation and reconciled two supplied critiques with the audit. Initial geometry assertion rounded the radial upper bound down to 225. Corrected to a conservative edge clearance above 29 pixels, then verified 99 tests passed with two skips.
+- DONE Ten wide-path timing trials projected 66.15 s. The 100 new 3.2 arcsec images took 91.43 s. Reversing edge order changed 30 B localization outcomes with scores unchanged. See docs/council_review.md. No pilot file or threshold changed.
+- DONE 100 tests passed in 21.20 s with two skips for optional upstream software archives and the full 069 strip. A clean Git export passed 93 checks in 8.37 s with nine skips for external inputs and portable frames. Whitespace checks passed.
+- NEXT Isolate the weighting terms with the detector, graph and tie rules fixed on development data. Predeclare the alarm-equivalence margin and geographic split before independent validation. Keep the saved ROC analysis descriptive.

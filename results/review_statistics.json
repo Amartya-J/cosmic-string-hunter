@@ -1,0 +1,368 @@
+{
+  "run": "b939bfd127ee",
+  "inputs": {
+    "trials.csv": "6092b22cdebcbd3523f3aa3caf0affb8069de5ba1c55b12bb4ca7e675aaf5f3b",
+    "controls.csv": "81a0c3c1f2affea5a9556c2a8f4e01a438a2f3594ef196a69d8b6eba49203d26",
+    "metrics.json": "261eff48f8718c7d5d90f4e4e3dd9dea176c76cbca9a1c4614d455ee7a759d6f"
+  },
+  "cutoff_strictly_above": {
+    "A": 18.0,
+    "B": 1.4438603429336883
+  },
+  "distinct_mock_windows_above_cut": {
+    "A": 11,
+    "B": 12
+  },
+  "stages": {
+    "trials": 750,
+    "distinct_windows": 279,
+    "A": {
+      "localized": 201,
+      "above_cut": 45,
+      "above_cut_without_localization": 43,
+      "localized_below_or_at_cut": 199,
+      "recovered": 2
+    },
+    "B": {
+      "localized": 344,
+      "above_cut": 515,
+      "above_cut_without_localization": 173,
+      "localized_below_or_at_cut": 2,
+      "recovered": 342
+    }
+  },
+  "alarm_comparison": {
+    "n": 80,
+    "A_only": 1,
+    "B_only": 6,
+    "both": 0,
+    "neither": 73,
+    "B_minus_A": 0.0625,
+    "ci95": [
+      -0.05320506109625045,
+      0.1685150153211416
+    ],
+    "exact_mcnemar_p": 0.125,
+    "interpretation": "A test of equality cannot establish equivalence. Define an acceptable difference before a new validation."
+  },
+  "interval_scope": "Pointwise conservative 95% intervals for B minus A on the probability scale. Subtract endpoints of two exact 97.5% discordance intervals. Assume independent comparable pairs and fixed cutoffs. No simultaneous coverage over cells. Do not count the 750 trials as independent windows.",
+  "degenerate_cells": 7,
+  "cells": [
+    {
+      "level": 100,
+      "split": 0.2,
+      "previous_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 0,
+      "both": 0,
+      "neither": 50,
+      "B_minus_A": 0.0,
+      "ci95": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ]
+    },
+    {
+      "level": 100,
+      "split": 0.4,
+      "previous_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 0,
+      "both": 0,
+      "neither": 50,
+      "B_minus_A": 0.0,
+      "ci95": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ]
+    },
+    {
+      "level": 100,
+      "split": 0.8,
+      "previous_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 0,
+      "both": 0,
+      "neither": 50,
+      "B_minus_A": 0.0,
+      "ci95": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ]
+    },
+    {
+      "level": 100,
+      "split": 1.6,
+      "previous_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 0,
+      "both": 0,
+      "neither": 50,
+      "B_minus_A": 0.0,
+      "ci95": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ]
+    },
+    {
+      "level": 100,
+      "split": 3.2,
+      "previous_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 0,
+      "both": 0,
+      "neither": 50,
+      "B_minus_A": 0.0,
+      "ci95": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ]
+    },
+    {
+      "level": 300,
+      "split": 0.2,
+      "previous_delta_ci": [
+        0.04,
+        0.22
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 6,
+      "both": 0,
+      "neither": 44,
+      "B_minus_A": 0.12,
+      "ci95": [
+        -0.04514887465679319,
+        0.26149250999822155
+      ]
+    },
+    {
+      "level": 300,
+      "split": 0.4,
+      "previous_delta_ci": [
+        0.8799999999999999,
+        1.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 47,
+      "both": 1,
+      "neither": 2,
+      "B_minus_A": 0.94,
+      "ci95": [
+        0.7340301185184791,
+        0.9903696828429935
+      ]
+    },
+    {
+      "level": 300,
+      "split": 0.8,
+      "previous_delta_ci": [
+        0.84,
+        0.98
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 46,
+      "both": 0,
+      "neither": 4,
+      "B_minus_A": 0.92,
+      "ci95": [
+        0.7064428175695848,
+        0.9820110049814592
+      ]
+    },
+    {
+      "level": 300,
+      "split": 1.6,
+      "previous_delta_ci": [
+        0.76,
+        0.94
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 43,
+      "both": 1,
+      "neither": 6,
+      "B_minus_A": 0.86,
+      "ci95": [
+        0.6298957810650202,
+        0.9494198952242958
+      ]
+    },
+    {
+      "level": 300,
+      "split": 3.2,
+      "previous_delta_ci": [
+        0.28,
+        0.56
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 21,
+      "both": 0,
+      "neither": 29,
+      "B_minus_A": 0.42,
+      "ci95": [
+        0.18104102020710638,
+        0.5873404838446478
+      ]
+    },
+    {
+      "level": 900,
+      "split": 0.2,
+      "previous_delta_ci": [
+        0.0,
+        0.1
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 2,
+      "both": 0,
+      "neither": 48,
+      "B_minus_A": 0.04,
+      "ci95": [
+        -0.08053951513893473,
+        0.1528099100092388
+      ]
+    },
+    {
+      "level": 900,
+      "split": 0.4,
+      "previous_delta_ci": [
+        1.0,
+        1.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 50,
+      "both": 0,
+      "neither": 0,
+      "B_minus_A": 1.0,
+      "ci95": [
+        0.8321802439840191,
+        1.0
+      ]
+    },
+    {
+      "level": 900,
+      "split": 0.8,
+      "previous_delta_ci": [
+        1.0,
+        1.0
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 50,
+      "both": 0,
+      "neither": 0,
+      "B_minus_A": 1.0,
+      "ci95": [
+        0.8321802439840191,
+        1.0
+      ]
+    },
+    {
+      "level": 900,
+      "split": 1.6,
+      "previous_delta_ci": [
+        0.84,
+        0.98
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 46,
+      "both": 0,
+      "neither": 4,
+      "B_minus_A": 0.92,
+      "ci95": [
+        0.7064428175695848,
+        0.9820110049814592
+      ]
+    },
+    {
+      "level": 900,
+      "split": 3.2,
+      "previous_delta_ci": [
+        0.44,
+        0.72
+      ],
+      "n": 50,
+      "A_only": 0,
+      "B_only": 29,
+      "both": 0,
+      "neither": 21,
+      "B_minus_A": 0.58,
+      "ci95": [
+        0.3287496381473618,
+        0.7350491017849031
+      ]
+    }
+  ],
+  "calibration_sensitivity": {
+    "seed": 20261221,
+    "draws": 10000,
+    "fields": 205,
+    "quantiles": [
+      0.025,
+      0.5,
+      0.975
+    ],
+    "design": "Resample sorted mock (x,y) groups jointly for A and B. Keep all replicates within each sampled group. Recompute the strict cutoff at floor((N+1)/20), holding observed and injected windows fixed.",
+    "scope": "Calibration-only sensitivity ranges conditional on this tile and resampling scheme. They omit test and validation sampling uncertainty.",
+    "A": {
+      "cutoff": [
+        12.0,
+        18.0,
+        25.0
+      ],
+      "alarms": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "recovered": [
+        0.0,
+        2.0,
+        4.0
+      ]
+    },
+    "B": {
+      "cutoff": [
+        1.3397567574029867,
+        1.4363317039152719,
+        1.664875749185597
+      ],
+      "alarms": [
+        2.0,
+        7.0,
+        8.0
+      ],
+      "recovered": [
+        341.0,
+        342.0,
+        342.0
+      ]
+    }
+  }
+}

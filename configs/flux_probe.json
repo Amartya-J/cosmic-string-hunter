@@ -1,0 +1,14 @@
+{
+  "role": "SIMULATED on 066 development fit windows only",
+  "seed_stream": 664021,
+  "fields": 100,
+  "separation_px": [0, 8, 11, 16, 42],
+  "zero_means": "single target without companion",
+  "flux": [0.45, 1.35],
+  "sigma_px": [1.7, 2.7],
+  "primary": "change in absolute six-pixel aperture error at true target, masked minus ring, normalized by known isolated aperture flux",
+  "secondary": "both truth positions recovered within three pixels after redetection",
+  "draws": 4000,
+  "runtime_limit_s": 900,
+  "min_free_gb": 2
+}
