@@ -43,3 +43,10 @@
 - DONE verify 14 small IRSA downloads and index 81 tiles and 577 pointings. The manifest, fetcher and indexes are in datasets/. Large raw images and caches remain external.
 - DONE 65 tests passed in the archive workspace. A clean checkout passed 56 with nine skips for optional upstream archives, raw data or review frames. Its pair table reproduced byte for byte. The offline pilot audit covered 1,829 rows and 46 reported values.
 - NEXT compare image coverage against ACS weight maps and align photometric selection using development sky. Preserve 069 as a completed check. Do not recalibrate path rankings until the selection and alarm-rate requirements are addressed.
+
+## Weight map and photometric selection
+- Verified the original download of the paired 066 weight map. The science-to-weight coordinate discrepancy was below 0.000001 pixel at 25 points. After a workspace restart, restored the published Git tree and repeated the download against both original checksums. No changes to the calibration, final test fields or 069 experiment.
+- Both weight map checksums matched. The cache uses 6.4 GiB. Five unit tests passed for map alignment, invalid weights, noise rejection, partition enforcement and pair identities.
+- All 27 initial rules failed on fit data. Preserved selection_strict.csv, with no results calculated on the 193 check windows at this stage. The test suite passed 68 checks with two external-data skips.
+- DONE 11 of 90 extended rules qualified in fitting. The frozen choice retained 72/76 baseline pairs and left 2,942 unmatched detections. The original agreement goal remains unmet. See [the study](results/selection_066.md). The suite passed 71 checks with two skips for optional upstream archives and the separate 069 strip.
+- NEXT compare neighbor-masked background estimates on the original 100 fitting windows. Account for shared galaxies when interpreting pair losses.

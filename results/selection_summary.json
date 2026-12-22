@@ -1,0 +1,42 @@
+{
+  "tile": "066",
+  "max_wcs_delta_px": 3.680137446579743e-09,
+  "fields": 193,
+  "lost_pixels": 0,
+  "usable_pixels": 50462127,
+  "snr_rejected": 25,
+  "retained_pairs": 72,
+  "baseline": {
+    "selected": 1007,
+    "detections": 5671,
+    "matched": 829,
+    "unmatched": 3743,
+    "close": 114,
+    "both": 76,
+    "recall": 0.8232373386295928,
+    "fraction": 0.14618233115852583,
+    "f1": 0.24827792752321054
+  },
+  "fixed": {
+    "selected": 1007,
+    "detections": 4839,
+    "matched": 822,
+    "unmatched": 2942,
+    "close": 114,
+    "both": 72,
+    "recall": 0.8162859980139027,
+    "fraction": 0.1698698078115313,
+    "f1": 0.28121792678754703
+  },
+  "common": {
+    "selected": 959,
+    "detections": 4839,
+    "matched": 817,
+    "unmatched": 2942,
+    "close": 96,
+    "both": 71,
+    "recall": 0.8519290928050052,
+    "fraction": 0.1688365364744782,
+    "f1": 0.28182131769575713
+  }
+}

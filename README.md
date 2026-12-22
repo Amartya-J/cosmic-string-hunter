@@ -5,6 +5,10 @@ Can image similarity improve recovery of simulated straight strings at the same 
 
 The pilot cannot establish an equal-rate win. Of 567 simulated paths with at least two resolved pairs, geometry recovered 2 and similarity recovered 342. On untouched fields the alarm counts were 1/80 and 6/80. The geometry threshold required 19 supports for a six-pair injection. Extended light produced many extra peaks. These are measurements of a detector under stress. There is no discovery claim.
 
+## Latest development check
+
+[Weight maps and galaxy selection](results/selection_066.md) covers 193 development windows on tile 066. The new rule reduced unmatched detections from 3,743 to 2,942 but lost four complete pairs. All four losses involve three galaxies whose measured brightness depends strongly on the local background estimate. The original detector remains in place. This follow-up is separate from the five-page draft.
+
 ## Research follow-up
 
 Start with [the paper guide](PAPER_GUIDE.md) and [five-page working draft](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.

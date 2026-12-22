@@ -1,0 +1,9 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/data/COSMOS/images/acs_mosaic_2.0/tiles/acs_I_030mas_066_wht.fits.gz",
+  "retrieved": "2026-12-21T22:17:25.772425+00:00",
+  "compressed_bytes": 1459472714,
+  "sha256": {
+    "066_wht.fits.gz": "28c62c676aebe10b4ebfe2bf825ef9da63641d24ee0ea4350d299e1f53b010e4",
+    "066_wht.fits": "badc4c3acd06d88c88d82cedb0fafc602c0c00eab761c6bbf894e3ce2339a762"
+  }
+}

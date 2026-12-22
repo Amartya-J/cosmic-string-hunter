@@ -1,0 +1,18 @@
+{
+  "rule": {
+    "radius": 6,
+    "fraction": 0.3,
+    "snr": 1.0,
+    "flux26": 0.3610519819310303,
+    "noise": 1.356295283633372
+  },
+  "code": "3e4fe5843976aff60c2903996d0392cca09c9bce5f24e96e46e3d5b9cdd33f2a",
+  "config": "145a34473fce26935c7b099aa3887c50c3bcac37452da283ffad02a508dbaef6",
+  "splits": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+  "inputs": {
+    "mask.fits": "c81558d7368ae899615f5434c1c3390277fdae0a121bb975fe11d03506582116",
+    "clean.parquet": "86bf2927c31a8ecd5994fbdd21d4fc6b082c6c01d8d8fc2957f40ac976f240a9",
+    "reference.parquet": "23ec321000a8fef6429220bd452e9fa4f8e7f866426ffaa10d0c0e9d5100ab23",
+    "weight_archive.json": "d0747e1ff1de4e80e6b547a2a9ce01b5330965ef017ea8db0ecb6e43773ba5ab"
+  }
+}

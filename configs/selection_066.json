@@ -1,0 +1,53 @@
+{
+  "tile": "066",
+  "role": "dev",
+  "fit": 100,
+  "check": 193,
+  "aperture_radii_px": [
+    4,
+    6,
+    9
+  ],
+  "sky_annulus_px": [
+    10,
+    12
+  ],
+  "blank_spacing_px": 35,
+  "flux_fractions": [
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2
+  ],
+  "minimum_snr": 3,
+  "minimum_recall": 0.8,
+  "minimum_retained_pair_fraction": 0.9,
+  "objective": "Maximize F1 for the unchanged selected galaxy list, requiring recall and retention of baseline matched pairs on fit windows. Break ties by higher pair retention, then smaller radius and lower cut.",
+  "decision": "Evaluate both directions of 80% agreement only on the original denominator. Report common aperture selection separately.",
+  "bootstrap_draws": 4000,
+  "seed_stream": 6609,
+  "extension": {
+    "minimum_snr": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "flux_fractions": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "previous_cut": 2,
+    "tie_break": "lowest minimum_snr last criterion"
+  }
+}
