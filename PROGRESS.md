@@ -50,3 +50,9 @@
 - All 27 initial rules failed on fit data. Preserved selection_strict.csv, with no results calculated on the 193 check windows at this stage. The test suite passed 68 checks with two external-data skips.
 - DONE 11 of 90 extended rules qualified in fitting. The frozen choice retained 72/76 baseline pairs and left 2,942 unmatched detections. The original agreement goal remains unmet. See [the study](results/selection_066.md). The suite passed 71 checks with two skips for optional upstream archives and the separate 069 strip.
 - NEXT compare neighbor-masked background estimates on the original 100 fitting windows. Account for shared galaxies when interpreting pair losses.
+
+## Neighbor masking and catalog coverage
+- DONE verify 12 new supporting tables from six catalogs across two additional disjoint cones. All 26 files passed the offline audit. The 5,996 additional rows include multiple measurements of the same sky.
+- DONE cross-match 544 fitting galaxies. 395 fall inside the search footprint. Of 45 covered pairs, 11 have unique COSMOS2020 positions on both sides.
+- DONE replay 100 fitting windows. Neighbor masking recovered 37/58 pairs versus 35/58 with the simple ring, adding 86 unmatched detections. See results/neighbor_sky.md. The suite passed 75 tests in 15.55 seconds, with two external-input skips.
+- NEXT test background bias against known injected fluxes on development sky. Time ten injections before expanding. Keep the 193-window check and tile 069 frozen.

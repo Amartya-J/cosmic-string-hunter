@@ -41,9 +41,16 @@ SOURCES = {
     'deimos_masks.tbl': BASE+'tables/deimos/deimos_masks.tbl',
     'deimos_redshifts.tbl': BASE+'tables/deimos/deimos_redshifts.tbl',
 }
-for name, cols in QUERY.items():
-    SOURCES[name+'.tbl'] = HOST+'/cgi-bin/Gator/nph-query?'+urlencode(
-        dict(catalog=name, **CONE, selcols=cols))
+CENTERS = {'south_':'150.03481793 +2.15468760', '':CONE['objstr'],
+           'north_':'150.03481192 +2.26452078'}
+COLUMNS = {}
+for prefix, center in CENTERS.items():
+    for name, cols in QUERY.items():
+        key = prefix+name+'.tbl'
+        COLUMNS[key] = cols
+        SOURCES[key] = HOST+'/cgi-bin/Gator/nph-query?'+urlencode(
+            dict(catalog=name, **{**CONE,'objstr':center}, selcols=cols))
+
 
 def limit(name):
     return 12_000_000 if name == 'zcosmosdr3.tbl' else 4_000_000
@@ -62,8 +69,8 @@ def metadata(path, name):
         columns = [c.lower() for c in t.colnames]
         if not len(t) or not columns:
             raise ValueError(f'Empty table {name}')
-        if name[:-4] in QUERY:
-            missing = set(QUERY[name[:-4]].split(','))-set(columns)
+        if name in COLUMNS:
+            missing = set(COLUMNS[name].split(','))-set(columns)
             if missing:
                 raise ValueError(f'{name} missing {missing}')
             # Gator response headers include time and job path. Lock the science
@@ -91,7 +98,7 @@ def retrieve(name, offline, expected):
     else:
         candidate = path
     info = metadata(candidate, name)
-    key = 'body_sha256' if name.removesuffix('.tbl') in QUERY else 'sha256'
+    key = 'body_sha256' if name in COLUMNS else 'sha256'
     if expected['url'] != info['url'] or expected[key] != info[key]:
         raise ValueError(f'{name} changed. Preserve original manifest and inspect separately.')
     if name.endswith('.tbl'):

@@ -5,7 +5,11 @@ Can image similarity improve recovery of simulated straight strings at the same 
 
 The pilot cannot establish an equal-rate win. Of 567 simulated paths with at least two resolved pairs, geometry recovered 2 and similarity recovered 342. On untouched fields the alarm counts were 1/80 and 6/80. The geometry threshold required 19 supports for a six-pair injection. Extended light produced many extra peaks. These are measurements of a detector under stress. There is no discovery claim.
 
-## Latest development check
+## Latest results
+
+[Masking neighboring sources](results/neighbor_sky.md) recovered two more close pairs in the original 100 fitting windows. It also added 86 detections without a catalog counterpart. The detector is unchanged. The [expanded data collection](datasets/README.md) includes three disjoint cones and a counterpart screen for all 544 selected galaxies on those windows.
+
+## Weight map check
 
 [Weight maps and galaxy selection](results/selection_066.md) covers 193 development windows on tile 066. The new rule reduced unmatched detections from 3,743 to 2,942 but lost four complete pairs. All four losses involve three galaxies whose measured brightness depends strongly on the local background estimate. The original detector remains in place. This follow-up is separate from the five-page draft.
 
@@ -17,7 +21,7 @@ The source experiment found both members of 76/114 close galaxy pairs with filte
 
 On [independent tile 069](results/validation_069.md), the filtered detector matched 60/89 pairs and peaks matched 55/89. The difference of 5.6 percentage points has a 95% interval from −4.4 to +15.8. The improvement remains uncertain. None of the methods met the two-way catalog agreement goal.
 
-The [dataset guide](datasets/README.md) covers 14 supporting downloads, 81 ACS mosaic tiles and 577 pointings with paired weight maps. The [pair table](results/pairs_069.csv) and [per-window results](results/validation_069.csv) are available without downloading survey images.
+The [dataset guide](datasets/README.md) covers 26 supporting downloads, 81 ACS mosaic tiles and 577 pointings with paired weight maps. The [pair table](results/pairs_069.csv) and [per-window results](results/validation_069.csv) are available without downloading survey images.
 
 ### Run the follow-up
 

@@ -1,0 +1,64 @@
+{
+  "tile": "066",
+  "role": "fit only",
+  "fields": 100,
+  "affected": 1102,
+  "fallback": 9,
+  "added": 96,
+  "removed": 6,
+  "counts": {
+    "legacy": {
+      "selected": 544,
+      "matched": 446,
+      "detections": 2976,
+      "close": 58,
+      "both": 38,
+      "unmatched": 1970
+    },
+    "masked": {
+      "selected": 544,
+      "matched": 441,
+      "detections": 2677,
+      "close": 58,
+      "both": 37,
+      "unmatched": 1683
+    },
+    "ring": {
+      "selected": 544,
+      "matched": 439,
+      "detections": 2587,
+      "close": 58,
+      "both": 35,
+      "unmatched": 1597
+    }
+  },
+  "pairs": [
+    {
+      "bin": "all",
+      "n": 58,
+      "legacy": 38,
+      "ring": 35,
+      "masked": 37,
+      "gained": 2,
+      "lost": 0
+    },
+    {
+      "bin": "below_0.6",
+      "n": 6,
+      "legacy": 4,
+      "ring": 3,
+      "masked": 4,
+      "gained": 1,
+      "lost": 0
+    },
+    {
+      "bin": "at_least_0.6",
+      "n": 52,
+      "legacy": 34,
+      "ring": 32,
+      "masked": 33,
+      "gained": 1,
+      "lost": 0
+    }
+  ]
+}

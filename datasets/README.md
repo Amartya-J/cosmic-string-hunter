@@ -1,6 +1,6 @@
 # Supporting datasets for Cosmic String Hunter
 
-The [manifest](manifest.json) pins 14 small [IRSA](https://irsa.ipac.caltech.edu/data/COSMOS/overview.html) downloads totaling 13,420,892 bytes. These are catalog tables, archive listings and release notes. No image pixels or candidate rankings are included. The existing experiments do not read this cache.
+The [manifest](manifest.json) pins 26 small [IRSA](https://irsa.ipac.caltech.edu/data/COSMOS/overview.html) downloads totaling 14,584,599 bytes. These are catalog tables, archive listings and release notes. No image pixels or candidate rankings are included. The counterpart screen uses the tables independently of the detector.
 
 Run from the repository root with curl and the project's Astropy environment.
 
@@ -11,7 +11,7 @@ python datasets/fetch.py --offline
 
 The first command retrieves missing files under the ignored `datasets/cache/` directory. Both commands parse all IPAC tables, verify hashes and check both CSVs against the archive listings. Read tables with `astropy.table.Table.read(path, format="ascii.ipac")`. Astropy warns about the archive's flux unit spelling `erg/cm**2/s` in the 2019 group catalog.
 
-The manifest records URLs, original byte counts, UTC retrieval times, SHA-256 hashes and table schemas. Gator adds a new timestamp and job path to each response. For those six tables the verifier checks the schema and data body hash after excluding backslash-prefixed metadata lines and normalizing newlines. Any changed content requires review before updating the snapshot.
+The manifest records URLs, original byte counts, UTC retrieval times, SHA-256 hashes and table schemas. Gator adds a new timestamp and job path to each response. For those 18 tables the verifier checks the schema and data body hash after excluding backslash-prefixed metadata lines and normalizing newlines. Any changed content requires review before updating the snapshot.
 
 ## First priority for image validation
 
@@ -26,16 +26,20 @@ Append either filename to the corresponding base URL. Sizes are approximate arch
 
 ## Downloaded catalogs
 
-The six [Gator](https://irsa.ipac.caltech.edu/applications/Gator/) queries use a fixed 90 arcsec radius around J2000 coordinates (150.03481492°, +2.20960420°). This is tile 066 pixel (3350, 10240), zero-based. The cone spans roughly x = 350–6350, inside the [development band](../src/fields.py). Only selected columns were requested. Each local filename is the catalog ID plus `.tbl`.
+The 18 [Gator](https://irsa.ipac.caltech.edu/applications/Gator/) queries use three disjoint 90 arcsec cones on the 066 development band at x = 3350 and y = 3650, 10240 and 16830. The [manifest](manifest.json) records exact coordinates, hashes, returned columns and counts. The original central cone uses the catalog ID as filename. The other two add south_ or north_. Catalogs overlap in population, so 9,386 rows do not imply 9,386 different objects.
 
-| ID and column reference | Rows | Use and limitation |
-|---|---:|---|
-| [acs_iphot_sep07](https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos_acs_colDescriptions.html) | 1,488 | Check extraction, magnitude and size against the same ACS data used in the pilot. |
-| [cosmos_morph_zurich_1](https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos_morph_zurich_colDescriptions.html) | 231 | Test whether extended or irregular objects split into peaks. Respect clean, unique and overlap flags. |
-| [cosmos2020c](https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos2020c_colDescriptions.html) | 1,205 | Inspect colors and photometric redshift uncertainties. One blended ground-based source can cover both ACS components. |
-| [cosmos_deimos](https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos_deimos_colDescriptions.html) | 26 | Check spectroscopic compatibility after reviewing Q and Qf. Target selection limits coverage. |
-| [cosmoswlsc](https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmoswlsc_colDescriptions.html) | 432 | Investigate local shear and source selection. Shear does not label duplicate images. |
-| [gaia_dr3_source](https://irsa.ipac.caltech.edu/data/Gaia/dr3/gaia_dr3_source_colDescriptions.html) | 8 | Develop bright-star masks. Propagate proper motions to the ACS observation epoch where possible. |
+| Catalog ID | South | Center | North | Use |
+|---|---:|---:|---:|---|
+| acs_iphot_sep07 | 1,251 | 1,488 | 1,505 | ACS photometry and sizes |
+| cosmos_morph_zurich_1 | 175 | 231 | 182 | Morphology and quality flags |
+| cosmos2020c | 968 | 1,205 | 1,191 | Colors and photometric redshifts |
+| cosmos_deimos | 12 | 26 | 27 | Spectroscopy and quality |
+| cosmoswlsc | 266 | 432 | 403 | Weak lensing and shear |
+| gaia_dr3_source | 10 | 8 | 6 | Foreground stars and proper motions |
+
+Run `python datasets/counterparts.py` after downloading. The [source table](../results/fit_counterparts.csv) covers 544 selected galaxies in the first 100 development windows. The [pair table](../results/fit_pair_coverage.csv) records coverage for 58 close pairs. Each association needs exactly one entry within 0.5 arcsec in both directions, using all ACS cone rows. The 1 arcsec margin protects the reverse search. Numbers in catalog columns are zero-based row indices in the named cone table. A value of −1 in the ACS column or outside elsewhere means beyond this footprint. None means no nearby row and ambiguous means a nonunique neighborhood.
+
+Of 395 galaxies in the usable footprint, 303 have a unique COSMOS2020 position, 20 have ambiguous matches and 72 have none. Of 45 pairs inside, 11 have unique positions for both members. This is a coverage screen. Check flags, angular resolution, proper motion, redshift quality and blending before drawing physical conclusions. No association enters the scores.
 
 The remaining five tables cover the wider field. Keep them isolated from calibration and test scores during development.
 
