@@ -1,0 +1,12 @@
+{
+ "tile":"099", "rows":6144, "bytes":{"sci":1556827222,"wht":1464497562},
+ "seed":661299, "step":576,"start":96,"min_usable":0.98,
+ "roles":["observed","injection"], "max_injection":60,
+ "spans":{"SHORT":[3,1.2],"MEDIUM":[3,2.4],"LONG":[3,9.0],"SPARSE":[2,9.0]},
+ "split":0.8, "level":900, "min_span":1.5, "alpha":0.05,
+ "artifacts":["STRAIGHT","BENT","HALO"],
+ "primary":"Among correct above-threshold similarity paths, count losses from the fixed span cut for each extent. Also report unconditional recovery.",
+ "secondary":"Count observed alerts and paired artificial nuisance alerts before and after the cut. Descriptive stress tests only.",
+ "calibration":"Strict upper tail from all 90 unaltered development fields on 066. No refit on 099.",
+ "runtime_limit_s":1200
+}

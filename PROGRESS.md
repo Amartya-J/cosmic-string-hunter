@@ -81,3 +81,5 @@
 - DONE 2026-12-22. Recorded 10 development timing groups in 14.67 s, projecting 132.03 s for 90 triplets. Verified all 270 measurements after the environment restarted. The complete elapsed-time log was unavailable after restart.
 - DONE Geometry adjusted for pair count recovered 3/90 versus 0/90 for raw geometry with four alarms each on unmodified sky. The span gate kept 49 similarity recoveries while trail-image alarms fell from 90 to four. All results are exploratory. Published the reproducible tile 066 example. The full suite passed 118 checks in 21.17 s. Two checks still require optional upstream archives and the full 069 strip.
 - NEXT Test sparse and short paths, curved trails and halo fragmentation before a fresh-sky comparison. Preserve 089 as an earlier diagnostic.
+
+- 2026-12-22 23:44 CST. DONE registration of 099, median 0.153 px for 30 matches. Locked 180 of 228 eligible patches. Ten 066 benchmark images averaged 0.431 s, projecting 258 s for 600 evaluations. 6.57 GB free. IN_PROGRESS control gate and paired trials. Resume with python -m src.span_stress run.

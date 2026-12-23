@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "configs/components.json": "905e89742ee7de0240bc0e5c45e3b1d556fc92f95fa29e39fe35e6db5cd328d8",
+    "configs/run_config.yaml": "0eaadb827dff6dca0bcaadea06dc2ab87d78158a98515ad3c8afd20925e26fbe",
+    "results/splits.json": "eefa7d23f49bd4009a2952bdfd17760e2aeb15988c26d65ebcecf5fb06126c6d",
+    "src/base.py": "f7b92819c65a593ab1c978b15198b59ea501285c916cb1fd512e0c046ae6fd63",
+    "src/fields.py": "068f95e898fd97fcf33bbd64f91368d89ae2bfb71f37e7d9a632c7bf41d5fea4",
+    "src/ingest.py": "5f45b08b0e9038dea5e890ed6a99119eb2b79c40e4b7f9dfe2128d8ea87033b5",
+    "src/search.py": "19b62baf46864914a295dfe6f413ca9f45a76fca20199e31dbeb1694d830942b",
+    "src/search_candidate.py": "74ee2c94ad38bc1cbab0b02b1ad4e9aed0d5d05b4b478f88f5ba810d8032242b",
+    "src/inject.py": "a6a310c0c17499e38af08a339cf233a552b8194c91611790cdce96dea9c5ac51",
+    "src/components.py": "d57b22f6697b55146135db48a0e2e923891c7faeea2d194cfded39ef1a898a8e",
+    "src/review_wide.py": "3b3b9dd942dbb9724fcb231d71e459114317950e491f7c2e8f5fd631a99fab8b",
+    "configs/span_stress.json": "496fe7cf6c92d8e50a9aaaa4ddffaf11166a92c4e905807706f006f63252c36d",
+    "results/component_fit.csv": "141a6dba944e99b8fb7ba7099d34056ad5d57ec30972b24d8ff52f4d0305a8c0",
+    "src/strip099.py": "e85ca6fecdd9e4acbd555b340a1194c1895551c5b5dd766c5163f92870e572f3",
+    "src/prepare099.py": "bb3e51f6c1ce3143e9db3e9cfbdf5fe66254e012ad311cc23f83641a1372d4a0",
+    "src/crowding066.py": "688bd7dd9617e8fa30931ec82d17d96c9a13f2caacbfe09bb08cee5ac7a56948",
+    "src/replay_components.py": "cf1fbeda1b5da79dd6a47b7fb57a176815da6d4d5c6424886e2bcc900c5c7f74",
+    "src/span_models.py": "952fcf934bd6f39b51264531681aee5a5e629442dc2a32eb89094c99924cd059",
+    "src/span_stress.py": "18c8372199e9d0583638990d927c6fcfabe1081531839c727fa60e45bb919481",
+    "src/grid.py": "d0ebde8d01cae87ec3dacfd1647455114a2ed375be3b948fdea24783d68cdd42"
+  },
+  "seconds": [
+    0.08271860799999331,
+    0.04828533500000276,
+    0.05876611399997955,
+    0.19039513299998134,
+    1.9179337190000183,
+    0.07197145500003899,
+    0.06784415300001001,
+    0.24233326800003852,
+    1.427763974999948,
+    0.19715540800001463
+  ],
+  "arms": [
+    "SHORT",
+    "MEDIUM",
+    "LONG",
+    "SPARSE",
+    "STRAIGHT",
+    "BENT",
+    "HALO",
+    "STRAIGHT",
+    "BENT",
+    "LONG"
+  ],
+  "projected_s": 258.3100300800015,
+  "images_max": 600,
+  "free_gb": 6.568108032
+}
