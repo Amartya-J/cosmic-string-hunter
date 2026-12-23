@@ -1,5 +1,9 @@
 # Cosmic String Hunter
 
+[Read the 12-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
+
+**23 December 2026.** On 65 adjoining groups of Hubble patches, requiring support at both ends recovered 59 of 65 bright simulated paths with three doubles. Summing weights recovered 16. The new method also flagged 14 of 65 deliberately misaligned scenes. None of the four alerts on unmodified images had support in the seven testable neighboring directions. These are development results, with no confirmed cosmic string.
+
 **Pilot b939bfd127ee · COSMOS ACS tile 066**  
 Can image similarity improve recovery of simulated straight strings at the same field-level false-alarm rate?
 
@@ -41,7 +45,7 @@ The expanded COSMOS2020 screen covers 544 fitting galaxies. Only 11/58 close pai
 
 ## Research follow-up
 
-Start with [the paper guide](PAPER_GUIDE.md) and [nine-page working draft](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.
+Start with [the paper guide](PAPER_GUIDE.md) and [twelve-page working draft](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.
 
 The source experiment found both members of 76/114 close galaxy pairs with filtered Photutils and 51/114 with the peak detector. This development comparison does not measure cosmic string recovery.
 

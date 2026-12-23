@@ -13,7 +13,7 @@
 A straight cosmic string could produce aligned pairs of similar galaxy images. We tested how reliably two searches find simulated pairs embedded in Hubble COSMOS images and how often the required source configurations occur in the catalog.
 In 750 six-source trials on tile 066, a geometric search recovered two paths and image similarity recovered 342. The rankings flagged one and six of 80 untouched windows, respectively. A separate test using exact disjoint matching on tile 089 also failed the alarm-rate equivalence criterion. On tile 099, requiring $1.5\arc$ of support along the fitted line removed 58 of 60 artificial straight streak alerts but lost 48 of 55 recovered short paths.
 A development diagnostic that flags repeated contributions from connected light preserved 81 of 83 short recoveries on tile 066. It needs independent testing.
-The source population poses a more basic limit. Among 29,300 placements of a $10.08\arc$ by $0.8\arc$ strip in 293 development windows, only 597 contained at least two selected galaxy centers and none contained six. Repeated placements share sky. These experiments characterize detector failures under imposed source configurations. They establish neither an equal-rate advantage nor a constraint on string tension.
+The source population poses a more basic limit. Among 29,300 placements of a $10.08\arc$ by $0.8\arc$ strip in 293 development windows, only 597 contained at least two selected galaxy centers and none contained six. In a separate development test, scoring the weaker of two end matches recovered 59 of 65 bright three-source paths, versus 16 for the sum of pair weights. The weaker-end ranking also flagged 14 of 65 scenes with a deliberately misaligned outer double. Repeated experiments share sky. They establish neither an equal-rate advantage nor a constraint on string tension.
 \end{abstract}
 
 \section{Introduction}
@@ -201,6 +201,86 @@ For illustration, we set $G\mu/c^2=10^{-7}$, $i=90^\circ$ and lens redshift 0.5 
 Only 597 of 29,300 placements at $0.8\arc$ contained two or more selected centers (2.04\%). At $3.2\arc$, only 20 contained at least six. The ten LePhare placements with multiple centers occurred in seven windows. The two photometric codes use common data. Their point estimates ignore redshift uncertainty, and the isolation cuts preferentially discard crowded configurations. None of these counts is a detection probability. The forced six-source design describes an unusually dense case for the selected catalog.
 
 \clearpage
+\section{Does a longer strip offer more source pairs?}
+We reproduced the short-strip counts for the $0.8\arc$ width, the unit distance ratio and the two redshift models. All 1,172 window-by-model summaries agreed with the earlier calculation. We then extended the same lines to $32.64\arc$, $60\arc$ and $120\arc$. The full development band, including spaces between the original windows, contains 2,863 unique selected centers. Of these, 1,821 meet the requirements for both photometric estimates.
+
+For a paired comparison we required each $120\arc$ rectangle to lie inside the development band with a $0.4\arc$ half-width. Of 29,300 lines, 15,429 met that condition. At one-pixel spacing we sampled the usable-area mask along the center and both edges. At least 98\% of samples on each trace had to be usable. This left 8,592 placements across 251 windows. We used this same subset for every point in Figure 5. The three traces approximate coverage and can miss holes between them. The containment requirement favors orientations along the longer axis of the development band.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.98\linewidth]{figures/length.pdf}
+\caption{Fraction of placements containing at least two selected centers. Left, the full catalog selection at two fixed widths. Right, isolated photometric associations with distance-dependent widths for the illustrative string in Section 9. The vertical scales differ by a factor of ten. Placements reuse windows and individual sources.}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\caption{Placements with at least two centers out of 8,592}
+\begin{tabular}{lrrrr}
+\hline\hline
+Model & $10.08\arc$ & $32.64\arc$ & $60\arc$ & $120\arc$ \\
+\hline
+Fixed $0.8\arc$ & 232 & 1,395 & 3,079 & 6,031 \\
+Distance ratio one & 96 & 688 & 1,727 & 4,111 \\
+LePhare & 7 & 66 & 188 & 621 \\
+EAZY & 6 & 55 & 170 & 559 \\
+\hline
+\end{tabular}
+\end{table}
+
+At fixed $0.8\arc$ width, the fraction with two or more centers rose from 2.70\% to 70.19\%. In the two distance-dependent calculations the final fractions were only 7.23\% and 6.51\%. Neither had a single placement with six centers. The higher counts at greater length follow from including more sky. Their magnitude depends on the source selection and cannot predict how often the detector recovers a line. A longer scan also creates more opportunities for unrelated matches.
+
+\clearpage
+\section{A search across three contiguous patches}
+We tested whether the search can associate doubles in different patches of the same ACS mosaic. Each of 65 disjoint development rectangles spans $512\times1536$ pixels ($15.36\arc$ by $46.08\arc$). Each third has at least 98\% usable pixels. We detected peaks once in the full rectangle, with one coordinate system and one list of identifiers. Only the outside perimeter has a detection border. This tests adjoining portions of tile 066. Registration across different pointings remains untested.
+
+The first ranking maximizes the sum of disjoint similarity weights. For the second, each trial line receives the largest eligible weight in the lower third and the largest in the upper third, classified by pair midpoint. Its score is the smaller of those two weights, zero if either is absent. The outer thirds cannot share a detection because they are farther apart than the $5\arc$ pair limit. Ties favor the larger remaining weight, then smaller angular and positional residuals and finally grid order. A bright group in the middle cannot increase this score.
+
+We added three bright doubles with a fixed $0.8\arc$ split and flux level 900, one per third. The nominal outer positions were separated by $32.64\arc$ vertically. The line normal was within $12^\circ$ of horizontal. We drew the line offset uniformly within $1.35\arc$ of the center. A second version omitted the middle source. A third rotated the last double by $30^\circ$ around its nominal position, keeping the other two. Each source used neighboring development stars for its blur. We scanned the full angle grid. A correct line had to select both outer doubles, lie within $0.6\arc$ of both planted line endpoints and have orientation error at most $6^\circ$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.99\linewidth]{figures/linked.pdf}
+\caption{First two aligned trials in field order. Each row shows a transposed central crop of an ACS rectangle. Dotted lines mark internal boundaries. Circles and the dashed line mark the simulated doubles and their true path. The solid orange line is the weaker-end fit. The first fit includes an unrelated pair. The second follows both outer doubles.}
+\end{figure}
+
+We used separate 5\% empirical thresholds for each ranking, estimated from unmodified rectangles in the other four spatial folds. We assigned rectangles by their central row in 4096-pixel bands. This is a development experiment on reused sky. We did not apply the earlier span or connected-light flags.
+
+\clearpage
+\section{Recovery and accidental alignments}
+\begin{table}[ht]
+\centering
+\caption{Image results on 65 rectangles per condition}
+\begin{tabular}{llrrr}
+\hline\hline
+Scene & Ranking & Localized & Alerts & Recovered \\
+\hline
+Three aligned doubles & Sum & 58 & 20 & 16 \\
+                       & Weaker end & 60 & 64 & 59 \\
+Two outer doubles & Sum & 52 & 8 & 4 \\
+                  & Weaker end & 60 & 64 & 59 \\
+Unmodified sky & Sum & \nodata & 4 & \nodata \\
+               & Weaker end & \nodata & 4 & \nodata \\
+Last double rotated & Sum & \nodata & 9 & \nodata \\
+                    & Weaker end & \nodata & 14 & \nodata \\
+\hline
+\end{tabular}
+\tablecomments{Localization is evaluated before thresholding. Alerts are all scores above the cutoff. Recovery requires both. Each scene uses the same rectangles. The rotated control still contains two aligned doubles and challenges the requirement for support at both ends.}
+\end{table}
+
+The two rankings localized nearly the same number of three-source paths. Their main difference came at the score cutoff. The weaker-end score recovered 59 of 65, compared with 16 for the sum. Twelve were common to both. With the middle source omitted, the sum retained just four. The weaker-end score ignores central pairs by design. These bright signals at favorable locations test that design directly. They do not represent a random population of strings.
+
+Both rankings flagged four original windows, with only one shared alert. With one outer double rotated, the weaker-end method flagged 14 windows. In 12, the algorithm selected the planted lower double and a different pair at the opposite end. In two, neither selected pair matched its planted double. The control thus exposes a specific failure mode. One convincing pair can acquire apparent support from an unrelated pair. A second implementation accumulated votes independently at the two ends and reproduced all 260 weaker-end scores and fitted lines in Table 6. Both implementations used the same peaks and image similarity function.
+
+\subsection{Sensitivity to background selection}
+In a post hoc check, we grouped neighboring rectangles into 39 blocks within the five folds. We resampled blocks with replacement within each fold 4,000 times, keeping image versions paired and recalculating the training thresholds. For the three-source condition the weaker-end recovery fraction exceeded the summed recovery fraction by 66.2 percentage points. The middle 95\% of resampled differences ranged from 27.8 to 85.7 points. For unmodified sky the alert difference was zero, with a range from $-5.3$ to $+9.1$ points. The rotated-control difference was $+7.7$ points, with a range from $-8.5$ to $+21.9$. These ranges describe within-tile sensitivity. Equal alarm rates remain unproven.
+
+\subsection{Does the same line continue?}
+We extended the 60 positive-score weaker-end lines on unmodified sky into neighboring $512\times512$ patches without refitting. We left a 32-pixel gap and kept the original angle, offset, voting tolerances and cutoff. Of 120 directions, 14 left the development band and 25 failed the coverage cut. Three of 81 tested directions had a pair above threshold, versus 26 of 486 parallel comparisons shifted by $\pm1.2$, $\pm2.4$ or $\pm3.6\arc$. Among the four alerts, none of seven testable directions had support. One direction was outside the band. Neighboring patches can overlap other development images. This exploratory check cannot rule out a line that encounters no suitable galaxy.
+
+\subsection{What happens at a patch boundary?}
+A fifth version placed a double at each internal seam and one at the center. Processing the full rectangles resolved 129 of the 130 boundary doubles within the three-pixel matching tolerance. Processing each third separately resolved none because the detector discards a 12-pixel edge margin. The test deliberately targets that margin. It measures local source recovery at seams, not overall path sensitivity.
+
+\clearpage
 \section{Discussion and conclusion}
 \begin{figure}[ht]
 \centering
@@ -213,15 +293,15 @@ The original path results remain frozen. The development experiment changed the 
 
 A confirmatory test needs comparable flux and morphology selections, independent sky, new controls and a prespecified equivalence margin for alarm rates. The common solver on 089 removed a procedural difference but left the geometry cutoff out of reach for most injected scenes. The next comparison should model crowding before thresholding and carry calibration uncertainty through the paired difference.
 
-A longer track crossing several windows could encounter enough sources to make a multi-pair test informative. The next simulation should retain zero- and one-source tracks, sample redshift distributions, model variable splittings and use realistic galaxy profiles and local stellar kernels. A single survey-level null trial must repeat the entire scan over positions, angles and lengths. A window alarm rate cannot be read as the probability of a discovery anywhere in the survey.
+The longer tracks in Table 5 supply more possible matches, but the misaligned control in Table 6 shows how easily an unrelated match can enter a line. Future tests should predict continuation on independent sky and measure how often real signals lack a further detectable pair. The next simulation should retain zero- and one-source tracks, sample redshift distributions, model variable splittings and use realistic galaxy profiles and local stellar kernels. A single survey-level null trial must repeat the entire scan over positions, angles and lengths. A window alarm rate cannot be read as the probability of a discovery anywhere in the survey.
 
 The connected-light warning needs evaluation on sky withheld from its design. Blended lensed images may occupy a common region. We would inspect independent exposures, then test continuation into adjacent imaging and compare colors where both images contain the full source \citep{morganson}. Partial images can sample different stellar populations. No current alert establishes a cosmic string.
 
 \clearpage
 \section{Reproducibility}
-The \href{https://github.com/Amartya-J/cosmic-string-hunter}{project repository} contains the source, figures, field assignments, trial records and checksums for run \texttt{b939bfd127ee}. The full tile is available from IRSA \citep{irsa}. The follow-up uses seed stream 720 with root seed 212066. SEP used 64-pixel background meshes, threshold 1.6, 12 connected pixels and deblending contrast 0.005. Photutils used Gaussian smoothing of width 1.3 pixels, a threshold of three robust standard deviations, ten connected pixels and watershed deblending with 32 levels and contrast 0.005. The transfer and development records are separated by tile. For Figure 5 we centered each window at the nearest pixel to the Galaxy Zoo coordinate. We retained windows with at least 98\% usable pixels, required $0\le\mu_I\le60$ in catalog units, and selected nonoverlapping merger examples in descending order of the conditional vote. The smooth comparisons were assigned greedily without replacement. The largest absolute catalog surface-brightness difference was 0.217 mag arcsec$^{-2}$, rounded up. The concentration flag uses the entire window, including peaks outside the illustrated region.
+The \href{https://github.com/Amartya-J/cosmic-string-hunter}{project repository} contains the source, figures, field assignments, trial records and checksums for run \texttt{b939bfd127ee}. The full tile is available from IRSA \citep{irsa}. The follow-up uses seed stream 720 with root seed 212066. SEP used 64-pixel background meshes, threshold 1.6, 12 connected pixels and deblending contrast 0.005. Photutils used Gaussian smoothing of width 1.3 pixels, a threshold of three robust standard deviations, ten connected pixels and watershed deblending with 32 levels and contrast 0.005. The transfer and development records are separated by tile. For Figure 7 we centered each window at the nearest pixel to the Galaxy Zoo coordinate. We retained windows with at least 98\% usable pixels, required $0\le\mu_I\le60$ in catalog units, and selected nonoverlapping merger examples in descending order of the conditional vote. The smooth comparisons were assigned greedily without replacement. The largest absolute catalog surface-brightness difference was 0.217 mag arcsec$^{-2}$, rounded up. The concentration flag uses the entire window, including peaks outside the illustrated region.
 
-For Table 4 we used the same root seed with stream 661301 and window index. The merged records identify selected ACS rows by their local query index, retain the CLASSIC identifier for accepted matches and report source-specific widths. A zero width denotes an excluded source for that model. The supplementary code uses a flat distance calculation with negligible radiation density. No image search enters Table 4. The repository includes input hashes, individual calls, photometric associations and code to reproduce the strip counts. No public release DOI has been assigned to the pilot.
+For Table 4 we used the same root seed with stream 661301 and window index. The merged records identify selected ACS rows by their local query index, retain the CLASSIC identifier for accepted matches and report source-specific widths. A zero width denotes an excluded source for that model. The supplementary code uses a flat distance calculation with negligible radiation density. No image search enters Table 4. The repository includes input hashes, individual calls, photometric associations and code to reproduce the strip counts. For Table 6, the simulation stream is 661501. The resampling stream is 661502. We grouped origins in cells of 1088 by 3136 pixels within each fold. Pixel coordinates start at zero. We retained the original field identifiers in all versions. The accompanying audit lists fitted endpoints in sky coordinates for the original images. No public release DOI has been assigned to the pilot.
 
 \begin{acknowledgments}
 The analysis uses NASA/ESA Hubble Space Telescope observations from COSMOS obtained through the NASA/IPAC Infrared Science Archive, operated by Caltech with NASA funding. We thank the Galaxy Zoo volunteers. Based on observations collected at the European Southern Observatory under ESO programme ID 179.A-2005 and on data products produced by CALET and the Cambridge Astronomy Survey Unit on behalf of the UltraVISTA consortium. OpenAI ChatGPT and Codex assisted with code, analysis, literature searches, plots and manuscript drafting \citep{ai}. The draft awaits independent scientific and authorship review.

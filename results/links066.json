@@ -1,0 +1,67 @@
+{
+  "inputs": {
+    "links066.csv": "5a1dabd1a58f1f3813337ddb5fe7f822f0f3711328ea600fad1fafa842aefa76",
+    "link_calls066.csv": "aa4547628ee3f5a48c7964141b670af74e34d279db57dfc949d81f4a73757e4b",
+    "link_sky066.csv": "ce717fbe0335a4d3e6aca12eb0c054c653b8fe5b77a6a2ae5bf6b722d4c19003",
+    "link_fields066.csv": "524ee5e0642cfcd6ef6d9b8666d2c499832b7c12e9356406d9c9326eeb4c8863",
+    "link_timing.json": "8798e6b629c9a96ef57484e8cae2f07b48d093dcda1f4e47fdf61c430cb74da1"
+  },
+  "counts": {
+    "sum": {
+      "ORIGINAL": {
+        "n": 65,
+        "alerts": 4
+      },
+      "ALIGNED": {
+        "n": 65,
+        "alerts": 20,
+        "localized": 58,
+        "recovered": 16
+      },
+      "OUTER_ONLY": {
+        "n": 65,
+        "alerts": 8,
+        "localized": 52,
+        "recovered": 4
+      },
+      "ROTATED": {
+        "n": 65,
+        "alerts": 9
+      },
+      "SEAMS": {
+        "n": 65,
+        "alerts": 25
+      }
+    },
+    "ends": {
+      "ORIGINAL": {
+        "n": 65,
+        "alerts": 4
+      },
+      "ALIGNED": {
+        "n": 65,
+        "alerts": 64,
+        "localized": 60,
+        "recovered": 59
+      },
+      "OUTER_ONLY": {
+        "n": 65,
+        "alerts": 64,
+        "localized": 60,
+        "recovered": 59
+      },
+      "ROTATED": {
+        "n": 65,
+        "alerts": 14
+      },
+      "SEAMS": {
+        "n": 65,
+        "alerts": 23
+      }
+    }
+  },
+  "boundary_pairs": 130,
+  "joined": 129,
+  "clipped": 0,
+  "seconds": 416.4900334519998
+}

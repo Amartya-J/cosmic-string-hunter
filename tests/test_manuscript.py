@@ -24,7 +24,7 @@ def test_paper():
     assert f"{delta['change']*100:.1f} percentage points" in source
     assert '--'.join(f'{100*v:.1f}' for v in delta['interval']) in source
     figures=re.findall(r'\\includegraphics\[[^]]+\]\{figures/([^}]+)\}',source)
-    assert set(figures)=={'field.pdf','recovery.pdf','validation.pdf','regions.pdf','morphology.pdf'}
+    assert set(figures)=={'field.pdf','recovery.pdf','validation.pdf','regions.pdf','morphology.pdf','length.pdf','linked.pdf'}
     assert all((ROOT/'paper/figures'/f).is_file() for f in figures)
     refs=re.findall(r'\\bibitem\[[^]]+\]\{([^}]+)\}',source)
     calls={x for group in re.findall(r'\\cite[tp]\{([^}]+)\}',source) for x in group.split(',')}
@@ -37,3 +37,18 @@ def test_paper():
         pair=group['both_fraction']
         assert f"{100*pair['delta']:.1f} percentage points" in source
         assert ' to '.join(f'${100*v:+.1f}$' for v in pair['ci95']) in source
+
+
+def test_long_track_tables():
+    s=(ROOT/'paper/manuscript.tex').read_text()
+    length=json.loads((RES/'length066.json').read_text())
+    for key in ['fixed','ceiling','lp','ez']:
+        assert ''.join(f" & {r['two_plus']:,}" for r in length['results'] if r['model']==key) in s
+    result=json.loads((RES/'links066.json').read_text())
+    for method,name in [('ends','Weaker end'),('sum','Sum')]:
+        for arm in ['ALIGNED','OUTER_ONLY']:
+            r=result['counts'][method][arm]
+            assert f"{name} & {r['localized']} & {r['alerts']} & {r['recovered']}" in s
+    assert f"{result['joined']} of the {result['boundary_pairs']}" in s
+    e=json.loads((RES/'link_extensions066.json').read_text())['alerts']
+    assert e['supported']==0 and e['tested']==7 and 'none of seven testable directions' in s

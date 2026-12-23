@@ -1,0 +1,23 @@
+{
+  "input": "5a1dabd1a58f1f3813337ddb5fe7f822f0f3711328ea600fad1fafa842aefa76",
+  "calls": "aa4547628ee3f5a48c7964141b670af74e34d279db57dfc949d81f4a73757e4b",
+  "output": "8c5fe9b2a252e4dd452fa3f1b5a615a814624051252ec01b20a2846d0e07fac9",
+  "all": {
+    "lines": 60,
+    "masked": 25,
+    "outside": 14,
+    "tested": 81,
+    "supported": 3,
+    "offset_tests": 486,
+    "offset_supported": 26
+  },
+  "alerts": {
+    "lines": 4,
+    "masked": 0,
+    "outside": 1,
+    "tested": 7,
+    "supported": 0,
+    "offset_tests": 42,
+    "offset_supported": 1
+  }
+}
