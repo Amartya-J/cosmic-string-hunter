@@ -1,0 +1,126 @@
+{
+  "key": {
+    "benchmark": "e7adcc09b93036c94f44dbd3a7751f2561e01fcedf28e1c8f66f635474726424",
+    "partition": "874ba9008b826392e12e6bb5a73993f465a9039603f9ec606f66c9ace5ed21a4"
+  },
+  "table": "9720ecde9de27d08843e37f03e3156fb286d4d1491ebae09a2df09d5ebe3ab3b",
+  "cutoff": 1.8806079650444751,
+  "agreement": {
+    "checks": {
+      "sources": {
+        "observed": 29.0,
+        "limit": 6.741938000084143,
+        "passed": true,
+        "development": 28.133333333333333
+      },
+      "npairs": {
+        "observed": 226.6,
+        "limit": 172.09325427762056,
+        "passed": true,
+        "development": 184.5
+      },
+      "bin0": {
+        "observed": 25.508333333333333,
+        "limit": 12.769717938284803,
+        "passed": true,
+        "development": 27.622222222222224
+      },
+      "bin1": {
+        "observed": 40.65,
+        "limit": 29.084656118005025,
+        "passed": true,
+        "development": 38.455555555555556
+      },
+      "bin2": {
+        "observed": 79.23333333333333,
+        "limit": 70.41021721296535,
+        "passed": true,
+        "development": 61.166666666666664
+      },
+      "bin3": {
+        "observed": 81.20833333333333,
+        "limit": 65.278786380606,
+        "passed": true,
+        "development": 57.25555555555555
+      },
+      "A": {
+        "observed": 6.841666666666667,
+        "limit": 2.1342636659795673,
+        "passed": true,
+        "development": 6.388888888888889
+      },
+      "B": {
+        "observed": 0.8895084126716699,
+        "limit": 0.24132481144873538,
+        "passed": true,
+        "development": 0.7705112184144977
+      }
+    },
+    "passed": true
+  },
+  "counts": {
+    "OBSERVED": {
+      "n": 120,
+      "alerts": 5,
+      "before": 5,
+      "after": 3,
+      "lost": 2
+    },
+    "BASE": {
+      "n": 60,
+      "alerts": 0,
+      "before": 0,
+      "after": 0,
+      "lost": 0
+    },
+    "SHORT": {
+      "n": 60,
+      "alerts": 59,
+      "before": 55,
+      "after": 7,
+      "lost": 48
+    },
+    "MEDIUM": {
+      "n": 60,
+      "alerts": 57,
+      "before": 51,
+      "after": 51,
+      "lost": 0
+    },
+    "LONG": {
+      "n": 60,
+      "alerts": 58,
+      "before": 56,
+      "after": 56,
+      "lost": 0
+    },
+    "SPARSE": {
+      "n": 60,
+      "alerts": 8,
+      "before": 6,
+      "after": 6,
+      "lost": 0
+    },
+    "STRAIGHT": {
+      "n": 60,
+      "alerts": 60,
+      "before": 60,
+      "after": 2,
+      "lost": 58
+    },
+    "BENT": {
+      "n": 60,
+      "alerts": 60,
+      "before": 60,
+      "after": 4,
+      "lost": 56
+    },
+    "HALO": {
+      "n": 60,
+      "alerts": 1,
+      "before": 1,
+      "after": 1,
+      "lost": 0
+    }
+  }
+}
