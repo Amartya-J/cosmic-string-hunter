@@ -5,6 +5,10 @@ Can image similarity improve recovery of simulated straight strings at the same 
 
 The pilot cannot establish an equal-rate win. Of 567 simulated paths with at least two resolved pairs, geometry recovered 2 and similarity recovered 342. On untouched fields the alarm counts were 1/80 and 6/80. The geometry threshold required 19 supports for a six-pair injection. Extended light produced many extra peaks. These are measurements of a detector under stress. There is no discovery claim.
 
+## How we test on Hubble images
+
+[Follow a real patch through the search](docs/how_hubble_testing_works.md). On 90 development backgrounds, a minimum span check reduced alarms on images with artificial trails from 90 to four while preserving all 49 simulated recoveries. This test used the same sky in three conditions. It has not been independently validated.
+
 ## New Hubble field · 22 December 2026
 
 [Read the component study and independent review](docs/transfer089.md) · [Protocol](docs/transfer_protocol.md) · [All simulated paths](results/injections089.csv) · [All controls](results/control089.csv)

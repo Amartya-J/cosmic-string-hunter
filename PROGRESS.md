@@ -76,3 +76,8 @@
 - DONE Development scan finished in 615.29 s. A crowded field made the ten-trial projection optimistic. An alternative exact bound reproduced the table byte for byte in a separate 172.36 s run on the same hardware under varying load. Full similarity localized 50/90, correlation only 39 and geometry 23. No component was removed.
 - DONE Three independent internal reviews reconstructed the trial and control results, confirmed the registered field separation, and highlighted threshold feasibility, spatial dependence, tied maxima and changed lines. The final suite passed 113 checks in 20.33 s. Two skips require optional upstream archives and the 069 strip. A clean export passed 106 in 9.79 s with nine external-input skips.
 - NEXT Develop a crowding-adjusted geometry baseline and streak and halo negative controls on development data only. Preserve all 089 counts. See docs/transfer089.md for sample planning and unresolved limitations.
+
+## How the Hubble test works
+- DONE 2026-12-22. Recorded 10 development timing groups in 14.67 s, projecting 132.03 s for 90 triplets. Verified all 270 measurements after the environment restarted. The complete elapsed-time log was unavailable after restart.
+- DONE Geometry adjusted for pair count recovered 3/90 versus 0/90 for raw geometry with four alarms each on unmodified sky. The span gate kept 49 similarity recoveries while trail-image alarms fell from 90 to four. All results are exploratory. Published the reproducible tile 066 example. The full suite passed 118 checks in 21.17 s. Two checks still require optional upstream archives and the full 069 strip.
+- NEXT Test sparse and short paths, curved trails and halo fragmentation before a fresh-sky comparison. Preserve 089 as an earlier diagnostic.

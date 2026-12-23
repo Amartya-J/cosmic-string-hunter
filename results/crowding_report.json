@@ -1,0 +1,130 @@
+{
+  "source": "54d0a7e7e907c40fc2f5f8395dd3a236a71c973560f4769759eff07cbcdb221e",
+  "scope": "Exploratory five-fold spatial comparison on 90 development backgrounds. Each condition shares the same windows. A trail is a synthetic negative stress test. The spread check is a post-filter without recalibration.",
+  "folds": [
+    {
+      "fold": 0,
+      "train": 82,
+      "evaluate": 8,
+      "slope": 0.4623859738261397,
+      "intercept": -0.23564879013597728,
+      "raw_cutoff": 16.0,
+      "adjusted_cutoff": 0.21454705733337676,
+      "similarity_cutoff": 1.8806079650444751
+    },
+    {
+      "fold": 1,
+      "train": 70,
+      "evaluate": 20,
+      "slope": 0.4656975502079642,
+      "intercept": -0.24858089267757755,
+      "raw_cutoff": 16.0,
+      "adjusted_cutoff": 0.1519071214732448,
+      "similarity_cutoff": 1.3599553714046186
+    },
+    {
+      "fold": 2,
+      "train": 69,
+      "evaluate": 21,
+      "slope": 0.4599182250785599,
+      "intercept": -0.20619155754814456,
+      "raw_cutoff": 15.0,
+      "adjusted_cutoff": 0.20196810842655855,
+      "similarity_cutoff": 1.981199679044307
+    },
+    {
+      "fold": 3,
+      "train": 64,
+      "evaluate": 26,
+      "slope": 0.4670348481482831,
+      "intercept": -0.2816622356195062,
+      "raw_cutoff": 16.0,
+      "adjusted_cutoff": 0.24416689592339758,
+      "similarity_cutoff": 1.8806079650444751
+    },
+    {
+      "fold": 4,
+      "train": 75,
+      "evaluate": 15,
+      "slope": 0.4607116245740114,
+      "intercept": -0.2253897641873741,
+      "raw_cutoff": 18.0,
+      "adjusted_cutoff": 0.21926382616620432,
+      "similarity_cutoff": 1.981199679044307
+    }
+  ],
+  "counts": {
+    "raw": {
+      "alert": {
+        "observed": 4,
+        "trail": 32,
+        "new_on_trail": 28,
+        "lost_on_trail": 0,
+        "smooth": 28,
+        "modulated": 4,
+        "path_alert": 6,
+        "localized": 23,
+        "recovered": 0
+      },
+      "spread": {
+        "observed": 4,
+        "trail": 20,
+        "new_on_trail": 16,
+        "lost_on_trail": 0,
+        "smooth": 16,
+        "modulated": 4,
+        "path_alert": 6,
+        "localized": 23,
+        "recovered": 0
+      }
+    },
+    "adjusted": {
+      "alert": {
+        "observed": 4,
+        "trail": 3,
+        "new_on_trail": 2,
+        "lost_on_trail": 3,
+        "smooth": 1,
+        "modulated": 2,
+        "path_alert": 5,
+        "localized": 23,
+        "recovered": 3
+      },
+      "spread": {
+        "observed": 3,
+        "trail": 3,
+        "new_on_trail": 2,
+        "lost_on_trail": 2,
+        "smooth": 1,
+        "modulated": 2,
+        "path_alert": 5,
+        "localized": 23,
+        "recovered": 3
+      }
+    },
+    "similarity": {
+      "alert": {
+        "observed": 6,
+        "trail": 90,
+        "new_on_trail": 84,
+        "lost_on_trail": 0,
+        "smooth": 45,
+        "modulated": 45,
+        "path_alert": 60,
+        "localized": 50,
+        "recovered": 49
+      },
+      "spread": {
+        "observed": 3,
+        "trail": 4,
+        "new_on_trail": 3,
+        "lost_on_trail": 2,
+        "smooth": 1,
+        "modulated": 3,
+        "path_alert": 54,
+        "localized": 50,
+        "recovered": 49
+      }
+    }
+  }
+}

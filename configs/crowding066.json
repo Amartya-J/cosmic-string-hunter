@@ -1,0 +1,12 @@
+{
+  "tile":"066", "fields":90, "seed": 661290, "arm":"development only",
+  "conditions":["OBSERVED","SIMULATED_PATH","SIMULATED_TRAIL"],
+  "trail":{"normal_offset_px":[-130,130],"angle":"uniform [0, pi)", "width_sigma_px":[1.3,2.1],
+           "amplitude_pixel_scatter":[6,10,16],"type":"even smooth, odd modulated by a sinusoid with random phase and period 14-30 px, modulation depth 0.45"},
+  "validation":"5 spatial folds by floor(window center y / 4096). All versions of one window stay together. Estimate on the other folds' unmodified windows.",
+  "geometry":"Subtract robust Theil-Sen prediction of log(1+geometry) given log(1+valid pair count). No slope or threshold tuning.",
+  "alarm":"strict empirical 5% upper tail using unmodified training windows only. The isolated spread check follows each decision without recalibration.",
+  "spread":"Require at least 1.5 arcsec from weighted 10th to 90th percentile of winning pair midpoints along the inferred string, using objective weights.",
+  "examples":"First 0.8 arcsec, level 300 path in field order and first trail example among modulated images.",
+  "runtime_limit_s":900
+}
