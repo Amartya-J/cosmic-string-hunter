@@ -1,0 +1,11 @@
+{
+ "scope":"Exploratory tile 066 development only. No change to frozen scores.",
+ "catalog":"https://zooniverse-data.s3.amazonaws.com/galaxy-zoo-hubble/gz_hubble_main.csv.gz",
+ "sha256":"6fb2fd8bee77779dd3ec0ec6dce86448b2a38af34c463af4d52cc6457c5e49ab",
+ "merger":"unweighted odd >= 0.5, conditional merger >= 0.5 and at least 10 odd-feature classifications",
+ "smooth":"unweighted smooth >= 0.8, odd <= 0.2, at least 20 first-question responses",
+ "sample":"512 px centered windows, 98% usable or better, 066 development band only. Keep merger examples by decreasing conditional vote then ID. Greedy nearest available GZ_MU_I smooth comparison. No overlapping catalog windows. May overlap replay, never pool.",
+ "flag":"At least two distinct winning edges touching one connected region carry at least half of the score. Only count a pair once per region. Ignore unlabeled endpoints.",
+ "short":"Use the fixed short model with streams 10000 through 10089. Benchmark uses 20000 through 20009.",
+ "timing_limit_s":1200
+}

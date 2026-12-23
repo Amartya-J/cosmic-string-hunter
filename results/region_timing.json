@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "configs/regions066.json": "3de3d1a57434f0309caedb3ff916e0ce03b2686f601be64199412b53068cbff2",
+    "results/crowding_scenes.csv": "54d0a7e7e907c40fc2f5f8395dd3a236a71c973560f4769759eff07cbcdb221e",
+    "results/crowding_calls.csv": "eed22e09cff0aabfb67b9c3eb02efedede053945f8dba538682c01ab9c22172b",
+    "configs/span_stress.json": "496fe7cf6c92d8e50a9aaaa4ddffaf11166a92c4e905807706f006f63252c36d",
+    "configs/crowding066.json": "26c45227b1f9ee4964c4cb3bed7d820c576bde24706edaee2c66f62f8a76aa9e",
+    "src/regions066.py": "c32175077ab66ecfe5986b0fda460907a042d0ecafa03aeaf7d1e76a0bdeae1a",
+    "src/span_models.py": "952fcf934bd6f39b51264531681aee5a5e629442dc2a32eb89094c99924cd059",
+    "src/span_review.py": "a6aacdcb708737de38560838e6f91cfdfd268f41739e63a91b4a4e49a67f0c81",
+    "src/crowding066.py": "688bd7dd9617e8fa30931ec82d17d96c9a13f2caacbfe09bb08cee5ac7a56948",
+    "src/replay_components.py": "cf1fbeda1b5da79dd6a47b7fb57a176815da6d4d5c6424886e2bcc900c5c7f74"
+  },
+  "seconds": [
+    0.11553062199993747,
+    0.0729678339999964,
+    0.11574890199995025,
+    0.25305529899992507,
+    0.19493791699994745,
+    0.046228419999920334,
+    0.08579292399997485,
+    0.18860674099994412,
+    0.046722955999939586,
+    0.17653661099996043
+  ],
+  "projected_s": 241.07985003590625,
+  "free_gb": 6.529519616
+}
