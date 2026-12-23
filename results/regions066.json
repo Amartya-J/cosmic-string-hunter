@@ -1,0 +1,69 @@
+{
+  "rows": "b4dfd230d913d06bc0f8319a63e59398390e919ab9e603d4e05a736052b3e8b4",
+  "sample": "caf5c5841ceb225f07a6cf57cf109ac3c428c0e42fce23b438f5c3c4121bcad9",
+  "timing": "16a8fb98148af3f2bb4fbbdc2acaa0a017c053adfe536cdb593e3bef89bd082c",
+  "catalog": {
+    "band": 656,
+    "eligible": 359,
+    "merger_pool": 8,
+    "smooth_pool": 25,
+    "matched_sets": 6
+  },
+  "counts": {
+    "OBSERVED": {
+      "alert": 6,
+      "counted": 6,
+      "warning": 39,
+      "retained": 0,
+      "span_retained": 3,
+      "multi_peak": 12,
+      "n": 90
+    },
+    "SHORT": {
+      "alert": 88,
+      "counted": 83,
+      "warning": 3,
+      "retained": 81,
+      "span_retained": 14,
+      "multi_peak": 90,
+      "n": 90
+    },
+    "SIMULATED_PATH": {
+      "alert": 60,
+      "counted": 49,
+      "warning": 25,
+      "retained": 49,
+      "span_retained": 49,
+      "multi_peak": 69,
+      "n": 90
+    },
+    "SIMULATED_TRAIL": {
+      "alert": 90,
+      "counted": 90,
+      "warning": 90,
+      "retained": 0,
+      "span_retained": 4,
+      "multi_peak": 45,
+      "n": 90
+    },
+    "merger_vote": {
+      "alert": 0,
+      "counted": 0,
+      "warning": 5,
+      "retained": 0,
+      "span_retained": 0,
+      "multi_peak": 6,
+      "n": 6
+    },
+    "smooth_vote": {
+      "alert": 0,
+      "counted": 0,
+      "warning": 0,
+      "retained": 0,
+      "span_retained": 0,
+      "multi_peak": 5,
+      "n": 6
+    }
+  },
+  "elapsed_s": 51.59100606699997
+}

@@ -5,6 +5,10 @@ Can image similarity improve recovery of simulated straight strings at the same 
 
 The pilot cannot establish an equal-rate win. Of 567 simulated paths with at least two resolved pairs, geometry recovered 2 and similarity recovered 342. On untouched fields the alarm counts were 1/80 and 6/80. The geometry threshold required 19 supports for a six-pair injection. Extended light produced many extra peaks. These are measurements of a detector under stress. There is no discovery claim.
 
+## Shared light and source density
+
+[Read the revised paper](paper/Cosmic_String_Pilot.pdf) or [inspect the data and next experiments](docs/regions_and_population.md). On tile 066, a connected-light warning kept 81 of 83 correctly recovered short paths, versus 14 for a span check. This development result needs new sky. Only 597 of 29,300 trial strips 0.8 arcsec wide contained at least two selected galaxy centers. The 29,300 placements reuse 293 windows. Six-source injections probe a deliberately dense case.
+
 ## Short paths on a new Hubble field · 22 December 2026
 
 [Tile 099 test and alert review](docs/span099.md) covers 600 evaluations on 180 new patches. The span check removed 58 of 60 straight streak alerts and 56 of 60 curved streak alerts. It also dropped 48 of 55 recovered short paths. The seven survivors relied on unrelated pairs. Use span as a review flag. Three alerts on untouched sky remain unconfirmed.
@@ -37,7 +41,7 @@ The expanded COSMOS2020 screen covers 544 fitting galaxies. Only 11/58 close pai
 
 ## Research follow-up
 
-Start with [the paper guide](PAPER_GUIDE.md) and [five-page working draft](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.
+Start with [the paper guide](PAPER_GUIDE.md) and [nine-page working draft](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.
 
 The source experiment found both members of 76/114 close galaxy pairs with filtered Photutils and 51/114 with the peak detector. This development comparison does not measure cosmic string recovery.
 

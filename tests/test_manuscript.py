@@ -23,7 +23,12 @@ def test_paper():
     delta=json.loads((RES/'paired_dev.json').read_text())['filtered_minus_peaks']['both']
     assert f"{delta['change']*100:.1f} percentage points" in source
     assert '--'.join(f'{100*v:.1f}' for v in delta['interval']) in source
-    assert source.count('includegraphics')==3 and source.count('bibitem')==8
+    figures=re.findall(r'\\includegraphics\[[^]]+\]\{figures/([^}]+)\}',source)
+    assert set(figures)=={'field.pdf','recovery.pdf','validation.pdf','regions.pdf','morphology.pdf'}
+    assert all((ROOT/'paper/figures'/f).is_file() for f in figures)
+    refs=re.findall(r'\\bibitem\[[^]]+\]\{([^}]+)\}',source)
+    calls={x for group in re.findall(r'\\cite[tp]\{([^}]+)\}',source) for x in group.split(',')}
+    assert len(refs)==len(set(refs))==11 and set(refs)==calls
 
     validation=json.loads((RES/'validation_069.json').read_text())
     for c in validation['counts'].values():

@@ -1,6 +1,6 @@
 # What belongs in the paper
 
-This package contains a working astronomy manuscript for mentor review. Its specific contribution is a test of how the source list affects a paired search. Christiansen and colleagues already applied image correlation to COSMOS. The second-tile check concerns detection of catalog doubles. It cannot be substituted into the earlier path experiment.
+This package contains a working astronomy manuscript for mentor review. The manuscript examines source detection, alarm calibration, repeated matches in extended light and real source density. Christiansen and colleagues already applied image correlation to COSMOS. The second-tile check concerns detection of catalog doubles. It cannot be substituted into the earlier path experiment.
 
 ## How to read the draft
 
@@ -12,10 +12,12 @@ This package contains a working astronomy manuscript for mentor review. Its spec
 | Observations | Archive, instrument, tile, cuts, masks, coordinate system, noise and sky area | Page 1, configs/run_config.yaml and results/ingest.json |
 | Methods | Which effects were simulated, how the two rankings differ and how to reproduce the search | Page 2 and docs/methods_paper.md |
 | Statistical design | Unit of analysis, independent regions, reused fields, thresholds, ties, recovery rule and uncertainty | Pages 2–4, results/lock.json and results/filter_lock.json |
-| Results | Raw numerators and denominators, uncertainty, field alarms and representative failure modes | Figures 1–3 and Tables 1–2 show simulations and observations separately. |
+| Results | Raw numerators and denominators, uncertainty, field alarms and representative failure modes | Figures 1–5 and Tables 1–4 show simulations and observations separately. |
 | Independent validation | Does the detector gain carry over to other sky? | Page 4 and [the complete comparison](results/validation_069.md). The interval includes zero. |
-| Discussion | What else could explain the difference and what a new experiment would need to resolve | Page 5, results/diagnostic.md and results/triage.md |
-| Back matter | Data and software access, actual contributions, funding, facilities, AI assistance and references | Page 5 with eight references. Confirm human contributions before submission. |
+| Transfer experiments | What happens with a common matching algorithm and a minimum span? | Page 5, tiles 089 and 099, Table 3 |
+| Development diagnostics | Can one region dominate a line, and how often do several centers lie inside a short strip? | Pages 6–7, Figure 4, Table 4 and [analysis notes](docs/regions_and_population.md) |
+| Discussion | What else could explain the difference and what a new experiment would need to resolve | Page 8, Figure 5, Galaxy Zoo control images and limitations |
+| Back matter | Data and software access, actual contributions, funding, facilities, AI assistance and references | Page 9 with eleven references. Confirm human contributions before submission. |
 | Reproducibility material | Config, seeds, exact inputs, source versions, scripts and machine-readable results | README.md, results/, tools/upstream.json and datasets/manifest.json |
 
 ## Sources and decisions
@@ -34,4 +36,4 @@ The [AAS manuscript instructions](https://journals.aas.org/manuscript-preparatio
 
 ## Next defensible experiment
 
-Keep this run frozen. Match the selection of simulated, detected and reference objects before calibrating. Decide in advance how close the two achieved alarm rates must be, how to handle ties, and how many disjoint windows are needed to test that margin. Use a common disjoint-pair rule and new calibration and validation sky. Repeat the ten-trial timing check before a new grid. Do not open a new final test partition unless the validation interval satisfies the chosen margin. Have a mentor inspect the crowded-field example and examine independent exposures before interpreting any anomaly.
+[Compare the source support available on longer tracks](docs/regions_and_population.md). Test connected-light warnings on new sky only after freezing them. The common matching solver has already been tested on tile 089, where the required alarm-rate equivalence failed. Keep every prior test unchanged.

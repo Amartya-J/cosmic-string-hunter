@@ -1,0 +1,55 @@
+{
+  "windows": 293,
+  "draws_per_window": 100,
+  "length": 10.08,
+  "seed": 661301,
+  "source": "706ac9c5c5fc476a62cb61f9a7a09af4ada8acaca47610b40fad7696d0f8a25a",
+  "catalog": "86bf2927c31a8ecd5994fbdd21d4fc6b082c6c01d8d8fc2957f40ac976f240a9",
+  "counts": [
+    {
+      "width": 0.2,
+      "total": 1500,
+      "zero": 27838,
+      "one": 1424,
+      "two_plus": 38,
+      "six_plus": 0,
+      "maximum": 2
+    },
+    {
+      "width": 0.4,
+      "total": 3091,
+      "zero": 26377,
+      "one": 2761,
+      "two_plus": 162,
+      "six_plus": 0,
+      "maximum": 3
+    },
+    {
+      "width": 0.8,
+      "total": 6191,
+      "zero": 23755,
+      "one": 4948,
+      "two_plus": 597,
+      "six_plus": 0,
+      "maximum": 3
+    },
+    {
+      "width": 1.6,
+      "total": 12378,
+      "zero": 19395,
+      "one": 7812,
+      "two_plus": 2093,
+      "six_plus": 0,
+      "maximum": 5
+    },
+    {
+      "width": 3.2,
+      "total": 24561,
+      "zero": 13404,
+      "one": 9754,
+      "two_plus": 6142,
+      "six_plus": 20,
+      "maximum": 7
+    }
+  ]
+}

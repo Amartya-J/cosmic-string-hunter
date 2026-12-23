@@ -1,3 +1,5 @@
+> This file documents the original pilot. The [current manuscript](../paper/manuscript.tex) adds independent fields and [new catalog and light-region tests](regions_and_population.md).
+
 # A paired recovery experiment on COSMOS ACS 066
 
 **Pilot methods draft · b939bfd127ee · 21 December 2026**
