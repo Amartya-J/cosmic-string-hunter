@@ -1,0 +1,12 @@
+{
+ "tile":"066", "seed":661501, "width":512, "height":1536, "gap":32, "min_coverage":0.98,
+ "arms":["ORIGINAL","ALIGNED","OUTER_ONLY","ROTATED","SEAMS"],
+ "level":900, "split":0.8, "normal_limit_deg":12, "offset_px":45,
+ "target":0.05,"seconds_limit":1200,
+ "purpose":"Development only. Use every eligible vertical triplet on 066. Do not retune on other fields.",
+ "scores":"Unconstrained maximum summed disjoint similarity versus maximum weaker-end score, one strongest pair in each outer third. Use pair midpoint for panel assignment.",
+ "calibration":"Five spatial folds by central y coordinate. Strict empirical upper 5% using unmodified triplets outside the fold, separate cutoff per score.",
+ "primary":"On aligned or outer-only injections require both outer doubles matched on the winning line and normal distance <=0.6 arcsec at both true endpoints, angle <=6 degrees. Report with and without the cutoff.",
+ "negative":"Rotate only the last double by 30 degrees. Count alerts without interpreting a physical null.",
+ "seams":"Place two pairs at the internal boundaries. Compare resolving all their endpoints on combined pixels and three separately clipped images. Do not assess the outer-panel score as a recovery on seams."
+}
