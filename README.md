@@ -2,6 +2,8 @@
 
 [Read the 12-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
 
+[Independent validation plan and feasibility results](docs/independent_validation.md) · [Ten development cases](results/pilot_lines066.csv)
+
 **23 December 2026.** On 65 adjoining groups of Hubble patches, requiring support at both ends recovered 59 of 65 bright simulated paths with three doubles. Summing weights recovered 16. The new method also flagged 14 of 65 deliberately misaligned scenes. None of the four alerts on unmodified images had support in the seven testable neighboring directions. These are development results, with no confirmed cosmic string.
 
 **Pilot b939bfd127ee · COSMOS ACS tile 066**  

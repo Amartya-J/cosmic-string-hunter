@@ -1,0 +1,15 @@
+{
+  "status": "Candidate allocation by coordinates only, before inspecting new images",
+  "calibration": ["026", "032", "074"],
+  "validation": ["028", "030", "050", "052", "104", "114"],
+  "previous": {
+    "066": [149.977359924, 2.209595771],
+    "069": [149.477014168, 2.209464852],
+    "089": [150.144156545, 2.542931223],
+    "099": [150.477848126, 2.709535024]
+  },
+  "triplet_trials": 4096,
+  "seed_key": 661601,
+  "length_arcsec": [46.08, 120.0],
+  "minimum_span_arcsec": 15.36
+}
