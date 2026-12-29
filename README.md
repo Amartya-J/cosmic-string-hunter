@@ -1,8 +1,10 @@
 # Cosmic String Hunter
 
-[Read the 12-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
+[Read the 13-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
 
 [Independent validation plan and feasibility results](docs/independent_validation.md) · [Ten development cases](results/pilot_lines066.csv)
+
+**29 December 2026.** In ten preselected development tracks, eight galaxies on five tracks gained at least 10% simulated flux even though their centers missed the lensing strip. In a separate observed cutout, one of three galaxy models left a large residual after fitting. [Illustrated paper appendix](paper/figures/finite_source_appendix.pdf) · [Methods and measurements](docs/independent_validation.md#finite-source-and-subtraction-tests-on-066--29-december-2026)
 
 **23 December 2026.** On 65 adjoining groups of Hubble patches, requiring support at both ends recovered 59 of 65 bright simulated paths with three doubles. Summing weights recovered 16. The new method also flagged 14 of 65 deliberately misaligned scenes. None of the four alerts on unmodified images had support in the seven testable neighboring directions. These are development results, with no confirmed cosmic string.
 
@@ -47,7 +49,7 @@ The expanded COSMOS2020 screen covers 544 fitting galaxies. Only 11/58 close pai
 
 ## Research follow-up
 
-Start with [the paper guide](PAPER_GUIDE.md) and [twelve-page working draft](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.
+Start with [the paper guide](PAPER_GUIDE.md) and [working draft with the finite-source appendix](paper/Cosmic_String_Pilot.pdf). The editable source is [manuscript.tex](paper/manuscript.tex). The first pilot and its alarm-rate limitation are unchanged.
 
 The source experiment found both members of 76/114 close galaxy pairs with filtered Photutils and 51/114 with the peak detector. This development comparison does not measure cosmic string recovery.
 

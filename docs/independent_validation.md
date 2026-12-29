@@ -62,3 +62,41 @@ python -m src.opportunity066
 python -m src.validation_headers
 python -m pytest -q tests/test_validation_design.py
 ```
+
+## Finite-source and subtraction tests on 066 · 29 December 2026
+
+The [manuscript appendix](../paper/figures/finite_source_appendix.pdf) shows how one catalog galaxy contributes light to a track previously labeled empty. We replayed all ten pilot lines against the selected catalog. A galaxy was considered only if its center projected within the 120 arcsec segment, it had a positive split under the chosen redshift estimate, and its center fell within five intrinsic Gaussian standard deviations of the strip edge or inside the strip. Light spilling across the two ends from galaxies centered beyond them is outside this calculation. The two redshift estimates use overlapping measurements.
+
+Each unit-flux circular Gaussian uses the ACS half-light radius in native pixels. We divided by √(2 ln 2) and subtracted the variance of an assumed 1.25-pixel Gaussian point spread function. The variance remained positive for every selected source. These sizes and the PSF are approximations. The maps use the actual catalog pixel phase and track angle, eight subpixels per axis, a signed shift toward the source plane on each side of the string, and one normalized image-plane convolution. [ACS catalog definitions](https://irsa.ipac.caltech.edu/data/COSMOS/gator_docs/cosmos_acs_colDescriptions.html)
+
+For signed center offset u, split d, intrinsic Gaussian width s, and standard normal cumulative distribution Φ, the extra flux in units of the unlensed flux is Φ((d/2−u)/s) − Φ((−d/2−u)/s). The expression counts the source-plane light seen on both sides. The largest absolute discrepancy between this integral and the summed pixel model was 0.000171 times the unlensed flux across 108 model stamps. The stamps contain neither neighboring sources nor sky or photon noise.
+
+| Development measurement | LePhare | EAZY |
+|---|---:|---:|
+| Source–track stamps rendered | 57 | 51 |
+| Centers inside the positive-width strip, including subthreshold splits | 18 | 15 |
+| Off-center sources with at least 10% extra flux | 8 | 8 |
+| Tracks containing those sources | 5 | 5 |
+| Those eight sources with split ≥0.2 arcsec | 5 | 5 |
+
+The same eight source IDs cross the descriptive 10% threshold under both estimates. Field 118 contains zero positive-width centers inside its strip. Catalog source 6209 has a LePhare split of 0.164 arcsec and a center 0.029 arcsec beyond the strip edge. Its predicted extra flux is 27.4% (26.6% for EAZY). The split is below the detector's minimum pair separation. The models measure integrated light only. [All stamp measurements](../results/finite_source066.csv)
+
+**Observed-image check.** An independent diagnostic used all three selected galaxies in the archived 512-pixel cutout of development field 281, the crowded example from Figure 2. This cutout is separate from the ten selected tracks. We fitted a sky plane and positive-amplitude check with either a fixed circular profile or an image-plane ellipse with free widths, orientation and centroid (within three pixels of the catalog center). Fitting used alternating 4 × 4 pixel blocks inside four catalog-derived standard deviations. The statistic is the maximum absolute residual block mean inside two standard deviations, centered by the median and divided by the robust scatter of held-out reference blocks between three and 4.5 standard deviations. Blocks had to fit wholly inside each evaluation zone. A positive fitted amplitude and a statistic at most five constituted the engineering check. Spatial correlations, field selection and the small sample preclude a probability interpretation.
+
+| ACS ID | Fixed circle | Fitted ellipse | Ellipse check |
+|---|---:|---:|---|
+| 11839 | 10.4 | 4.1 | Pass |
+| 12036 | 2.2 | 2.0 | Pass |
+| 12353 | 305.2 | 81.1 | Fail |
+
+Passing this residual check does not establish that the galaxy's shape, wings or noise are faithfully reconstructed. The ellipse fits are in observed-image space. For 12353, a strong residual survives. Carry this case forward for a joint galaxy-and-neighbor fit through a stellar PSF, retain its failure record, and check performance on different development stamps. Full-track injection also requires the raw science and mask, local stellar kernels, paired noise and reconstruction checks on each field before scoring. [Subtraction measurements](../results/subtraction066.csv)
+
+Reproduce the numerical checks and regenerate the appendix with the tracked inputs and normal research environment.
+
+```sh
+python -m src.finite_source066
+python -m src.subtraction066
+python -m unittest discover -s tests -p test_finite_source066.py
+python paper/finite_source_appendix.py
+python paper/build.py
+```

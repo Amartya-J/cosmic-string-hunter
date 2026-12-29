@@ -1,0 +1,7 @@
+id,field,model,peak_residual_mad,held_core_blocks,reference_blocks,amplitude,passes
+11839,281,catalog_circle,10.4408256,32,87,0.02790808878,False
+11839,281,fitted_ellipse,4.119712637,32,87,0.04370920758,True
+12036,281,catalog_circle,2.175755649,44,117,0.002777250508,True
+12036,281,fitted_ellipse,2.0422723,44,117,0.004680803854,True
+12353,281,catalog_circle,305.1809713,115,285,0.5589410216,False
+12353,281,fitted_ellipse,81.13365657,115,285,2.060083957,False
