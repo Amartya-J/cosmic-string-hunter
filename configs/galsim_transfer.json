@@ -1,0 +1,21 @@
+{
+  "frozen_model_commit": "32a0fe0e60ff9909781350907896f8ebc12f7748",
+  "galsim_commit": "a45bc61f4a663b890f8064c05d894aef0a836fe2",
+  "sha256": {
+    "real_galaxy_catalog_23.5_example.fits": "ad4db599188bcd86449a25f37cfa6f9f660ba1d6b769e2bc5b9702606dd0f488",
+    "real_galaxy_catalog_23.5_example_fits.fits": "5def1e78f0bff613984436a32c223794e27aaee33086b42eab273cc395be6637",
+    "real_galaxy_images.fits": "a40e5e9f439ed07f992a41a59bf6be8259d9de61cd7fcf3562a343b219d2abbf"
+  },
+  "source_sha256": {
+    "galaxy_light066.py": "865de643e9e11145ed14aba581fcb43f6e126d0e1440b934df61db5e5deb9234",
+    "subtraction066.py": "007b55c9611dbb9979e377cccad562faadd7694b8e3e397c3d1a8401b9a9995e"
+  },
+  "protocol": [
+    "Consider all 100 example catalog rows. Exclude stamp footprints within the 441 arcsecond enclosing circle of any previously studied or reserved ACS tile. Exclude overlapping external stamps in catalog order. Use external catalog radii, geometric stamp centers and native pixel scale. Trim only high-index edges to complete blocks.",
+    "Require finite native pixels, a valid catalog radius and variance, at least one held core block and twelve held sky blocks in each checkerboard half, and adequate training pixels. Record each exclusion and any failed fits. Do not tune the models or change the cohort based on its results.",
+    "Compare the previous ellipse and four-component model with the original training objective on both 4x4 checkerboard halves. Primary galaxy-level statistic is paired percent improvement in held-out core RMS, pooling squared errors over blocks. Report wins and median improvement. Preserve the previous peak cutoff of five on both halves.",
+    "Add two identical circular Gaussian images, each of width 2 pixels and peak 5 times the catalog sky RMS, separated by 10 pixels along an angle seeded by catalog ID. Compare a pair centered on the galaxy with the identical pair translated by two galaxy scale radii perpendicular to the pair axis. Require three Gaussian widths of edge clearance for both pairs. These are noiseless probes of subtraction throughput.",
+    "Fit each original and injected scene on the same training blocks. Project their difference in held-out residuals on the known injected template, pooling dot products across both folds. A frozen original fit has throughput one. Primary injection contrast is off-center minus centered throughput for four components. Compare with the ellipse. Retain negative and above-one measurements.",
+    "Divide the sky into fixed 0.1666667-degree cells indexed by floor(6*(RA-149)), floor(6*(Dec-1)). Report leave-one-cell-out ranges and two geography splits by parity of the sum of cell indices. Directional consistency is a diagnostic. No sequential search for significance."
+  ]
+}
