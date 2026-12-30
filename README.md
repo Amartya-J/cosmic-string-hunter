@@ -1,8 +1,10 @@
 # Cosmic String Hunter
 
-[Read the 14-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
+[Read the 16-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
 
 [Independent validation plan and feasibility results](docs/independent_validation.md) · [Ten development cases](results/pilot_lines066.csv)
+
+**External Hubble test.** Four components reduced held-out error on 27/27 new galaxies, but centrally placed compact doubles retained only 12.5% of their injected template amplitude at the median, versus 87.1% off center (21 galaxies). A buffered test improved 22/27. [Illustrated results](paper/figures/external_transfer_appendix.pdf) · [Methods, measurements and prior work](docs/external_transfer.md)
 
 **Galaxy-light model.** Four components reduced held-out subtraction RMS for galaxy 12353 by 86.6% on the original split and 88.1% on the swapped split. Both peak errors remain above the acceptance cutoff. [See the observed image and residuals](paper/figures/galaxy_light_appendix.pdf) · [Measurements](results/galaxy_light066.csv)
 
