@@ -18,12 +18,12 @@ def gaussian(x, y, p):
     return np.exp(-.5*((a/major)**2 + (b/minor)**2))
 
 
-def fit_stamp(image, x, y, size, free_shape):
+def fit_stamp(image, x, y, size, free_shape, held_parity=1):
     """Profile out amplitude and a sky plane on alternating 4x4 blocks."""
     yy, xx = np.indices(image.shape)
     blocks = (xx//BLOCK + yy//BLOCK) % 2
     radius = np.hypot(x,y)
-    fit = (blocks == 0) & (radius <= 4*size)
+    fit = (blocks != held_parity) & (radius <= 4*size)
     design = np.column_stack([np.ones(fit.sum()), x[fit]/size, y[fit]/size])
     xf, yf, data = x[fit], y[fit], image[fit]
 
@@ -64,7 +64,7 @@ def fit_stamp(image, x, y, size, free_shape):
     mean = block_view(residual).mean(axis=(1,3))
     minimum = block_view(radius).min(axis=(1,3))
     maximum = block_view(radius).max(axis=(1,3))
-    unseen = blocks[::BLOCK,::BLOCK] == 1
+    unseen = blocks[::BLOCK,::BLOCK] == held_parity
     outer = mean[unseen & (minimum >= 3*size) & (maximum <= 4.5*size)]
     core = mean[unseen & (maximum <= 2*size)]
     median = np.median(outer)
@@ -77,41 +77,49 @@ def fit_stamp(image, x, y, size, free_shape):
                 passes=bool(peak <= 5 and coef[3] > 0)), residual
 
 
-def run(image, sizes):
+def stamps(image, sizes):
     fields = pd.read_csv(RES/'filter_study.csv')
-    field = fields[(fields.stage=='check') & (fields.method=='Peaks')].nlargest(1, 'detections').iloc[0]
-    if (field.field,field.x,field.y) != (281,2784,4960) or image.shape != (512,512):
-        raise ValueError('Unexpected archived cutout')
-    sources = pd.read_csv(RES/'length_sources066.csv').merge(sizes, on='id',
-                validate='one_to_one', suffixes=('','_size'))
-    rows, examples = [], {}
-    for r in sources.itertuples():
-        cx, cy = r.x-field.x, r.y-field.y
+    row = fields[(fields.stage=='check') & (fields.method=='Peaks')].nlargest(1,'detections').iloc[0]
+    if (row.field,row.x,row.y) != (281,2784,4960) or image.shape != (512,512):
+        raise ValueError('Unexpected development cutout')
+    catalog = pd.read_csv(RES/'length_sources066.csv').merge(sizes[['id','flux_radius']],
+                                                           on='id',validate='one_to_one')
+    for r in catalog.itertuples():
+        cx, cy = r.x-row.x, r.y-row.y
         if not (0 <= cx < 512 and 0 <= cy < 512):
             continue
         size = r.flux_radius/HALF_LIGHT
         reach = int(np.ceil(4.6*size/BLOCK))*BLOCK
-        # Clip to whole 4x4 blocks at the observed boundary.
-        left, right = max(0,int(cx)-reach), min(512,int(cx)+reach)
-        bottom, top = max(0,int(cy)-reach), min(512,int(cy)+reach)
-        right -= (right-left) % BLOCK
-        top -= (top-bottom) % BLOCK
-        stamp = image[bottom:top,left:right].astype(float)
-        if not np.all(np.isfinite(stamp)):
-            raise ValueError('Non-finite observed pixels')
+        left,right = max(0,int(cx)-reach), min(512,int(cx)+reach)
+        bottom,top = max(0,int(cy)-reach), min(512,int(cy)+reach)
+        right -= (right-left)%BLOCK
+        top -= (top-bottom)%BLOCK
         y,x = np.mgrid[bottom:top,left:right]
+        stamp = image[bottom:top,left:right].astype(float)
+        if not np.isfinite(stamp).all():
+            raise ValueError('Non-finite observed pixels')
+        yield r.id,stamp,x-cx,y-cy,size
+
+
+def run(image, sizes):
+    rows, examples = [], {}
+    for source_id, stamp, x, y, size in stamps(image, sizes):
         for model in ['catalog_circle','fitted_ellipse']:
-            stats, resid = fit_stamp(stamp, x-cx, y-cy, size, model=='fitted_ellipse')
-            rows.append(dict(id=r.id, field=int(field.field), model=model, **stats))
+            stats, resid = fit_stamp(stamp, x, y, size, model=='fitted_ellipse')
+            rows.append(dict(id=source_id, field=281, model=model, **stats))
             if model == 'fitted_ellipse':
-                examples[r.id] = (stamp,resid)
+                examples[source_id] = (stamp,resid)
     return pd.DataFrame(rows), examples
 
 
-if __name__ == '__main__':
+def load_window():
     from astropy.io import fits
-    from .finite_source066 import read_sizes
     if hashlib.sha256(WINDOW.read_bytes()).hexdigest() != '14fee0fd83a953ee8c88509b5dc32267dadd301ca87e06e4c8b862d6e1fdf783':
         raise ValueError('Changed archived cutout')
-    table, _ = run(fits.getdata(WINDOW), read_sizes())
+    return fits.getdata(WINDOW)
+
+
+if __name__ == '__main__':
+    from .finite_source066 import read_sizes
+    table, _ = run(load_window(), read_sizes())
     table.to_csv(RES/'subtraction066.csv', index=False, float_format='%.10g')

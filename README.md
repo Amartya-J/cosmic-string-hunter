@@ -1,8 +1,10 @@
 # Cosmic String Hunter
 
-[Read the 13-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
+[Read the 14-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
 
 [Independent validation plan and feasibility results](docs/independent_validation.md) · [Ten development cases](results/pilot_lines066.csv)
+
+**Galaxy-light model.** Four components reduced held-out subtraction RMS for galaxy 12353 by 86.6% on the original split and 88.1% on the swapped split. Both peak errors remain above the acceptance cutoff. [See the observed image and residuals](paper/figures/galaxy_light_appendix.pdf) · [Measurements](results/galaxy_light066.csv)
 
 **29 December 2026.** In ten preselected development tracks, eight galaxies on five tracks gained at least 10% simulated flux even though their centers missed the lensing strip. In a separate observed cutout, one of three galaxy models left a large residual after fitting. [Illustrated paper appendix](paper/figures/finite_source_appendix.pdf) · [Methods and measurements](docs/independent_validation.md#finite-source-and-subtraction-tests-on-066--29-december-2026)
 

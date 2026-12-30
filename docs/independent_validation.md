@@ -100,3 +100,20 @@ python -m unittest discover -s tests -p test_finite_source066.py
 python paper/finite_source_appendix.py
 python paper/build.py
 ```
+
+## Four-component galaxy-light model
+
+A compact nucleus and broader emission left circular bands of residual light in the single-ellipse fit to galaxy 12353. We fitted four positive elliptical Gaussian components and a sky plane to the original training pixels. Each component has its own shape, angle and center (within three pixels of the catalog position). Their intrinsic axes broaden in quadrature under an assumed circular Gaussian point-spread function of width 1.25 native pixels. The fitted amplitudes refer to the blurred image. The saved model can return a sky-free intrinsic profile with the same integrated flux. The component sizes are numerical descriptions of the light distribution. Their physical decomposition and the telescope PSF are uncertain. [Multi-Gaussian expansion background](https://doi.org/10.1046/j.1365-8711.2002.05412.x)
+
+The fitter minimizes pixel-space squared error with analytic derivatives and damped least squares. The original held-out checkerboard reproduces the previous ellipse score. A second fit exchanges the training and evaluation blocks. We retain every catalog galaxy in the archived cutout. Peak error is the largest absolute held-out central block mean after subtracting the reference median, divided by the reference scatter. Core RMS is measured on the same centered block means in native image units. The normalized score can move when the estimated background scatter changes. Both splits share the galaxy, image processing and correlated noise.
+
+| Galaxy 12353 | Core blocks | Single-ellipse peak | Four-component peak | Single-ellipse RMS | Four-component RMS |
+|---|---:|---:|---:|---:|---:|
+| Original split | 115 | 81.13 | 20.60 | 0.09486 | 0.01273 |
+| Swapped split | 117 | 145.30 | 24.12 | 0.10838 | 0.01292 |
+
+Both comparisons also reduce the absolute peak in native image units (0.3653 to 0.0738 and 0.6292 to 0.0920). On galaxies 11839 and 12036 the four-component peak ranges from 1.85 to 2.69 across the two splits. Exploratory fits to 12353 added two or four freely oriented components seeded on smoothed positive *training* residuals. They further reduced RMS, but none brought the peak below five. The four-component model is the reported baseline. Galaxy 12353 still fails injection acceptance. Independent exposure data, empirical stellar kernels and noise measurements would help distinguish remaining source structure from photon and resampling noise.
+
+[Illustrated comparison](../paper/figures/galaxy_light_appendix.pdf) · [All comparisons](../results/galaxy_light066.csv) · [Fitted parameters for all three galaxies and both splits](../results/galaxy_light_models066.json)
+
+Run `python -m src.galaxy_light066` for the tables and model parameters. Run `python -m unittest discover -s tests -p test_galaxy_light066.py` for the derivative, flux and held-pixel leakage checks. Run `python paper/galaxy_light_appendix.py` and then `python paper/build.py` to regenerate the appendix and manuscript.
