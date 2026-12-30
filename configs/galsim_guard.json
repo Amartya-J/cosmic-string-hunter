@@ -1,0 +1,6 @@
+{
+  "purpose": "Follow-up sensitivity to correlations between adjacent fitted and evaluated pixels; designed after the primary outcomes.",
+  "cohort": "All 27 externally eligible galaxies. Use original FITS dimensions and centers, radius, pixel trimming and sky measurements.",
+  "folds": "Group complete 4-pixel blocks into alternating 12-by-12-pixel squares. Within each training square discard its outer two pixel rows and columns on all four sides. Use the opposite squares for evaluation, then swap. Keep the same core, reference and native-unit pooled RMS. Retain all failed coverage and fit rows.",
+  "comparison": "Fit one and four Gaussian components with the same frozen optimizer, PSF proxy and training mask. The one-component control here differs from the original single-ellipse optimizer. No model choice based on this diagnostic. Report wins and median paired change for all evaluable galaxies."
+}
