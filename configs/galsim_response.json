@@ -1,0 +1,8 @@
+{
+  "question": "Can a no-injection fit predict how much a centered or offset compact double will survive subtraction on held-out pixels?",
+  "external_protocol": "configs/galsim_transfer.json",
+  "model": "Frozen four-component Gaussian fit; use only its original training pixels and the hypothetical template to forecast the response. Do not fit injected pixels to make forecasts.",
+  "algorithm": "Compute the analytic Jacobian on training and held-out pixels at the original training solution. Remove parameter columns within 0.0001 of a finite optimizer bound. Scale columns by training norm. Solve the training tangent-plane least-squares problem with relative singular-value cutoff 0.000001. Predict template minus fitted response on held-out pixels. Combine fold projection numerators and denominators.",
+  "test": "Compare predictions with the 5-sky-RMS refits on all eligible external objects in the primary cohort. Per position report median absolute error, mean absolute error, and rank correlation if defined. Compare with unity throughput and an arm-specific median learned on other sky cells. Report both geography splits and leave-one-cell-out stability. Do not tune singular-value cutoff, select galaxies post hoc, or optimize for agreement.",
+  "limits": "An unregularized local tangent approximation omits residual curvature, changes of active constraints and nonlinear optimizer changes. Retain all physically unexpected forecasts and refit throughputs."
+}
