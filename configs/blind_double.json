@@ -1,0 +1,17 @@
+{
+  "parent": "91ab09e2df402ed5b04e8568d40d466a21a5dcf3",
+  "grid_xy_px": [-6, -3, 0, 3, 6],
+  "grid_angles_deg": [0, 15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165],
+  "separation_px": 10,
+  "sigma_px": 2,
+  "strength_sky_rms": [5, 10, 20],
+  "seed": 301227,
+  "alpha": 0.10,
+  "protocol": [
+    "Keep protected sky closed. Previously scored external galaxies (reason accepted) supply unaltered calibration images only. Previously unscored entries (insufficient block coverage) supply test originals and injected versions. Require finite pixels, at least 18 pixels of axis clearance about the nominal center, more than 27 fit pixels within four size radii, and at least 12 fit pixels beyond three size radii. Record all 100 decisions.",
+    "A search receives only the current image, stamp coordinates, catalog size and catalog sky noise. Fit the frozen positive four-component foreground inside four scale radii to all available fit pixels. Fit each scene independently. Maximize over 300 templates. Ordinary score equals the template-residual dot product divided by template norm and sky RMS; retain the fitted amplitude. Joint linearized score projects both template and residual orthogonal to the free foreground derivatives before applying the same formula. Omit derivative columns within 0.0001 of bounds; normalize columns and use a relative singular-value cutoff of 0.000001. Use positive scores only for alerts.",
+    "For each method take the ceil(0.90*(n+1))-th ascending maximum score on untouched calibration galaxies. If rank exceeds n, use infinity. Require a strict threshold exceedance. Freeze before running the test galaxies. Report test alarms and paired method disagreements. No empirical false-alarm rate guarantee across this change of sample.",
+    "Draw one continuous orientation uniform on [0,pi), one midpoint uniform in a radius-5-pixel disk using an ID-specific RNG seeded by [301227,id]. Add two equal Gaussians at that pose at the three prespecified peak strengths, no added photon noise. Score without truth. A recovery requires alert, midpoint within 2 pixels and unsigned orientation error at most 15 degrees. Report all denominators and maximal-score localization separately from alerting.",
+    "After the blind scores are saved, measure incremental amplitude at the injected continuous pose by subtracting the original scene's fitted amplitude there. Report the recovered fraction without clipping. This oracle diagnostic is distinct from blind recovery. Retain numerical failures, large amplitudes and negative values. Do not retune after scoring."
+  ]
+}
