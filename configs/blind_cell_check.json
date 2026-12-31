@@ -1,0 +1,5 @@
+{
+  "stage": "Exploratory follow-up specified after seeing primary threshold failure; both prior protocols and cutoffs remain the primary results.",
+  "question": "How much does calibration on galaxies selected by a different stamp-coverage rule affect alerts?",
+  "rule": "For each test galaxy and method use only untouched test-galaxy maxima from other fixed sky cells to compute the same 90% rank threshold; positivity and strict exceedance unchanged. Do not consult injected scores to derive cutoffs. Apply this one cutoff to the omitted cell's untouched images, three double strengths and matched one-peak controls. Release all cutoffs, counts and per-object results. Infinite cutoff for insufficient calibration size. This internal cross-calibration is exploratory and reuses the test cohort."
+}
