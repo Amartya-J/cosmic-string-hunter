@@ -1,0 +1,6 @@
+{
+  "parent_protocol": "configs/blind_double.json",
+  "question": "Does the frozen search distinguish two maxima from a single elongated source with the same integrated light, centroid and second moments?",
+  "control": "On exactly the same test stamps inject a single 2D Gaussian aligned to the injected pair. Minor sigma = 2 pixels; major sigma = sqrt(2^2+5^2) pixels. Peak = twice the double component peak times minor sigma / major sigma. Draw the same continuous pose per ID and use all three locked strengths. Use the same calibrated maxima thresholds, 300 double templates and localization rule. No cutoff or model changes.",
+  "report": "Report all alerts and pose-matched alerts on the one-peak controls, paired with double injections by galaxy and strength. Count double-only and single-only pose-matched alerts. This control is supplementary and tests morphological specificity."
+}
