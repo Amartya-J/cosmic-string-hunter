@@ -1,0 +1,18 @@
+{
+  "parent": "205bd062cfe880908afa38573adaa4fa2c78f5bc",
+  "seed": 901732,
+  "field_source": {
+    "repo": "musevlt/mpdaf",
+    "revision": "38a60ab8ab7e4aa34c5003d994831ba54f12b381",
+    "path": "src/mpdaf/data/obj/HST-HDFS.fits",
+    "sha256": "85ddcd27931ccebe1c2a28e233c10a1a11ee2a5d656f4077009e32ef7a6bdfe2",
+    "hdu": "DATA"
+  },
+  "protocol": [
+    "Internal COSMOS check: take all 45 previous blind-eligible galaxies, retaining their original fit stamp, size and catalog noise. Split by whole sky cells. Of 4096 random assignments of half the cells to calibration, choose the first minimizing the sum of absolute calibration vs test differences in group means of standardized mag, log radius and previous calibration indicator, plus two times relative sample-count imbalance. Use metadata only. No image is truly new here; all injected poses are new.",
+    "Fresh HDF-S: verify 500x500 native WFPC2 DATA extension. Center a grid of 8x8 nonoverlapping 56x56 cutouts, pitch 60 pixels. All locations enter independently of source brightness. Reject nonfinite pixels, or more than 1 percent zero pixels, or nonpositive/nonfinite robust noise. Set the foreground size proxy to six native pixels. Estimate noise once as 1.4826 times the median absolute deviation about the median in the radius>=20 pixel outer region; reuse for all scenes. Report native angular scale. Allocate whole 2x2 groups by checkerboard group parity to calibration vs test. These are patches of one new field, not individually identified galaxies.",
+    "For each cohort freeze separate thresholds using all calibration originals before opening test scores. Same cutoff rank and eligibility positivity rules as the prior blind test; use the full 300-pose scan. No catalog pose or injected scene enters threshold selection. One pose per test location using RNG seeded by [901732,cohort_code,id] with previous uniform radius-five disk and continuous direction/orientation. Test originals and equal double images with per-component peaks of 5, 10, 20 sky RMS. Add a one-peak control at 20 with the same flux, center, orientation and second moments. No additional photon noise. Never refit the noise scale after injection.",
+    "Compare the incumbent projected double score with a morphology contrast. With the same four-component foreground and free tangent basis on each scene, maximize positive projected scores separately over double templates and matched one-peak templates on the same grid. Contrast = sqrt(max(0, maxDouble^2 - maxSingle^2)). Localize at the double maximum for both methods; record both maxima and poses. Strict cutoff exceedance plus midpoint error <=2 pixels and axial angle error <=15 degrees defines recovery.",
+    "Report complete paired counts and failures by cohort and strength, single-control and untouched alerts, and calibration/test covariates. Grade each cohort separately; an improved detection claim requires more bright localized recoveries with no increase in test untouched or one-peak alerts, replicated on fresh sky. No tuning on either result. These are restricted double-image tests, not multi-galaxy string detections."
+  ]
+}
