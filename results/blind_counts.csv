@@ -1,0 +1,15 @@
+scene,strength,method,n,alerts,located,matched,cell_alerts,cell_matched
+double,5,ordinary,21,0,2,0,1,0
+double,5,projected,21,0,4,0,2,0
+double,10,ordinary,21,0,4,0,2,0
+double,10,projected,21,0,7,0,2,0
+double,20,ordinary,21,0,6,0,4,1
+double,20,projected,21,0,13,0,6,3
+single,5,ordinary,21,0,0,0,1,0
+single,5,projected,21,0,0,0,2,0
+single,10,ordinary,21,0,0,0,1,0
+single,10,projected,21,0,0,0,2,0
+single,20,ordinary,21,0,0,0,1,0
+single,20,projected,21,0,0,0,2,0
+untouched,0,ordinary,21,0,0,0,1,0
+untouched,0,projected,21,0,0,0,2,0

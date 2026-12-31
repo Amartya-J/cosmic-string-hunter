@@ -1,8 +1,10 @@
 # Cosmic String Hunter
 
-[Read the 16-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
+[Read the 17-page paper](paper/Cosmic_String_Pilot.pdf) · [Editable source](paper/manuscript.tex) · [New experiments and data](docs/linked_search.md)
 
 [Independent validation plan and feasibility results](docs/independent_validation.md) · [Ten development cases](results/pilot_lines066.csv)
+
+**30 December 2026.** On 21 previously unscored Hubble galaxy stamps, projection localized 13 bright compact doubles versus six for ordinary matching. Neither search raised an alert at its independently calibrated cutoff. [Blind search and matched single-source controls](docs/blind_double.md) · [Illustrated results](paper/figures/blind_double_appendix.pdf)
 
 **External Hubble test.** Four components reduced held-out error on 27/27 new galaxies, but centrally placed compact doubles retained only 12.5% of their injected template amplitude at the median, versus 87.1% off center (21 galaxies). A buffered test improved 22/27. [Illustrated results](paper/figures/external_transfer_appendix.pdf) · [Methods, measurements and prior work](docs/external_transfer.md)
 

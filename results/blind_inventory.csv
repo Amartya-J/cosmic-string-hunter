@@ -1,0 +1,101 @@
+id,role,reason,cell_x,cell_y
+100027,calibration,eligible,6,3
+100438,excluded,protected footprint,6,9
+100533,excluded,protected footprint,6,9
+100791,calibration,eligible,6,11
+100914,test,training or sky coverage,6,11
+101215,test,edge clearance,6,5
+101602,test,eligible,6,7
+101644,test,edge clearance,6,7
+101774,test,eligible,6,3
+101911,test,eligible,6,3
+101989,excluded,protected footprint,6,9
+102131,excluded,protected footprint,6,9
+102300,test,eligible,6,5
+102338,calibration,eligible,6,5
+102357,test,training or sky coverage,6,5
+102479,test,edge clearance,6,5
+102737,test,edge clearance,6,4
+103176,excluded,protected footprint,6,9
+103326,excluded,protected footprint,6,9
+103650,test,edge clearance,6,6
+103726,calibration,eligible,6,6
+1038,calibration,edge clearance,3,9
+104715,calibration,eligible,6,10
+104870,calibration,edge clearance,6,4
+104978,test,training or sky coverage,6,4
+105150,calibration,eligible,7,6
+105216,test,eligible,6,6
+105270,test,training or sky coverage,6,6
+105368,test,eligible,6,6
+1057,calibration,eligible,2,9
+106246,test,eligible,6,10
+106416,test,eligible,7,10
+10644,calibration,eligible,3,6
+106621,test,edge clearance,7,6
+106641,test,training or sky coverage,7,6
+106731,excluded,protected footprint,7,8
+106789,excluded,protected footprint,7,8
+106821,excluded,protected footprint,7,8
+106950,excluded,protected footprint,6,8
+107957,test,eligible,7,3
+108008,test,eligible,7,3
+108277,calibration,eligible,6,3
+108289,calibration,eligible,6,3
+108340,calibration,eligible,6,7
+108389,test,eligible,6,7
+108394,test,eligible,6,7
+108402,test,training or sky coverage,6,7
+108510,calibration,eligible,7,7
+108792,excluded,protected footprint,7,9
+108837,excluded,protected footprint,7,9
+108992,excluded,protected footprint,6,9
+109157,calibration,eligible,7,5
+109278,test,eligible,6,5
+10933,test,eligible,3,7
+109349,test,eligible,7,11
+109544,calibration,eligible,7,11
+109744,test,training or sky coverage,7,7
+109773,test,edge clearance,7,7
+109840,test,edge clearance,7,7
+10985,excluded,protected footprint,3,7
+109965,calibration,eligible,6,4
+109987,calibration,eligible,7,3
+11001,test,training or sky coverage,3,7
+110017,test,edge clearance,7,4
+110070,calibration,eligible,7,3
+110113,calibration,eligible,7,3
+11032,test,eligible,3,7
+110656,excluded,protected footprint,7,9
+110810,excluded,protected footprint,7,9
+110861,excluded,protected footprint,7,9
+11088,excluded,protected footprint,3,7
+111341,calibration,eligible,7,7
+111657,calibration,edge clearance,7,4
+112168,excluded,protected footprint,7,9
+112221,excluded,protected footprint,7,9
+11247,excluded,protected footprint,3,9
+112630,calibration,eligible,7,6
+112817,test,eligible,7,8
+113149,test,training or sky coverage,7,4
+113201,excluded,protected footprint,7,4
+113677,excluded,protected footprint,7,6
+11415,excluded,protected footprint,3,4
+114235,calibration,eligible,7,4
+114596,calibration,eligible,7,8
+11493,excluded,protected footprint,3,4
+115401,test,edge clearance,7,6
+115462,test,eligible,7,6
+116045,test,eligible,7,8
+116164,excluded,protected footprint,7,8
+116448,calibration,eligible,7,10
+116515,test,training or sky coverage,7,10
+116522,test,training or sky coverage,7,10
+116766,calibration,eligible,7,7
+116835,test,training or sky coverage,7,6
+11704,test,edge clearance,3,6
+117257,excluded,protected footprint,7,9
+117624,test,training or sky coverage,7,5
+117843,test,training or sky coverage,7,5
+11786,test,eligible,3,6
+118676,test,eligible,7,11

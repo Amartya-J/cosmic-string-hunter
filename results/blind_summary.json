@@ -1,0 +1,487 @@
+{
+  "calibration": 24,
+  "test": 21,
+  "test_cells": 12,
+  "primary_cuts": {
+    "ordinary": 81.52460555979539,
+    "projected": 128.58056826268577
+  },
+  "calibration_alerts": {
+    "ordinary": 2,
+    "projected": 2
+  },
+  "oracle_medians": [
+    {
+      "strength": 5,
+      "method": "ordinary",
+      "fraction": 0.225078539118
+    },
+    {
+      "strength": 5,
+      "method": "projected",
+      "fraction": 0.924993594573
+    },
+    {
+      "strength": 10,
+      "method": "ordinary",
+      "fraction": 0.235304644912
+    },
+    {
+      "strength": 10,
+      "method": "projected",
+      "fraction": 0.958382722981
+    },
+    {
+      "strength": 20,
+      "method": "ordinary",
+      "fraction": 0.203399792955
+    },
+    {
+      "strength": 20,
+      "method": "projected",
+      "fraction": 0.853808323972
+    }
+  ],
+  "paired": [
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 5,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 5,
+      "measure": "localized",
+      "both": 2,
+      "first_only": 0,
+      "second_only": 2,
+      "neither": 17
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 5,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 5,
+      "measure": "cell_alert",
+      "both": 1,
+      "first_only": 0,
+      "second_only": 1,
+      "neither": 19
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 5,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 10,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 10,
+      "measure": "localized",
+      "both": 3,
+      "first_only": 1,
+      "second_only": 4,
+      "neither": 13
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 10,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 10,
+      "measure": "cell_alert",
+      "both": 2,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 10,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 20,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 20,
+      "measure": "localized",
+      "both": 6,
+      "first_only": 0,
+      "second_only": 7,
+      "neither": 8
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 20,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 20,
+      "measure": "cell_alert",
+      "both": 4,
+      "first_only": 0,
+      "second_only": 2,
+      "neither": 15
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "double",
+      "strength": 20,
+      "measure": "cell_matched",
+      "both": 1,
+      "first_only": 0,
+      "second_only": 2,
+      "neither": 18
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 5,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 5,
+      "measure": "localized",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 5,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 5,
+      "measure": "cell_alert",
+      "both": 1,
+      "first_only": 0,
+      "second_only": 1,
+      "neither": 19
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 5,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 10,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 10,
+      "measure": "localized",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 10,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 10,
+      "measure": "cell_alert",
+      "both": 1,
+      "first_only": 0,
+      "second_only": 1,
+      "neither": 19
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 10,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 20,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 20,
+      "measure": "localized",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 20,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 20,
+      "measure": "cell_alert",
+      "both": 1,
+      "first_only": 0,
+      "second_only": 1,
+      "neither": 19
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "single",
+      "strength": 20,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "untouched",
+      "strength": 0,
+      "measure": "alert",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "ordinary vs projected",
+      "scene": "untouched",
+      "strength": 0,
+      "measure": "cell_alert",
+      "both": 1,
+      "first_only": 0,
+      "second_only": 1,
+      "neither": 19
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "ordinary",
+      "strength": 5,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "ordinary",
+      "strength": 5,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "ordinary",
+      "strength": 10,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "ordinary",
+      "strength": 10,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "ordinary",
+      "strength": 20,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "ordinary",
+      "strength": 20,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 1,
+      "second_only": 0,
+      "neither": 20
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "projected",
+      "strength": 5,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "projected",
+      "strength": 5,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "projected",
+      "strength": 10,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "projected",
+      "strength": 10,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "projected",
+      "strength": 20,
+      "measure": "recovered",
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 21
+    },
+    {
+      "contrast": "double vs single",
+      "scene": "projected",
+      "strength": 20,
+      "measure": "cell_matched",
+      "both": 0,
+      "first_only": 3,
+      "second_only": 0,
+      "neither": 18
+    }
+  ]
+}
